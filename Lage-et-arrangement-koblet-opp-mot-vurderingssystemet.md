@@ -1,12 +1,12 @@
-## Instruksjoner på hvordan man lager et arrangement som er koblet opp mot vurderingssystemet. 
+## Instruksjoner for hvordan man lager et arrangement som er koblet opp mot vurderingssystemet. 
 ### Vurderingssystemet
-<img src="imgs/0.jpg" width="30%">
+<img src="imgs/0.jpg" width="35%">
 
 Om du kobler opp arrangementet mot vurderingssystemet (altså denne knappen over) så kan folk som kommer på arrangementet vurdere hvor bra de synes det var og alt kan bli lagret i Knowit sin dataplattform. 
 
 1. Lag et arrangement på knowit sin fagkalender som før (Google Calendar).
 
-2. I slack så skriv `/arrangement`, du vil da få opp en liste med arrangementer som skjer snart.
+2. Skriv `/arrangement` i slack og du vil da få opp en liste med fagarrangementer som skjer snart.
 <img src="imgs/1.png" width="50%">  
 
 3. Trykk på `Få kode` på arrangementet du vil koble opp, du vil nå få en 6-sifret binær kode.
