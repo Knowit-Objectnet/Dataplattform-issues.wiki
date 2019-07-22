@@ -81,6 +81,11 @@ Og det er alt, verdien av button kan være forskjellige integers. Hvordan går d
     Her ser man at jeg vil lagre data.button verdien til en kolonne som skal hete button og verdien til denne vil jeg at skal være integer.  
     Du trenger ikke å spesifisere at du vil lagre timestamp, type eller id, det skjer automatisk og for alle typer dokumenter. 
 6. 
+    For å gjøre at denne typen blir hentet ut automatisk av `batch_job_aurora` så kan du legge til en string i konstanten `DEFAULT_TYPES` i `services/structured_mysql/batch_job_aurora/batch_job_aurora.py`. Slik:
+```json
+DEFAULT_TYPES = ["GithubType", "EventRatingType", "SlackType"]
+```
+7. 
     Valgfrie ting.  
     Det er en del andre ting du kan gjøre også. Om dataen du sender inn inneholder sensitiv data så må du kanskje filtrere ut noen av feltene, dette kan bli gjort ved å endre filteret i `services/ingest/ingest/filters.py`.  
     En annen ting du kan gjøre er å definere en metode som heter `def accept_data(self, doc):` her kan du evaluere dokumenter for å finne ut om du vil lagre dette dokumentet eller ikke til AuroraDB.
