@@ -1,4 +1,4 @@
-# Sende inn data til dataplattformen.
+# Sende inn data til dataplattformen
 
 ## Intro
 Det finnes to måter å sende inn data. Om du jobber med et nytt system
