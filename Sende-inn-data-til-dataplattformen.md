@@ -3,9 +3,9 @@
 ## Intro
 Det finnes to måter å sende inn data. Om du jobber med et nytt system
 eller et system du har kontroll over så er den letteste måten å sende
-data i form av json rett til ingest-lambdaen [Alternativ 1: Send data rett inn i ingest](#alternativ-1:-send-data-rett-i-ingest). Den andre måten er å
-regelmessige polle data og sjekke om det har kommet noe nytt.
-Dette er ueffektivt og vi prøver så langt som mulig å unngå å gjøre dette [Alternativ 2: Regelmessig hent ut data](#alternativ-2:-regelmessig-hent-ut-data).
+data i form av json rett til ingest-apiet [Alternativ 1: Send data rett inn i ingest](#alternativ-1:-send-data-rett-i-ingest).
+Den andre måten er å regelmessig polle data og sjekke om det har kommet noe nytt.
+Vi prøver så langt som mulig å unngå å gjøre dette [Alternativ 2: Regelmessig hent ut data](#alternativ-2:-regelmessig-hent-ut-data).
 
 ## Alternativ 1: Send data rett inn i ingest
 Som sagt over er dette den anbefalte måten å sende inn data på.
