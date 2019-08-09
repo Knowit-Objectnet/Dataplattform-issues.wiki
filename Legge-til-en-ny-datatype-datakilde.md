@@ -62,7 +62,21 @@ TODO (flytt hit, nevn DEFAULT_TYPES)
 
 ## Lag datasettet i QuickSight
 
-TODO
+For å gjøre dataen tilgjengelig for analyse i QuickSight må det opprettes et datasett. Gå til
+`https://eu-west-1.quicksight.aws.amazon.com/` og trykk `Manage data` -> `New data set` -> `Dataplattform-prod`.
+Velg tabellen som heter det samme som typen du definerte i `structured_mysql`. Trykk `Select`, og så velg
+import to SPICE. Trykk så `Edit/preview data`, IKKE `Visualize`. I editoren som kommer opp må du gjøre et par ting:
+
+* Trykk `Change data type` på `timestamp`-feltet. Velg Date.
+* Gi feltene nye, menneskevennlige navn
+* Vurder om du skal skjule noen felter
+* Legg til eventuelle calculated fields
+
+Gi datasettet et passende og lesbart navn øverst på siden og trykk save.
+Så må du sette opp et refresh schedule for SPICE. Trykk på datasettet du lagde og velg `Schedule refresh`.
+Sett opp et passende intervall, `hourly` eller `daily`.
+Til slutt må du dele datasettet med alle som skal ha tilgang. Hvis du ikke vet hvem dette er kan du spørre
+i `#dataplattform` på Slack.
 
 ## Eksempler
 
