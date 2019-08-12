@@ -78,6 +78,27 @@ Sett opp et passende intervall, `hourly` eller `daily`.
 Til slutt må du dele datasettet med alle som skal ha tilgang. Hvis du ikke vet hvem dette er kan du spørre
 i `#dataplattform` på Slack.
 
+Hvis du skal lage et datasett ved å kombinere to tabeller kan du bruke QuickSight sin visuelle JOIN editor, eller skrive ditt eget query. Hvis du skal JOINe på noe annet enn likhet må du skrive ditt eget query. Eksempel:
+```sql
+SELECT
+  SlackType.channel_name AS channel_name,
+  SlackType.event_type AS event_type,
+  SlackType.slack_timestamp AS slack_timestamp,
+  SlackType.team_id AS team_id,
+  YrType.location AS location,
+  YrType.location_name AS location_name,
+  YrType.precipitation AS precipitation,
+  YrType.wind_speed AS wind_speed,
+  YrType.temperature AS temperature,
+  YrType.air_pressure AS air_pressure
+FROM
+  SlackType 
+  LEFT JOIN YrType ON
+    ((SlackType.timestamp > YrType.time_from) AND (SlackType.timestamp < YrType.time_to))
+WHERE
+  SlackType.channel_name IS NOT NULL;
+```
+
 ## Eksempler
 
 Hvis datapunktet er av typen `ExampleType`, og ser ut som
