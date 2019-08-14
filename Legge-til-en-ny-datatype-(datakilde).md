@@ -76,7 +76,7 @@ Gi datasettet et passende og lesbart navn øverst på siden og trykk save.
 Så må du sette opp et refresh schedule for SPICE. Trykk på datasettet du lagde og velg `Schedule refresh`.
 Sett opp et passende intervall, `hourly` eller `daily`.
 Til slutt må du dele datasettet med alle som skal ha tilgang. Hvis du ikke vet hvem dette er kan du spørre
-i `#dataplattform` på Slack.
+i `#dataplattform` på Slack. En fin referanse er listen med folk som har tilgang til `Dataplattform-prod`-dashboardet, men vær litt mer konservativ hvis det er noe sensitiv informasjon.
 
 Hvis du skal lage et datasett ved å kombinere to tabeller kan du bruke QuickSight sin visuelle JOIN editor, eller skrive ditt eget query. Hvis du skal JOINe på noe annet enn likhet må du skrive ditt eget query. Eksempel:
 ```sql
