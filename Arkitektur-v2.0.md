@@ -1,5 +1,3 @@
-# Arkitektur-v2.0
-
 <img src="imgs/arkitektur/v2.0.jpg">
 
 ## Dataflyt
