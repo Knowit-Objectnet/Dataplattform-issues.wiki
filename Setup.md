@@ -1,0 +1,20 @@
+### Programvare
+1. [python 3.7](https://www.python.org/downloads/)
+2. [nodejs and npm](https://www.npmjs.com/get-npm)
+3. [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm), `npm install -g serverless`
+4. [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
+
+### Setup
+1. Få tilgang til AWS
+2. Logge inn og endre passord
+3. kjør `aws configure`
+```
+AWS Access Key ID: xxxxxxxxxxxxxxxxxxxxxxx
+AWS secret Access Key: xxxxxxxxxxxxxxxxxxxxx
+Default region name: eu-central-1
+Default output format: json
+```
+
+### Deploy din første lambda
+1. git clone git@github.com:knowit/Dataplattform-version2.git
+2. Naviger deg til 
