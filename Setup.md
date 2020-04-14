@@ -19,8 +19,8 @@ Default output format: json
 1. Åpne terminalen
 2. Klone repoet `git clone git@github.com:knowit/Dataplattform-version2.git`
 3. Naviger deg til /.../Dataplattform-version2/templates/lambda
-4. Kjør `npm install`
+4. Kjør kommandoen `npm install`
 5. Kjør kommandoen `sls deploy`
 6. Kjør kommandoen `sls invoke -f FUNCTION` (FUNCTION finner du under functions fra forrige steg)
-7. Kjør `sls remove`
+7. Kjør kommandoen `sls remove`
 PS: Dette kan faile hvis noen andre prøver å gjennomføre dette samtidig
