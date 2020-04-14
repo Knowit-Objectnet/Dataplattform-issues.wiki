@@ -12,4 +12,5 @@ Dev og test skal være på samme AWS-account, mens Prod skal være på en accoun
 ### Repoer
 * [Dataplattform-v2.0](https://github.com/knowit/Dataplattform-version2)
 * [Dataplattform-v2.0-infrastructure](https://github.com/knowit/DataplattformV2-infrastructure)
+* [Dataplattform-v2.0-API](https://github.com/knowit/DataplattformV2-API)
 * [Dataplattform-Hardware](https://github.com/knowit/Dataplattform-Hardware)
