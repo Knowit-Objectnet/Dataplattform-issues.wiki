@@ -1,8 +1,6 @@
-#Datalake
-
 Datalaken består av tre forskjellige levler som alle er definert gjennom mapper. Man kan gi en lambda tilgang til spesifikke mapper i AWS.
 
-##Struktur
+## Struktur
 ├──raw
 └──structured
 |  ├──level-1
