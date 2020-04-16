@@ -2,10 +2,16 @@ Datalaken består av tre forskjellige levler som alle er definert gjennom mapper
 
 ## Struktur
 ```
-├──raw
-└──structured
+├──data
 |  ├──level-1
 |  |  └──yr_weather
+|  |  |  ├──raw
+|  |  |  |  └──<timestamp>.json
+|  |  |  └──structured
+|  |  |  |  └──<table name>
+|  |  |  |  |  ├──<partition name>
+|  |  |  |  |  |  └──partX.parq
+|  |  |  |  |  └──_metadata
 |  ├──level-2
 |  |  ├──slack
 |  |  ├──knowit-labs
