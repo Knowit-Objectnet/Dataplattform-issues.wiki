@@ -1,0 +1,1 @@
+En datakatalog for Dataplattform skal opprettes. Datakatalogen skal være en oppdatert fremstilling av hva som finnes i Dataplattform og på hvilket format det er lagret. 
