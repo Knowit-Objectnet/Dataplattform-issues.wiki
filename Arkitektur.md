@@ -1,0 +1,1 @@
+![C4modell](imgs/arkitektur/c4/structurizr-57379-SystemLandscape.png)
