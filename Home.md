@@ -1,9 +1,9 @@
 Velkommen til Dataplattform wiki!
 
 ## Generell info
-[Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
-[Worklog](https://github.com/knowit/Dataplattform-issues/projects/4)
-[System modeller](Arkitektur)
+* [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
+* [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
+* [System modeller](Arkitektur)
 
 ### Miljøer
 Vi har(Kommer til å få) tre forskjellige miljøer.
@@ -18,6 +18,13 @@ Dev og test skal være på samme AWS-account, mens Prod skal være på en accoun
 * [Dataplattform](https://github.com/knowit/Dataplattform)
 * [Dataplattform-infrastructure](https://github.com/knowit/DataplattformV2-infrastructure)
 * [Dataplattform-Hardware](https://github.com/knowit/Dataplattform-Hardware)
+* [Dataplattform-GSuite-Addon](https://github.com/knowit/Dataplattform-GSuite-Addon)
+* [Dataplattform-Machine-Learning](https://github.com/knowit/Dataplattform-Machine-Learning)
+* [Dataplattform-slack-logs](https://github.com/knowit/Dataplattform-slack-logs)
+* [Eventbox-Frontend](https://github.com/knowit/Dataplattform-Eventbooks-Frontend)
+* [Eventbox-Backend](https://github.com/knowit/Dataplattform-Eventbooks-Frontend)
+* [Knowit Folk](https://github.com/knowit/folk-webapp)
+
 
 ### Nyttige resources
 * [Basic aws-resources overview](https://www.youtube.com/watch?v=TkT4iFRkaZk)
