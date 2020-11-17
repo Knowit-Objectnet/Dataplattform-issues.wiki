@@ -6,7 +6,7 @@
 
 ### Setup
 1. Få tilgang til AWS
-2. Logge inn og endre passord
+2. Logge inn og endre passord på nettsiden
 3. kjør `aws configure` i terminalen
 ```
 AWS Access Key ID: xxxxxxxxxxxxxxxxxxxxxxx
