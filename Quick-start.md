@@ -3,19 +3,40 @@ På denne siden finner du det minste du trenger for å starte å utvikle på dat
 ## Programvare
 Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert
 
-### [python 3.7](https://www.python.org/downloads/)
+1. **[python 3.7](https://www.python.org/downloads/)** - 
 Dataplattform bruker Python som utviklingsspråk for all AWS kode.
 
-### [nodejs and npm](https://www.npmjs.com/get-npm)
+2. **[nodejs and npm](https://www.npmjs.com/get-npm)** -
 Du kommer også til å trenge Node.js og NPM som brukes for å installere serverless og plugins til serverless (se nedenfor).
 
-### [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm), `npm install -g serverless@latest-1`
+3. **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm) | `npm install -g serverless@latest-1`** -
 Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester som Azure og AWS. Prosjektet bruker **versjon 1** og det er derfor viktig at du installerer med `@latest-1` som vist. Dette vil sørge for at du har nyeste utgave av V1.
 
-### [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
+4. **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** -
 AWS sin CLI må vøre installert for at Serverless skal kunne deploye AWS.
 
-## Setup
+## Konfigurer utviklingsmiljø
+For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din.
+
+1. **Bruk et [virtual environment](https://docs.python.org/3/library/venv.html#module-venv)** - 
+Den enkleste måten å gjøre dette på er å kjøre kommandoen `python3 -m venv ENV` der `ENV` i utgangspunktet kan være hva som helst, men vi anbefaler `(ENV|env|venv)` da disse allerede finnes i vår `.gitignore`. _Dersom du velger noe annet må du passe på å legge til dette i `.gitignore`._
+
+2. **Installer alle pakkene** -
+Etter at du har satt opp virtual environment og aktivert dette, må du installere alle pakkene du kommer til å trenge for testing. Se [[Packages]] for mer informasjon om hvordan installere pakker som er felles. Merk at enkelte av servicene kan erklære egne avhengigheter som også må installeres. Dette gjøres på vanlig måte med `pip install -r requirements.txt` eller, for test-avhengingheter, `pip install -r requirements-test.txt`.
+
+3. **Set opp Visual Studio Code til å bruke Flake8 (Optional)** -
+For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Request'er, anbefales det at du bruker Flake8 til å fikse dette fortløpende. Derfor anbefales det å ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+```json
+{
+    "python.linting.enabled": true,
+    "python.linting.flake8Enabled": true,
+    "python.linting.flake8Args": [
+        "--max-line-length=120"
+    ],
+}
+```
+
+## Setup AWS
 1. Få tilgang til AWS
 2. Logge inn og endre passord på nettsiden
 3. kjør `aws configure` i terminalen
@@ -30,7 +51,7 @@ Default output format: json
 1. Åpne terminalen
 2. Klone repoet `git clone git@github.com:knowit/Dataplattform-version2.git`
 3. Naviger deg til /.../Dataplattform-version2/templates/lambda
-4. Kjør kommandoen `npm install` - Dette vil installere plugins til Serverless
+4. Kjør kommandoen `npm install` (Dette vil installere plugins til Serverless)
 5. Kjør kommandoen `sls deploy`
 6. Kjør kommandoen `sls invoke -f FUNCTION` (FUNCTION finner du under functions fra forrige steg)
 7. Kjør kommandoen `sls remove`
