@@ -1,6 +1,7 @@
 Velkommen til Dataplattform wiki!
 
 ## Generell info
+* [[Quick start]]
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 * [System modeller](Arkitektur)
@@ -31,3 +32,4 @@ Dev og test skal være på samme AWS-account, mens Prod skal være på en accoun
 * [Serverless doc](https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/)
 * [AWS Cloudformation doc](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html)
 * [Hello world for aws-lambda serverless](https://github.com/knowit/Dataplattform-version2/blob/master/templates/lambda/serverless.yml)
+* [Boto3 reference documentation](https://boto3.amazonaws.com/v1/documentation/api/latest/reference/services/index.html)
