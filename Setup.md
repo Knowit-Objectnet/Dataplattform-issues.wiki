@@ -1,7 +1,7 @@
 ### Programvare
 1. [python 3.7](https://www.python.org/downloads/)
 2. [nodejs and npm](https://www.npmjs.com/get-npm)
-3. [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm), `npm install -g serverless`
+3. [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm), `npm install -g serverless@latest-1`
 4. [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
 
 ### Setup
