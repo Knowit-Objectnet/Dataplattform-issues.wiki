@@ -13,7 +13,7 @@ Du kommer også til å trenge Node.js og NPM som brukes for å installere server
 Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester som Azure og AWS. Prosjektet bruker **versjon 1** og det er derfor viktig at du installerer med `@latest-1` som vist. Dette vil sørge for at du har nyeste utgave av V1.
 
 4. **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** -
-AWS sin CLI må vøre installert for at Serverless skal kunne deploye AWS.
+AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
 
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din.
