@@ -25,7 +25,7 @@ Den enkleste måten å gjøre dette på er å kjøre kommandoen `python3 -m venv
 Etter at du har satt opp virtual environment og aktivert dette, må du installere alle pakkene du kommer til å trenge for testing. Se [[Packages]] for mer informasjon om hvordan installere pakker som er felles. Merk at enkelte av servicene kan erklære egne avhengigheter som også må installeres. Dette gjøres på vanlig måte med `pip install -r requirements.txt` eller, for test-avhengingheter, `pip install -r requirements-test.txt`.
 
 3. **Set opp Visual Studio Code til å bruke Flake8 (Optional)** -
-For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Request'er, anbefales det at du bruker Flake8 til å fikse dette fortløpende. Derfor anbefales det å ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Request'er, anbefales det at du bruker Flake8 til å fikse dette fortløpende. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
     "python.linting.enabled": true,
