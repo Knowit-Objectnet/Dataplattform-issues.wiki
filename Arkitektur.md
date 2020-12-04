@@ -1,3 +1,5 @@
+Denne siden inneholder [C4 nivå](https://www.google.com/search?q=c4+level+architecture) dokumentasjon av arkitekturen i systemet.
+
 ## System Landscape
 ![C4 Landskap](imgs/arkitektur/c4/structurizr-57379-SystemLandscape.png)
 #### Containers
