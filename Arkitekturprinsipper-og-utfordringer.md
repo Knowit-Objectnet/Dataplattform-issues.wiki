@@ -4,7 +4,7 @@ For å sikre god kunnskapsoverføring har gjøres et forsøk på å samle arkite
 Det har vært et klart ønske og en visjon om å utarbeid dataplattformen med cloud native skykomponenter og å følge en serverless tankegang så langt det lar seg gjøre. Det er har vært fokus på en løskoblet arkitektur, hvor køer og meldingsystemer har blitt brukt for at tjenestene skal kommunisere mellom hverandre. 
 # CD/CI
 Det har vært et klart ønske om at deployment av tjenestene skal bli mer automatisert ved release på master. En av de store utfordringene er at [felleskomponenter](https://github.com/knowit/Dataplattform/tree/master/packages/common/dataplattform/common) ikke er skilt ut i egne pakker eller repos s.a man i praksis må deploye alle tjenestene når man gjøre endringer i felleskomponentene.
-Det som også har vært en hindring her er at vi ikke har fått konfigurert et dedikert produksjonsmiljø. 
+Det som også har vært en hindring her er at vi ikke har fått konfigurert et dedikert produksjonsmiljø og at det ikke har blitt prioritert store arktitekturendringer. 
 
 # Persondata
 Det jobbes med å ta inn persondata fra tre ulike kilder, CVPartner, UBW og AD. De skal kobles sammen med en uuid-tabell, som inneholder fullt navn, epost og alias, lagret i DynamoDB basert på data fra AD(Active Directory). Data fra CVPartner og aggregert data fra UBW er allerede inne i dataplattformen. 
