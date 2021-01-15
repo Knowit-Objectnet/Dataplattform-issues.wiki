@@ -65,24 +65,12 @@ linkedin_page - id til linkedin siden og navnet på siden
 * JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
 * Navn på kunde burde egentlig vært med i JiraIssueCreated ettersom det finnes når et issue opprettes. Men fra Jira kommer det ikke automatisk med ved opprettelse av issue og derimot blir det lagt manuelt inn i Jira i ettertid. 
 
-### Google Forms
-* Hentes hvert kvarter.
-* Henter spørreskjema info fra Google Forms.
-* Tabeller:
-* google_form - info om spørreskjemaet
-* question - info om hvert spørsmål
-* answer - info om hvert svar
 
-### Bitbucket (Kode.knowit.no)
-* Hentes en gang om dagen
-* Henter alle nye commits fra alle repositories den har tilgang til å lese
-* Foreløpig kun data fra public repositories.
-* For å hente data fra flere repositories kan man legge til en authentication header med credentials til en bruker med tilstrekkelig lesetilgang
-* Tabeller:
-* bitbucket_commit - info om hver commit
-* bitbucket_repository - info om alle repos som har commits
 
 ## Webhook data
+
+### Google Forms/Sheets
+Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketplace/app/dataplattform/754607022705). Henter regneark og svar fra hhv. google sheets og google forms. Lytter ikke på oppdateringer, så man må laste inn manuelt på nytt om man vil oppdatere.
 
 ### Slack
 * Hentes hver time.
