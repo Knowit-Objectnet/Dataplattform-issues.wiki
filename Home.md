@@ -9,10 +9,10 @@ Velkommen til Dataplattform wiki!
 ### Miljøer
 Vi har(Kommer til å få) tre forskjellige miljøer.
 * Prod
-* Test
+* (Test)
 * Dev
 
-Dev og test skal være på samme AWS-account, mens Prod skal være på en account vi ikke har tilgang til og som blir deployet ved en merge til master på github.
+Dev og test skal være på samme AWS-account, mens Prod skal være på en account vi ikke har tilgang til og som blir deployet ved en merge til master på github. Det har ikke vært prioritert å lage et test-miljø, men VPC for produksjonsmiljø er laget og skal være klart for å brukes. 
 
 
 ### Repoer
