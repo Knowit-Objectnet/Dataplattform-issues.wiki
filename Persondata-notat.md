@@ -15,12 +15,15 @@ Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overfø
 #### Origo
 * [Digitalt Allmøte 27. januar 2019](imgs/persondata_notat/20210127-Digitalt-allmote.pdf)
 
+
+#### Retningslinjer
+![Konsekvensene av Schrems II - retningslinjer fra EDPB.png](imgs/persondata_notat/Konsekvensene-av-Schrems-II--retningslinjer-fra-EDPB.png)
+
 #### Foreløpig konklusjon
 - Vise aktivitet og vise at vi har kontroll. 
 - Mye er uklart.
 
 # Implementasjon
-![Konsekvensene av Schrems II - retningslinjer fra EDPB.png](imgs/persondata_notat/Konsekvensene-av-Schrems-II--retningslinjer-fra-EDPB.png)
 
 #### Teknisk
 - Sørge for at data ligger i EU og ikke flyttes
