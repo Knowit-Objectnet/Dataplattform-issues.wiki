@@ -13,7 +13,7 @@
 Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overføres til USA (med noen mulige unntak som beskrevet under): [https://auth0.com/blog/schrems\-2-eu-us-privacy-shield-ruled-invalid/](https://auth0.com/blog/schrems-2-eu-us-privacy-shield-ruled-invalid/)Om man skal legge den strengeste tolkningen til grunn, at all bruk av tjenester fra amerikanske selskaper (som Auth0) eller med amerikanske selskap i eierkjeden, ville ikke bruken av Auth0 være mulig å forsvare.Riksantikvaren antar at siste ord i tolkningen der ikke er sagt, og at man inntil det gir en tydeligere konsekvens for norske offentlige virksomheter kan bruke Auth0 som planlagt.Med i vurderingene var også hvilke personopplysninger som blir registrert i Auth0, og at man tilstreber å minimere data som legger igjen der.Jeg regner med at man kommer tilbake til å vurdere dette på nytt igjen.
 
 #### Origo
-* Digitalt Allmøte 27. januar 2019 ![[20210127 Digitalt allmøte.pdf]]
+* ![Digitalt Allmøte 27. januar 2019](imgs/persondata_notat/20210127%20Digitalt%20allmøte.pdf)
 
 #### Foreløpig konklusjon
 - Vise aktivitet og vise at vi har kontroll. 
