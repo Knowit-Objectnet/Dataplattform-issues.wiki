@@ -20,7 +20,7 @@ Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overfø
 - Mye er uklart.
 
 # Implementasjon
-![[Konsekvensene av Schrems II - retningslinjer fra EDPB.png]]
+![Konsekvensene av Schrems II - retningslinjer fra EDPB.png](imgs/persondata_notat/Konsekvensene-av-Schrems-II--retningslinjer-fra-EDPB.png)
 
 #### Teknisk
 - Sørge for at data ligger i EU og ikke flyttes
