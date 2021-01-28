@@ -25,6 +25,8 @@ Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overfø
 
 # Implementasjon
 
+[Arkitektur](https://miro.com/app/board/o9J_lXfMKb0=/)
+
 #### Teknisk
 - Sørge for at data ligger i EU og ikke flyttes
 - Sikkerhet på alle nivåer (se eksempel DynamoDB)
