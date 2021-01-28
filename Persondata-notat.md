@@ -25,7 +25,7 @@ Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overfø
 #### Teknisk
 - Sørge for at data ligger i EU og ikke flyttes
 - Sikkerhet på alle nivåer (se eksempel DynamoDB)
-![[securing-sensitive-data-in-Amazon-DynamoDB-A.jpg]]
+![securing-sensitive-data-in-Amazon-DynamoDB-A.jpg](imgs/persondata_notat/securing-sensitive-data-in-Amazon-DynamoDB-A.jpg)
 - Følg beste praksis og AWS-dokumentasjon på området
 	- [Navigating GDPR Compliance on AWS](http://d1.awsstatic.com/whitepapers/compliance/GDPR_Compliance_on_AWS.pdf)
 	- [Beste praksis S3](https://docs.aws.amazon.com/AmazonS3/latest/dev/security-best-practices.html)
