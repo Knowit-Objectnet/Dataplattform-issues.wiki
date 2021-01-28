@@ -39,6 +39,7 @@ Vi la tolkningen fra Auth0 selv til grunn, at europeiske Auth0-data ikke overfø
 - Få opp infrastruktur som kode og CD/CI
 - Få opp testmiljø med gode syntetiske testdata
 - Implementerer ikke personsensitivitet nå i første omgang, men arkitekturen støtter det vha. tokenizing/pseudonymisering på sikt.
+- Implementere støtte av sletting av enkelt personer/entries over alle tabeller. 
 
 
 [Klassifisering av konfidensialitet](https://docs.google.com/document/d/13_NJ-Fy6HT-q-_2zEMdMKc6YoyEtQXob0BG_ztjuGnM/edit)
