@@ -15,6 +15,9 @@ Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester
 4. **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** -
 AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
 
+4. [AWS CDK](https://aws.amazon.com/cdk/)
+`sudo npm install -g aws-cdk`
+
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din.
 
@@ -35,8 +38,7 @@ For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Re
     ],
 }
 ```
-4. AWS CDK
-`sudo npm install -g aws-cdk`
+
 
 ## Setup AWS
 1. Få tilgang til AWS
