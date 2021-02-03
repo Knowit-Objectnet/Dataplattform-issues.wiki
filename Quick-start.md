@@ -35,6 +35,8 @@ For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Re
     ],
 }
 ```
+4. AWS CDK
+`sudo npm install -g aws-cdk`
 
 ## Setup AWS
 1. Få tilgang til AWS
