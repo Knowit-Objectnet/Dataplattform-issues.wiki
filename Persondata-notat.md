@@ -57,11 +57,14 @@ Det er krav om at man bl.a. må vurdere beskyttelsesnivået i landet personopply
 - Implementerer ikke personsensitivitet nå i første omgang, men arkitekturen støtter det vha. tokenizing/pseudonymisering på sikt.
 - Implementere støtte av sletting av enkelt personer/entries over alle tabeller. 
 
+#### Links
+- [Where to focus (Security, AWS, reInvent:2019)](https://aws.amazon.com/blogs/security/top-10-security-items-to-improve-in-your-aws-account/)
+- [Where to focus (Security, AWS, reInvent:2020)](https://cloudacademy.com/blog/where-should-you-be-focusing-your-aws-security-efforts/)
+
 
 [Klassifisering av konfidensialitet](https://docs.google.com/document/d/13_NJ-Fy6HT-q-_2zEMdMKc6YoyEtQXob0BG_ztjuGnM/edit)
 * [Filstruktur i S3](https://docs.google.com/document/d/1u8COxyq89aazwhIgC1rJp4cTpNapt-mwK1ArktV3mOw/edit)
 * [Bruk av KMS](https://dev.to/leehambley/using-cryptography-to-protect-pii-in-gdpr-protected-jurisdictions-29kc)
-
 
 #### Organisatorisk
 - #todo 
