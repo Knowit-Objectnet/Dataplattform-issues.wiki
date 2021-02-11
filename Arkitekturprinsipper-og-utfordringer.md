@@ -8,6 +8,8 @@ Det som også har vært en hindring her er at vi ikke har fått konfigurert et d
 
 # Persondata
 Det jobbes med å ta inn persondata fra tre ulike kilder, CVPartner, UBW og AD. De skal kobles sammen med en uuid-tabell, som inneholder fullt navn, epost og alias, lagret i DynamoDB basert på data fra AD(Active Directory). Data fra CVPartner og aggregert data fra UBW er allerede inne i dataplattformen. 
+
+
 Rådata skal bare bli tatt vare på frem til neste gang man henter data for å sikre at man ikke tar vare på persondata unødvendig lenge. 
 Vi tar nå inn aggregert data fra UBW, dvs. at vi ikke lagrer data om hvor mye hver ressurs jobber, men kun hvilke prosjekter de jobber på i sortert rekkefølge. Det vil være ønskelig å ha krypering av persondata og pseudonymisering når man lagrer tabellene s.a utviklerene ikke ser data om andre ansatte. For eksempel vil det være gå an å bruke en global uuid per person som er felles for alle persondata-datakilder og som man også kan kryptere. 
 
