@@ -32,3 +32,4 @@ Datalaken består av tre forskjellige levler som alle er definert gjennom mapper
 ```
 ## SQL
 For å kjøre spørringer på dataen med Amazon Athena må den lagres på en strukturert måte med metadatafiler som har oversikt over strukturen.
+Metadataen blir lagret av AWS Glue. 
