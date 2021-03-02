@@ -2,6 +2,7 @@
 * Som utvikler vil det være nødvendig å deployere tjenester til dev miljøet og til prod miljøet. For kunne konfigurere to profiler fra kommandolinjen må man bruke følgende kommando i AWS CLI
 
 `aws configure --profile account1`
+
 `aws configure --profile account2`
 
 Man må også konfigurere serverless filene til å kunne[ bruke ulike profiler](https://serverless-stack.com/chapters/configure-multiple-aws-profiles.html). Det er også mulig at man kun skal ha mulighet til å deploye til produksjonsmiljøet ved å bruke f.eks github actions. 
