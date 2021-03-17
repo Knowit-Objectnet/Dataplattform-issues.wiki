@@ -1,5 +1,3 @@
-# Reports
-
 Documentation for creating, understanding, and maintaining reports in Dataplattform.
 
 <br><br>
