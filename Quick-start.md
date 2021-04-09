@@ -53,8 +53,7 @@ Default output format: json
 
 ## Deploy din første lambda
 1. Åpne terminalen
-2. Klone repoet `git clone git@github.com:knowit/Dataplattform.git`
-(2.1). Om kloning failer legg til [ssh-key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) til din github-account. 
+2. Klone repoet `git clone git@github.com:knowit/Dataplattform.git` (Om kommunikasjon med github failer - legg til [ssh-key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) til din github-account.) 
 3. Naviger deg til /.../Dataplattform/templates/lambda
 4. Kjør kommandoen `npm install` (Dette vil installere plugins til Serverless)
 5. Kjør kommandoen `sls deploy`
