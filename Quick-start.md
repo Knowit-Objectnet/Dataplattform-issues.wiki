@@ -24,10 +24,13 @@ For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig
 1. **Bruk et [virtual environment](https://docs.python.org/3/library/venv.html#module-venv)** - 
 Den enkleste måten å gjøre dette på er å kjøre kommandoen `python3 -m venv ENV` der `ENV` i utgangspunktet kan være hva som helst, men vi anbefaler `(ENV|env|venv)` da disse allerede finnes i vår `.gitignore`. _Dersom du velger noe annet må du passe på å legge til dette i `.gitignore`._
 
-2. **Installer alle pakkene** -
+2. **Aktiver det virtuelle miljøet** -
+Virtual environments kan aktiveres ved å navigere til mappen som inneholder det virtuelle miljøet (`ENV|env|venv`, eller det navnet du selv ga mappen), og deretter kjøre kommandoen `Scripts\activate.bat`. Det virtuelle miljøet kan deaktiveres med å kjøre kommandoen `deactivate`.
+
+3. **Installer alle pakkene** -
 Etter at du har satt opp virtual environment og aktivert dette, må du installere alle pakkene du kommer til å trenge for testing. Se [[Packages]] for mer informasjon om hvordan installere pakker som er felles. Merk at enkelte av servicene kan erklære egne avhengigheter som også må installeres. Dette gjøres på vanlig måte med `pip install -r requirements.txt` eller, for test-avhengingheter, `pip install -r requirements-test.txt`.
 
-3. **Set opp Visual Studio Code til å bruke Flake8 (Optional)** -
+4. **Set opp Visual Studio Code til å bruke Flake8 (Optional)** -
 For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Request'er, anbefales det at du bruker Flake8 til å fikse dette fortløpende. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
