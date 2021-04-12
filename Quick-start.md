@@ -60,3 +60,11 @@ Default output format: json
 6. Kjør kommandoen `sls invoke -f FUNCTION` (FUNCTION finner du under functions fra forrige steg)
 7. Kjør kommandoen `sls remove`
 PS: Dette kan faile hvis noen andre prøver å gjennomføre dette samtidig
+
+
+## Kjøre tester
+1. Installer pytest med kommandoen `pip install -U pytest`
+2. Sørg for at virtual environment er aktivert
+3. Naviger til tjenesten du ønsker å teste, f. eks `cd services/ingestion/ubwCustomerPerResource`
+4. Hvis det er første gang du tester tjenesten, sørg for at alle requirements er installert ved å kjøre kommandoen `pip install -r requirements.txt` og `pip install -r requirements-test.txt`
+5. Kjør kommandoen `pytest`
