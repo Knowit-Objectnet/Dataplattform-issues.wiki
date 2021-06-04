@@ -8,7 +8,7 @@ Velkommen til Dataplattform wiki!
 * [Tjenester og sammenhenger](Tjenester og sammenhenger)
 
 ### Miljøer
-Vi har(Kommer til å få) tre forskjellige miljøer.
+Vi har to forskjellige miljøer.
 * Prod
 * (Test)
 * Dev
@@ -18,13 +18,8 @@ Dev og test skal være på samme AWS-account, mens Prod skal være på en accoun
 
 ### Repoer
 * [Dataplattform](https://github.com/knowit/Dataplattform)
-* [Dataplattform-infrastructure](https://github.com/knowit/DataplattformV2-infrastructure)
-* [Dataplattform-Hardware](https://github.com/knowit/Dataplattform-Hardware)
 * [Dataplattform-GSuite-Addon](https://github.com/knowit/Dataplattform-GSuite-Addon)
-* [Dataplattform-Machine-Learning](https://github.com/knowit/Dataplattform-Machine-Learning)
 * [Dataplattform-slack-logs](https://github.com/knowit/Dataplattform-slack-logs)
-* [Eventbox-Frontend](https://github.com/knowit/Dataplattform-Eventbooks-Frontend)
-* [Eventbox-Backend](https://github.com/knowit/Dataplattform-Eventbooks-Frontend)
 * [Knowit Folk](https://github.com/knowit/folk-webapp)
 
 
