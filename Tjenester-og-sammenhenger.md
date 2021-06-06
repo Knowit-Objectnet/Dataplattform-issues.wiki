@@ -1,6 +1,6 @@
 
 ## Dataflyt på komponentnivå
-Vi bruker en system av flere ![lambdafunksjoner](https://aws.amazon.com/lambda/)[lambdafunksjoner](https://aws.amazon.com/lambda/), ![køer](https://aws.amazon.com/sqs/) og ![pub/sub-topics](https://aws.amazon.com/sns/) og ![S3](https://aws.amazon.com/s3/)-bøtter for å bygge opp vår pipeline for datainnhentning. 
+Vi bruker en system av flere [lambdafunksjoner](https://aws.amazon.com/lambda/), ![køer](https://aws.amazon.com/sqs/) og ![pub/sub-topics](https://aws.amazon.com/sns/) og ![S3](https://aws.amazon.com/s3/)-bøtter for å bygge opp vår pipeline for datainnhentning. 
 ![CVPartner data pipeline](imgs/tjenester/cv-partner-ingest-pipeline.png)
 
 Illustrasjonen er et eksempel på hvordan man fra en datakilde henter data inn til dataplattformen. 
