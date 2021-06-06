@@ -5,7 +5,7 @@ Velkommen til Dataplattform wiki!
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 * [System modeller](Arkitektur)
-* [Tjenester og sammenhenger](Tjenester og sammenhenger)
+* [[Tjenester og sammenhenger]]
 
 ### Miljøer
 Vi har to forskjellige miljøer.
