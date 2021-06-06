@@ -6,7 +6,7 @@ Datalaken består av tre forskjellige levler som alle er definert gjennom mapper
    ├──level-1
    |  └──yr_weather
    |     ├──raw
-   |     |  └──<timestamp>.json
+   |     |  └──<random>.json
    |     └──structured
    |        └──<table name>
    |           ├──<partition name>

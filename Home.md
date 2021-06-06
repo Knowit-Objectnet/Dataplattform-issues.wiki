@@ -2,24 +2,23 @@ Velkommen til Dataplattform wiki!
 
 ## Generell info
 * [[Quick start]]
+* [[Tjenester og sammenhenger]]
+* [System modeller](Arkitektur)
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
-* [System modeller](Arkitektur)
-* [[Tjenester og sammenhenger]]
 
 ### Miljøer
 Vi har to forskjellige miljøer.
 * Prod
-* (Test)
 * Dev
 
-Dev og test skal være på samme AWS-account, mens Prod skal være på en account vi ikke har tilgang til og som blir deployet ved en merge til master på github. Det har ikke vært prioritert å lage et test-miljø, men VPC for produksjonsmiljø er laget og skal være klart for å brukes. 
+Dev er på en AWS-account, mens Prod skal være på en account vi alle utviklerne ikke har tilgang til og som blir deployet ved en merge til master på github. Det har ikke vært prioritert å lage et test-miljø. Produksjonsmiljø er på i ferd med å bli satt opp.
+
 
 
 ### Repoer
 * [Dataplattform](https://github.com/knowit/Dataplattform)
 * [Dataplattform-GSuite-Addon](https://github.com/knowit/Dataplattform-GSuite-Addon)
-* [Dataplattform-slack-logs](https://github.com/knowit/Dataplattform-slack-logs)
 * [Knowit Folk](https://github.com/knowit/folk-webapp)
 
 

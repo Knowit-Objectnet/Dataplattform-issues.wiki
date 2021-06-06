@@ -19,37 +19,12 @@
 * Tabeller: 
 * yr - detaljert info om været
 
-### LinkedIn Daily
-* Hentes hver dag.
-* Statistikk om Knowit sine LinkedIn sider daglig.
-* Tabeller: 
-* linkedin_daily_shares - daglige delinger, impressions, unike impressions, clicks, engagements, likes og kommentarer
-* linkedin_daily_page_views_unique - unike visninger på knowit sider: main, overview, jobs, career, people, life, insights, about
-* linkedin_daily_page_views - visninger på knowit sider: main, overview, jobs, career, people, life, insights, about
-* linkedin_daily_follower_gain - antall organiske og betalte følgere knowit har økt med
-linkedin_page - id til linkedin siden og navnet på siden
-
-### LinkedIn Total
-* Hentes hver dag.
-* Statistikk om Knowit sine LinkedIn sider totalt oppsummert.
-* Tabeller: 
-* linkedin_total_share_stats - totalt antall delinger, impressions, unike impressions, clicks, engagements, sjare_mentions, likes
-* linkedin_stats, linkedin_desktop_stats - totalt antall visninger for desktop: alt totalt, jobs, careers, life_at, insights, about, people, overview
-* linkedin_mobile_stats - totalt antall visninger for mobil: alt totalt, jobs, careers, life_at, insights, about, people, overview
-* linkedin_all_stats - totalt antall visninger for både desktop og mobil: alt totalt, jobs, careers, life_at, insights, about, people, overview
-* linkedin_page - id til linkedin siden og navnet på siden
-
 ### UBW Fagtimer
 * Hentes hver uke.
 * Totalt antall fagtimer som brukes hver uke.
 * Tabeller: 
 * ubw_fagtimer - fagtimer brukt hver uke
 
-### AD antall ansatte
-* Hentes hver dag.
-* Antall ansatte i Objectnet.
-* Tabeller: 
-* ad_users - samling av de ulike ansatte vi teller, som vi anser å være en del av objectnet
 
 ### Google Calendar
 * Hentes hver time.
@@ -86,6 +61,7 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 * github_commit - commit og brukernavnet til den som committed
 * github_repository - info om repository 
 
+# (Udatert)
 ### Event nettside
 * Hentes live.
 * Bruker kan stemme på et event og administrere egne eventer.

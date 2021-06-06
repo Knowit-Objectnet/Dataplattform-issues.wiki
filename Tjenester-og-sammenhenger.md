@@ -1,14 +1,18 @@
 
 ## Dataflyt på komponentnivå
 Vi bruker en system av flere [lambdafunksjoner](https://aws.amazon.com/lambda/), [køer](https://aws.amazon.com/sqs/) og [pub/sub-topics](https://aws.amazon.com/sns/) og [S3](https://aws.amazon.com/s3/)-bøtter for å bygge opp vår pipeline for datainnhentning. 
-[CVPartner data pipeline](imgs/tjenester/cv-partner-ingest-pipeline.png)
+![CVPartner data pipeline](imgs/tjenester/cv-partner-ingest-pipeline.png)
 
 Illustrasjonen er et eksempel på hvordan man fra en datakilde henter data inn til dataplattformen. 
 1. I dette eksempelet har vi brukt pipelinen definert for data som kommer fra [CVPartner](cv.knowit.no). Knowit Objectnet lagrer og vedlikeholder cver for alle ansatte i denne tjenesten. Dataene er tilgjengelige via et REST API med en api-nøkkel. Vi ønsker tilgjengeliggjøre denne dataen i dataplattformen for å kunne sammenstille den med 
    data fra andre fagkilder og for å enkelt kunne bruke data videre i andre applikasjoner. 
 2. [Ingest Lambda](https://github.com/knowit/Dataplattform/blob/master/services/ingestion/cvPartner/cv_partner_ingest_lambda.py): En lambda funksjon er satt opp til å hente rådata fra dette REST APIet en gang i uken. 
 Rådataene lagres i [S3]() i json-format. Datablobben har en entry per person.  Data som lagres av den initielle Ingest Lambdaen skal helst skal være så lite vasket som mulig, ref. rådata, slik at man i senere steg kan hente ut den data man vil ha.
-Hver datakilde har sin egen filsti i S3, og ellers er dataene delt opp i tre nivå etter [sensitivitet](Filstruktur.md).
+Hver datakilde har sin egen filsti i S3. Rådata for CVPartner lagres under:
+   
+   `level-3/cvpartner/raw`
+
+Ellers er dataene delt opp i tre nivå etter [sensitivitet](Filstruktur.md)
 De to neste stegene er markert med paranteser fordi de ikke er felles for alle lambdasystemene, men for helheten av presentasjonen er de med.
    
 3. ([Download Lambda](https://github.com/knowit/Dataplattform/blob/master/services/utils/downloadToBucket/download_to_bucket.py): Fra REST API til CVPartner er det også mulig å hente CV'er på to ulike språk (norsk/engelsk) og formater (pdf/docx).
@@ -21,7 +25,9 @@ For å gjøre disse tilgjengelige i dataplattformen har vi laget en egen lambda 
 Hver datakilde-integrasjon har hver sin kø. Definisjonen på en kø i serverless kan man finne under `EventQueue` i [serverless-filen](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/cvPartner/serverless.yml) til cvpartner.   
 Ingest Lambda-funksjonen poster en melding på køen når det blir lagret en ny rådata fil og hvor den kan blir lagret, i form av et filsti.
 6. Process Lambda: Denne funksjonen har ansvar for å vaske og post-prosessere data fra råformatet json til [parquet](https://parquet.apache.org/).
-7. Parquet data fra Process Lambda blir lagret i S3. Parquet formatet er valgt på grunn av sine gode egenskaper knyttet til kompression og ytelse. 
+7. Parquet data fra Process Lambda blir lagret i S3. 
+`level-3/cvpartner/structured/`   
+Parquet formatet er valgt på grunn av sine gode egenskaper knyttet til kompression og ytelse. 
 8. Når Processor Lambda-funksjonen er ferdig med å lage parquet-filer så sender den en melding på en [topic](https://github.com/knowit/Dataplattform/blob/develop/services/infrastructure/events/serverless.yml).
 Dette er en pub/sub-tjeneste som gjør at brukere at dataplattformen kan få beskjed dersom data fra en datakilde blir oppdatert. 
 9. AWS Glue er en AWS mananged ETL tjeneste som vi bruker som "database" på toppen av S3. Det er ikke en database i ordets rette forstand, men den har funksjonalitet som gjør at den kan oppdage og vedlikeholde 
