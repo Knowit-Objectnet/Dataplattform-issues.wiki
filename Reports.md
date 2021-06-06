@@ -3,7 +3,7 @@ Documentation for creating, understanding, and maintaining reports in Dataplattf
 ## What is a "report"
 
 A Dataplattform report is a stored SQL query string with an assigned endpoint to run and return the query result.
-
+It can be viewed as a materialized view, as the query result is stored in a csv-file and updated when then source data is updated
 ## Where can I find existing reports
 
 [dev.dataplattform.knowit.no](https://dev.dataplattform.knowit.no/) contains a Swagger UI that you can use to query reports.
