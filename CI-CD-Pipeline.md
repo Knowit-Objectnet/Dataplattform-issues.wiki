@@ -47,5 +47,5 @@ Flyten er implementert på følgende måte:
 
 ### Produksjonssetting
 
-![CICD pipeline 3](imgs/cicd/cicd2.png)
+![CICD pipeline 3](imgs/cicd/cicd3.png)
 
