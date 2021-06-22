@@ -1,0 +1,86 @@
+For at infrastrukturkoden skal være miljø- og konto-agnostisk vil konto-spesifikke parametere settes opp manuelt i Parameter Store i AWS Systems Manager. Dette gjør at Dataplattform i teorien skal kunne settes opp i et hvilken hvilken som helst AWS-konto.
+
+
+## Parametere
+
+### API
+
+#### `/{STAGE}/USEA1/sslIdentifier`
+Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`
+
+#### `/{STAGE}/dataApi/cognitoAuthUrl`
+Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være `auth.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
+
+#### `/{STAGE}/cloudfrontApiDist/distributionAlias`
+Dette er routen til API'et. Kan for eksempel være `api.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
+
+### CvPartner
+
+#### `/{STAGE}/cvPartnerPoller/cv_partner_api_token`
+
+#### `/{STAGE}/cvPartnerPoller/cv_partner_objectnet_id`
+
+#### `/{STAGE}/cvPartnerPoller/cv_partner_sor_id`
+
+
+
+### GitHub
+
+#### `/{STAGE}/github/github_api_token`
+
+#### `/{STAGE}/github/github_shared_secret`
+
+
+
+### GoogleEvent
+
+#### `/{STAGE}/googleEventPoller/calendarIds`
+#### `/{STAGE}/googleEventPoller/credentials`
+#### `/{STAGE}/googleEventPoller/last_poll_time_knowit.no_63rtu1seerufqsdhc4avduoggk-group.calendar.google.com`
+#### `/{STAGE}/googleEventPoller/last_poll_time_knowit.no_rsgaebrj8ihghga8scoqu5i6c0-group.calendar.google.com`
+
+
+### JiraSales
+
+#### `/{STAGE}/jiraSalesWebhook/jira_sales_password`
+#### `/{STAGE}/jiraSalesWebhook/jira_sales_search_url`
+#### `/{STAGE}/jiraSalesWebhook/jira_sales_username`
+#### `/{STAGE}/jiraSalesWebhook/jira_sales_webhook_url`
+#### `/{STAGE}/jiraSalesWebhook/jira_sales_webhook_secret`
+
+
+
+### Slack
+
+#### `/{STAGE}/slackAlarmForwarder/slack_callback_url`
+#### `/{STAGE}/slackWebhook/slack_app_token`
+#### `/{STAGE}/slackWebhook/slack_signing_secret`
+
+
+
+### Twitter
+
+#### `/{STAGE}/twitterPoller/twitter_access_secret`
+#### `/{STAGE}/twitterPoller/twitter_access_token`
+#### `/{STAGE}/twitterPoller/twitter_consumer_key`
+#### `/{STAGE}/twitterPoller/twitter_consumer_secret`
+
+
+
+### UbwCustomerPerResource
+
+#### `/{STAGE}/ubwCustomerPerResource/UBW_CLIENT`
+#### `/{STAGE}/ubwCustomerPerResource/UBW_PASSWORD`
+#### `/{STAGE}/ubwCustomerPerResource/UBW_TEMPLATE_ID`
+#### `/{STAGE}/ubwCustomerPerResource/UBW_URL`
+#### `/{STAGE}/ubwCustomerPerResource/UBW_USERNAME`
+
+
+
+### UbwFagtime
+
+#### `/{STAGE}/ubwFagtimePoller/UBW_CLIENT`
+#### `/{STAGE}/ubwFagtimePoller/UBW_PASSWORD`
+#### `/{STAGE}/ubwFagtimePoller/UBW_TEMPLATE_ID`
+#### `/{STAGE}/ubwFagtimePoller/UBW_URL`
+#### `/{STAGE}/ubwFagtimePoller/UBW_USERNAME`
