@@ -11,7 +11,7 @@ Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette sette
 #### `/{STAGE}/DataAPI/cognitoAuthUrl`
 Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være `auth.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
 
-#### `/{STAGE}/cloudfrontApiDist/distributionAlias`
+#### `/{STAGE}/cloudfront-api-dist/distributionAlias`
 Dette er routen til API'et. Kan for eksempel være `api.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
 
 #### `/{STAGE}/cloudfront-raw-storage/distributionAlias`
