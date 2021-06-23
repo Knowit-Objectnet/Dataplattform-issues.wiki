@@ -6,7 +6,7 @@ For at infrastrukturkoden skal være miljø- og konto-agnostisk vil konto-spesif
 ### API
 
 #### `/{STAGE}/USEA1/sslIdentifier`
-Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`. Denne parameteren må være i regionen `us-east-1`.
+Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`. Denne parameteren må være i regionene `eu-central-1` og `us-east-1`.
 
 #### `/{STAGE}/DataAPI/cognitoAuthUrl`
 Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være `auth.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
