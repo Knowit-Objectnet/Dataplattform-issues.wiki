@@ -14,6 +14,9 @@ Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være 
 #### `/{STAGE}/cloudfrontApiDist/distributionAlias`
 Dette er routen til API'et. Kan for eksempel være `api.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
 
+#### `/{STAGE}/fileStorageDistribution/distributionAlias`
+Dette er routen til Storage. Kan for eksempel være `storage.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
+
 ### CvPartner
 
 #### `/{STAGE}/cvPartnerPoller/cv_partner_api_token`
