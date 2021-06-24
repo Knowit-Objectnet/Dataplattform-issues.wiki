@@ -11,7 +11,7 @@ Omfatter flere kategorier. Data som kan inneholde informasjon om personer, men d
 Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign. Kildene under dette tilgangsnivået er 
 ### `github/*`
 Informasjon om repoer i Knowits offentlige github-prosjekter lagres. Brukernavn på github vil være med i data som henter her
-### `googleEvents/*
+### `googleEvents/*`
 Events fra Knowit Fagkalender og Eventkalender.
 ### `slack/*`
 Slack-reactions/emojies for public kanaler blir lagret. 
