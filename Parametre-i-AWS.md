@@ -1,5 +1,7 @@
 For at infrastrukturkoden skal være miljø- og konto-agnostisk vil konto-spesifikke parametere settes opp manuelt i Parameter Store i AWS Systems Manager. Dette gjør at Dataplattform i teorien skal kunne settes opp i et hvilken hvilken som helst AWS-konto.
 
+Parametere skal ha følgende format: `/{STAGE}/{SERVICE}/{NAME}`
+
 
 ## Parametere
 
