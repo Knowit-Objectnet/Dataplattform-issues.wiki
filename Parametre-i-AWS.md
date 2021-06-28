@@ -30,6 +30,7 @@ Dette er routen til Storage. Kan for eksempel være `storage.dataplattform.knowi
 
 #### `/{STAGE}/cvPartnerPoller/cv_partner_sor_id`
 
+#### `/{STAGE}/cvPartnerPoller/cv_partner_url`
 
 
 ### GitHub
