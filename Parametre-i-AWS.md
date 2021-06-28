@@ -92,3 +92,10 @@ Dette er routen til Storage. Kan for eksempel være `storage.dataplattform.knowi
 #### `/{STAGE}/ubwFagtimePoller/UBW_TEMPLATE_ID`
 #### `/{STAGE}/ubwFagtimePoller/UBW_URL`
 #### `/{STAGE}/ubwFagtimePoller/UBW_USERNAME`
+
+
+
+### Kompetansekartlegging
+
+#### `/{STAGE}/kompetansekartlegging/kompetansekartlegging_api_key`
+#### `/{STAGE}/kompetansekartlegging/kompetansekartlegging_api_url`
