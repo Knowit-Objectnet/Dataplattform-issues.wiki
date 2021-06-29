@@ -22,6 +22,11 @@ Dette er routen til API'et. Kan for eksempel være `api.dataplattform.knowit.no`
 #### `/{STAGE}/cloudfront-raw-storage/distributionAlias`
 Dette er routen til Storage. Kan for eksempel være `storage.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53. Denne parameteren må være i regionen `us-east-1`.
 
+### Cognito
+
+#### `/{STAGE}/cognito/UserPoolClientId`
+Inneholder client id som brukes i documentation stacken.
+
 ### CvPartner
 
 #### `/{STAGE}/cvPartnerPoller/cv_partner_api_token`
