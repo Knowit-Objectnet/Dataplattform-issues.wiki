@@ -11,7 +11,7 @@ Parametere skal ha følgende format: `/{STAGE}/{SERVICE}/{NAME}`
 Dette er routen til API dokumentasjonen. Kan for eksempel være `dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53. Denne parameteren må være i regionene `eu-central-1` og `us-east-1`.
 
 #### `/{STAGE}/USEA1/sslIdentifier`
-Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`. Denne parameteren må være i regionene `eu-central-1` og `us-east-1`.
+Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`. Sertifikatet lagret i denne parameteren kommer fra Certificate Manager i US-east-1.
 
 #### `/{STAGE}/DataAPI/cognitoAuthUrl`
 Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være `auth.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
