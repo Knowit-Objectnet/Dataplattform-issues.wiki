@@ -1,3 +1,4 @@
+
 ## Kommando
 
 Før du skal deploye Dataplattform i en ny AWS-konto, eller om du skal konfigurere parametere i et eksisterende oppsett, så kan du bruke [Dataplattform kommandoen](https://github.com/knowit/Dataplattform-issues/wiki/dataplattform.cli) `dataplattform configure --stage {STAGE} --config-file {PATH}`. Kommandoen vil sette alle SSM parametere som er oppgitt i config-filen.
@@ -5,6 +6,8 @@ Før du skal deploye Dataplattform i en ny AWS-konto, eller om du skal konfigure
 ## Filformat
 
 Filen må være en hierarkisk yaml-fil på formatet **stage -> service -> parameter-name**. Hver parameter må ha en `Value` property, og en valgfri `Type` property som kan enten være `String`, `StringList` eller `SecureString`. Hvis `Type` ikke er oppgitt vil den bli satt til å være `String`.
+
+**For en full liste over parametere som kan konfigureres, se [Parametere i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Parametre-i-AWS)**
 
 ````
 {STAGE}:
