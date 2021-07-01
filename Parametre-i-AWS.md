@@ -2,6 +2,10 @@ For at infrastrukturkoden skal være miljø- og konto-agnostisk vil konto-spesif
 
 Parametere skal ha følgende format: `/{STAGE}/{SERVICE}/{NAME}`
 
+## Konfigurasjon av parametere
+
+Parametere kan konfigureres manuelt i AWS Systems Manager konsollen, eller så kan du bruke egne [Dataplattform kommandoer](https://github.com/knowit/Dataplattform-issues/wiki/dataplattform.cli). Sistnevnte er mest praktisk når du skal legge inn mange parametere samtidig.
+
 
 ## Parametere
 
