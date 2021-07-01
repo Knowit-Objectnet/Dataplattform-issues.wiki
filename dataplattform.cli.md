@@ -9,7 +9,7 @@ En pakke for samling av alle kommandolinjeverktøy
 
 #### Argumenter
 
-- `config-file`: En hierarkisk yaml-fil som inneholder alle SSM-parametere på formatet `stage -> service -> parameter_name`
+- `config-file`: En hierarkisk yaml-fil som inneholder alle SSM-parametere på formatet `stage -> service_name -> parameter_name`. Alle parametere skal være definert i [Wikien](https://github.com/knowit/Dataplattform-issues/wiki/Parametre-i-AWS).
 - `stage`: Hvilke parametere fra config-filen som skal oppdateres.
 
 
