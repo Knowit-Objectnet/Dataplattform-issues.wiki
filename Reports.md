@@ -35,6 +35,6 @@ You can find the available databases and tables there.
 ```json
 {
   "name": "myUniqueTestReport",
-  "queryString": "select * from dev_database.employeeTable where age = '25'"
+  "queryString": "select * from cv_partner_employees where age = '25'"
 }
 ```
