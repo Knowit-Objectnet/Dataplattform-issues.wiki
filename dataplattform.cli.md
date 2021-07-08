@@ -16,6 +16,8 @@ En pakke for samling av alle kommandolinjeverktøy
 
 `dataplattform deploy --services {LIST_OF_DIRECTORIES} --stage {STAGE} --config-file {CONFIG_FILE} --aws-profile {AWS_PROFILE}`
 
+OBS: Parameteren `aws-profile` virker foreløpig kun for deployment, og ikke for konfigurasjon av SSM-parametere. Derfor er det ikke anbefalt å bruke parameterene `config-file` og `aws-profile` samtidig
+
 #### Argumenter
 
 - `config-file (optional)`: En .yaml fil hvor konfigurasjon for Dataplattform defineres. Se [Konfigurasjonsfil for Dataplattform](https://github.com/knowit/Dataplattform-issues/wiki/Konfigurasjonsfil-for-Dataplattform). Default: `None`
