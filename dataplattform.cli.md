@@ -12,4 +12,18 @@ En pakke for samling av alle kommandolinjeverktøy
 - `config-file`: En .yaml fil hvor konfigurasjon for Dataplattform defineres. Se [Konfigurasjonsfil for Dataplattform](https://github.com/knowit/Dataplattform-issues/wiki/Konfigurasjonsfil-for-Dataplattform)
 - `stage`: Hvilket stage som skal konfigureres
 
+### Deployment av Dataplattform
+
+`dataplattform deploy --services {LIST_OF_DIRECTORIES} --stage {STAGE} --config-file {CONFIG_FILE} --aws-profile {AWS_PROFILE}`
+
+#### Argumenter
+
+- `config-file (optional)`: En .yaml fil hvor konfigurasjon for Dataplattform defineres. Se [Konfigurasjonsfil for Dataplattform](https://github.com/knowit/Dataplattform-issues/wiki/Konfigurasjonsfil-for-Dataplattform). Default: `None`
+- `stage (optional)`: Hvilket stage som skal konfigureres. Default: `dev`
+- `services (optional)`: En liste av mapper hvor det skal søkes etter tjenester som skal deployes. Default: `.`
+- `aws-profile (optional)`: Hvis du har konfigurert serverless med en navngitt aws-profil kan du oppgi navnet på denne her. Default: `None`
+- `remove (optional)`: Hvis dette flagget er oppgitt vil alle de oppgitte tjenestene un-deployes fra aws i stedet for å deployes.
+
+
+
 
