@@ -7,9 +7,11 @@ Målet med denne guiden er at man skal kunne deploye de forskjellige komponenten
 Startsiden din for aws konsollet er [https://kion.awsapps.com/start#/](https://kion.awsapps.com/start#/) Her skal du ha tilgang til de forskjellige miljøene dataplattformen bruker i tillegg til en egen konto som heter Sandbox.
 
 ## Velge domene
-
 Dataplattformen kjører på domenet dataplattform.knowit.no. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge dit eget subdomene av dette og sette opp en peker fra aws prod kontoen til din egen sandbox. Et domene du kan bruke kan f.eks være mittbrukernavn-dev.dataplattform.knowit.no.
 
+Det finnes nå en stack som heter routes, den oppretter en hostedzone ved deployment.
+For at den skal virke er man nødt til å gå i parameter store og lage et hostedzonenavn parametere må passe med formatet:
+${ssm:/${self:custom.stage}/routes/domain_name}
 
 ## Sertifikater
 
