@@ -10,8 +10,8 @@ Dataplattform bruker Python som utviklingsspråk for all AWS kode.
 Du kommer også til å trenge Node.js og NPM som brukes for å installere serverless og plugins til serverless (se nedenfor).
 Node versjon v12.**.*.
 
-3. **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm) | `npm install -g serverless@1.69.0`** -
-Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester som Azure og AWS. Prosjektet bruker **versjon 1.69** og det er derfor viktig at du installerer med `@1.69.0` som vist. Dette vil sørge for at du har korrekt versjon.
+3. **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm) | `npm install -g serverless@2.49.0`** -
+Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester som Azure og AWS. Prosjektet bruker **versjon 2.49.0** og det er derfor viktig at du installerer med `@2.49.0` som vist. Dette vil sørge for at du har korrekt versjon.
 
 4. **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** -
 AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
