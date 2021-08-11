@@ -11,6 +11,9 @@ Parametere kan konfigureres manuelt i AWS Systems Manager konsollen, eller så k
 
 ### API
 
+### `/{STAGE}/routes/domainname`
+Domenenavnet på hostedzonen som routes setter opp ved deployment.
+
 #### `/{STAGE}/api-documentation/distributionAlias`
 Dette er routen til API dokumentasjonen. Kan for eksempel være `dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53. Denne parameteren må være i regionene `eu-central-1` og `us-east-1`.
 
