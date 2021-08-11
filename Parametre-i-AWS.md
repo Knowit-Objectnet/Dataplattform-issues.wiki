@@ -11,7 +11,7 @@ Parametere kan konfigureres manuelt i AWS Systems Manager konsollen, eller så k
 
 ### API
 
-### `/{STAGE}/routes/domainname`
+#### `/{STAGE}/routes/domainname`
 Domenenavnet på hostedzonen som routes setter opp ved deployment.
 
 #### `/{STAGE}/api-documentation/distributionAlias`
