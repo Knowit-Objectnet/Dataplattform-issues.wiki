@@ -26,7 +26,7 @@ Siste steg er å delegere subdomenet fra aws prod kontoen som er ansvarlig for d
 
 ## Parameter store
 
-Parameter store er en tjeneste under Systems Manager i aws. Den bruker man til å lagre parametere utenfor kodebasen. For å kunne deploye tjenestene i dataplattformen må man sette en del av disse her.
+Parameter store er en tjeneste under Systems Manager i aws. Den bruker man til å lagre parametere utenfor kodebasen. For å kunne deploye tjenestene i dataplattformen må man sette en del av disse her. Alle parametere må legges til i eu-central-1. 
 Det finnes en beskrivelse av de nødvendige parameterene her: [Parametere i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Parametre-i-AWS)
 
 ## Deploy-bruker
