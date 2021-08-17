@@ -15,18 +15,22 @@ Parametere kan konfigureres manuelt i AWS Systems Manager konsollen, eller så k
 Domenenavnet på hostedzonen som routes setter opp ved deployment.
 
 #### `/{STAGE}/api-documentation/distributionAlias`
+(Denne erstattes av /routes/domainname)
 Dette er routen til API dokumentasjonen. Kan for eksempel være `dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53. Denne parameteren må være i regionene `eu-central-1` og `us-east-1`.
 
 #### `/{STAGE}/USEA1/sslIdentifier`
 Dette er referansen til SSL sertifikatet som skal brukes til API'et. Dette setter du opp manuelt i AWS Certificate Manager, og deretter legger du inn `identifier` attributten til sertifikatet på følgende format: `certificate/{IDENTIFIER}`. Sertifikatet lagret i denne parameteren kommer fra Certificate Manager i US-east-1.
 
 #### `/{STAGE}/DataAPI/cognitoAuthUrl`
+(Denne erstattes av auth. + /routes/domainname)
 Dette er routen som brukes av Cognito til autentisering. Kan for eksempel være `auth.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
 
 #### `/{STAGE}/cloudfront-api-dist/distributionAlias`
+(Denne erstattes av api + /routes/domainname)
 Dette er routen til API'et. Kan for eksempel være `api.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53.
 
 #### `/{STAGE}/cloudfront-raw-storage/distributionAlias`
+(Denne erstattes av storage + /routes/domainname)
 Dette er routen til Storage. Kan for eksempel være `storage.dataplattform.knowit.no`. Denne routen må legges inn i AWS Route 53. Denne parameteren må være i regionen `us-east-1`.
 
 ### Cognito
