@@ -4,7 +4,7 @@ Vi bruker en system av flere [lambdafunksjoner](https://aws.amazon.com/lambda/),
 ![CVPartner data pipeline](imgs/tjenester/cv-partner-ingest-pipeline.png)
 
 Illustrasjonen er et eksempel på hvordan man fra en datakilde henter data inn til dataplattformen. 
-1. I dette eksempelet har vi brukt pipelinen definert for data som kommer fra [CVPartner](cv.knowit.no). Knowit Objectnet lagrer og vedlikeholder cver for alle ansatte i denne tjenesten. Dataene er tilgjengelige via et REST API med en api-nøkkel. Vi ønsker tilgjengeliggjøre denne dataen i dataplattformen for å kunne sammenstille den med 
+1. I dette eksempelet har vi brukt pipelinen definert for data som kommer fra [CVPartner](www.cv.knowit.no). Knowit Objectnet lagrer og vedlikeholder cver for alle ansatte i denne tjenesten. Dataene er tilgjengelige via et REST API med en api-nøkkel. Vi ønsker tilgjengeliggjøre denne dataen i dataplattformen for å kunne sammenstille den med 
    data fra andre fagkilder og for å enkelt kunne bruke data videre i andre applikasjoner. 
 2. [Ingest Lambda](https://github.com/knowit/Dataplattform/blob/master/services/ingestion/cvPartner/cv_partner_ingest_lambda.py): En lambda funksjon er satt opp til å hente rådata fra dette REST APIet en gang i uken. 
 Rådataene lagres i [S3]() i json-format. Datablobben har en entry per person.  Data som lagres av den initielle Ingest Lambdaen skal helst skal være så lite vasket som mulig, ref. rådata, slik at man i senere steg kan hente ut den data man vil ha.
