@@ -23,7 +23,7 @@ Dev er på en AWS-account, mens Prod skal være på en account vi alle utviklern
 
 
 ### Nyttige linker og AWS ressurser
-Dersom du ikke har vært borti AWS før anbefales det å gjøre litt egen studie for å skjønne hva de ulike tjenesten gjør.
+Dersom du ikke har vært borti AWS før anbefales det å gjøre litt egenstudie for å skjønne hva de ulike tjenestene gjør.
 Det er nyttig å lage seg en konto på f.eks [ACloudGuru](https://acloudguru.com/). 
 Abonnement kan dekkes av Knowit, føres som utlegg. Der er det oppdatert og god informasjon om de ulike AWS tjenestene vi bruker:
 AWS Lambda, SNS, SQS, S3, Cognito, etc.
