@@ -22,7 +22,11 @@ Dev er på en AWS-account, mens Prod skal være på en account vi alle utviklern
 * [Knowit Folk](https://github.com/knowit/folk-webapp)
 
 
-### Nyttige resources
+### Nyttige linker og AWS ressurser
+Dersom du ikke har vært borti AWS før anbefales det å gjøre litt egen studie for å skjønne hva de ulike tjenesten gjør.
+Det er nyttig å lage seg en konto på f.eks [ACloudGuru](https://acloudguru.com/). 
+Abonnement kan dekkes av Knowit, føres som utlegg. Der er det oppdatert og god informasjon om de ulike AWS tjenestene vi bruker:
+AWS Lambda, SNS, SQS, S3, Cognito, etc.
 * [Basic aws-resources overview](https://www.youtube.com/watch?v=TkT4iFRkaZk)
 * [Serverless doc](https://serverless.com/framework/docs/providers/aws/guide/serverless.yml/)
 * [AWS Cloudformation doc](https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html)
