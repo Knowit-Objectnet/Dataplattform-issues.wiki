@@ -24,7 +24,7 @@ For å gjøre disse tilgjengelige i dataplattformen har vi laget en egen lambda 
 5. For å håndtere at meldinger fra Ingest Lambdaen *kan* komme kjapt etter hverandre og derfor unngå at flere lambdafunksjoner skriver til samme fil samtidig har vi innført en FIFO SQS-kø.
 Hver datakilde-integrasjon har hver sin kø. Definisjonen på en kø i serverless kan man finne under `EventQueue` i [serverless-filen](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/cvPartner/serverless.yml) til cvpartner.   
 Ingest Lambda-funksjonen poster en melding på køen når det blir lagret en ny rådata fil og hvor den kan blir lagret, i form av et filsti.
-6. Process Lambda: Denne funksjonen har ansvar for å vaske og post-prosessere data fra råformatet json til [parquet](https://parquet.apache.org/).
+6. Process Lambda: Denne funksjonen har ansvar for å vaske og post-prosessere data fra råformatet json til [parquet](https://parquet.apache.org/). For person-datakildene `CVPartner`, `UBW` og `Kompetansekartleggning` brukes det en dekorator som legger til en unik UUID per person ved å sammenligner PII parametere som epost, navn eller alias fra Active Directory. På den måten blir bare data om person som er i AD lagret i datalaken.
 7. Parquet data fra Process Lambda blir lagret i S3. 
 `level-3/cvpartner/structured/`   
 Parquet formatet er valgt på grunn av sine gode egenskaper knyttet til kompression og ytelse. 
