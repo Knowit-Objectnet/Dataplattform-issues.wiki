@@ -26,9 +26,6 @@ Overordnet har vi valgt å lage en Proof-of-concept med KMS-kryptering. En egen 
 ## Filstruktur for sensitive data
 Sensitive data vil ligge under /level4/*. Alle data her er kryptert med KMS. Se også [[Filstruktur]]
 
-## Hvordan kan vi sikre at drift/dataplattform-utviklere ikke har tilgang til data?
-
-
 # TODO
 - [ ] Sletting av data
 - [ ] Rutiner for on/off-boarding av team-medlemmer
