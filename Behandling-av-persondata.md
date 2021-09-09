@@ -8,10 +8,22 @@ Vi jobber også for å få på plass en bedre organisatorisk struktur for å kun
 # Arkitektur for sensitive data
 Starten på en implementering av sensitive data gjøres i [#481](https://github.com/knowit/Dataplattform-issues/issues/481).
 
-Se [Miro-board](https://miro.com/app/board/o9J_lyfYNjg=/)
+Se [Miro-board](https://miro.com/app/board/o9J_lyfYNjg=/) for arkitektur.
 
-# Filstruktur for sensitive data
+Overordnet har vi valgt å lage en Proof-of-concept med KMS-kryptering. En egen KMS-nøkkel som er koblet til en gruppe i IAM, alle tjenester vi benytter skal da kunne automatisk dekryptere data.
+
+### Styrker
+* Enkel implementasjon. AWS tar seg av all kryptering/dekryptering.
+* Rot-brukere (og andre) kan ha tilgang til data ved å endre IAM-grupper, dette løses vha. CloudTrail og audit på eventuelle endringer og må følges opp.
+
+### Svakheter
+* Utfordringer for debug av kode/data i produksjon, da dataplattform-utviklere/drift ikke har tilgang til dekrypterte data i s3.
+* Har ingen umiddelbar enkel støtte for sletting av data (personsensitivitet).
+
+## Filstruktur for sensitive data
 Sensitive data vil ligge under /level4/*. Alle data her er kryptert med KMS. Se også [[Filstruktur]]
+
+## Hvordan kan vi sikre at drift/dataplattform-utviklere ikke har tilgang til data?
 
 
 # TODO
