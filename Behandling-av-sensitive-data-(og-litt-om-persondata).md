@@ -17,9 +17,9 @@ Overordnet har vi valgt å lage en Proof-of-concept med KMS-kryptering. En egen 
 
 ### Styrker
 * Enkel implementasjon. AWS tar seg av all kryptering/dekryptering.
-* Rot-brukere (og andre) kan ha tilgang til data ved å endre IAM-grupper, dette løses vha. CloudTrail og audit på eventuelle endringer og må følges opp.
 
 ### Svakheter
+* Rot-brukere (og andre) kan ha tilgang til data ved å endre IAM-grupper, dette løses vha. CloudTrail og audit på eventuelle endringer og må følges opp.
 * Utfordringer for debug av kode/data i produksjon, da dataplattform-utviklere/drift ikke har tilgang til dekrypterte data i s3.
 * Har ingen umiddelbar enkel støtte for sletting av data (personsensitivitet).
 
