@@ -8,7 +8,10 @@ Vi jobber også for å få på plass en bedre organisatorisk struktur for å kun
 # Arkitektur for sensitive data
 Starten på en implementering av sensitive data gjøres i [#481](https://github.com/knowit/Dataplattform-issues/issues/481).
 
-Se [Miro-board](https://miro.com/app/board/o9J_lyfYNjg=/) for arkitektur.
+(Arkitektur fra 9. September 2021)
+![Sensitive data i dataplattform](https://user-images.githubusercontent.com/58101/132653853-521b3abc-d2ce-4f76-87ff-4bf63ae7b6ab.jpg)
+
+Se [Miro-board](https://miro.com/app/board/o9J_lyfYNjg=/) for oppdatert arkitektur.
 
 Overordnet har vi valgt å lage en Proof-of-concept med KMS-kryptering. En egen KMS-nøkkel som er koblet til en gruppe i IAM, alle tjenester vi benytter skal da kunne automatisk dekryptere data.
 
