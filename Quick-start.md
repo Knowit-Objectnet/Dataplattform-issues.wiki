@@ -22,7 +22,7 @@ AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din. 
 
-ENV skal settes opp inne i Dataplattform, så det første du må gjøre er å klone repoet ``git clone git@github.com:knowit/Dataplattform.git`
+ENV skal settes opp inne i Dataplattform, så det første du må gjøre er å klone repoet `git clone git@github.com:knowit/Dataplattform.git`
 
 1. **Bruk et [virtual environment](https://docs.python.org/3/library/venv.html#module-venv)** - 
 Den enkleste måten å gjøre dette på er å kjøre kommandoen `python3 -m venv ENV` der `ENV` i utgangspunktet kan være hva som helst, men vi anbefaler `(ENV|env|venv)` da disse allerede finnes i vår `.gitignore`. _Dersom du velger noe annet må du passe på å legge til dette i `.gitignore`._
