@@ -46,7 +46,7 @@ For at du ikke skal få problemer med lint sjekken som utføres på alle Pull Re
 ```
 
 5. **Lag en konfigurasjon for deploymentBucket** -
-Deploymentbuckets må være globalt unike, så hvis du skal deploye dataplattform i din egen sandbox kan du ikke bruke default-navnet til deploymentBucket da dette allerede er i bruk. Lag derfor en yaml fil: `services/infrastructure/deploymentBucket/config.yml`. Inni denne fila skriver du `bucketName: [Legg inn et unikt navn her]`. I tillegg må du deploye denne bøtta ved å kjøre `sls deploy` i mappenivået du opprettet `config.yml`. 
+Deploymentbuckets må være globalt unike, så hvis du skal deploye dataplattform i din egen sandbox kan du ikke bruke default-navnet til deploymentBucket da dette allerede er i bruk. Lag derfor en yaml fil: `services/infrastructure/deploymentBucket/config.yml`. Inni denne fila skriver du `bucketName: [Legg inn et unikt navn her]`. Kjør `npm install` og deploye denne bøtta ved å kjøre `sls deploy` i mappenivået du opprettet `config.yml`. 
 
 ## Setup AWS
 1. Få tilgang til AWS
