@@ -26,7 +26,7 @@ For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig
 Den enkleste måten å gjøre dette på er å kjøre kommandoen `python3 -m venv ENV` der `ENV` i utgangspunktet kan være hva som helst, men vi anbefaler `(ENV|env|venv)` da disse allerede finnes i vår `.gitignore`. _Dersom du velger noe annet må du passe på å legge til dette i `.gitignore`._
 
 2. **Aktiver det virtuelle miljøet** -
-Virtual environments kan aktiveres ved å navigere til mappen som inneholder det virtuelle miljøet (`ENV|env|venv`, eller det navnet du selv ga mappen), og deretter kjøre kommandoen `Scripts\activate.bat`. Det virtuelle miljøet kan deaktiveres med å kjøre kommandoen `deactivate`.
+Virtual environments kan aktiveres ved å navigere til mappen som inneholder det virtuelle miljøet (`ENV|env|venv`, eller det navnet du selv ga mappen), og deretter kjøre kommandoen `Scripts\activate.bat` eller `source bin/activate` hvis du bruker mac. Det virtuelle miljøet kan deaktiveres med å kjøre kommandoen `deactivate`.
 
 3. **Installer alle pakkene** -
 Etter at du har satt opp virtual environment og aktivert dette, må du installere alle pakkene du kommer til å trenge for testing. Se [[Packages]] for mer informasjon om hvordan installere pakker som er felles. Merk at enkelte av servicene kan erklære egne avhengigheter som også må installeres. Dette gjøres på vanlig måte med `pip install -r requirements.txt` eller, for test-avhengingheter, `pip install -r requirements-test.txt`.
