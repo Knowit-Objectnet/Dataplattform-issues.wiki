@@ -7,26 +7,42 @@ Målet med denne guiden er at man skal kunne deploye de forskjellige komponenten
 Startsiden din for aws konsollet er [https://kion.awsapps.com/start#/](https://kion.awsapps.com/start#/) Her skal du ha tilgang til de forskjellige miljøene dataplattformen bruker i tillegg til en egen konto som heter Sandbox.
 
 ## Velge domene
-Dataplattformen kjører på domenet dataplattform.knowit.no. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge dit eget subdomene av dette og sette opp en peker fra aws prod kontoen til din egen sandbox. Et domene du kan bruke kan f.eks være mittbrukernavn-dev.dataplattform.knowit.no.
+Dataplattformen kjører på domenet dataplattform.knowit.no. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge dit eget subdomene av dette og sette opp en peker fra aws prod kontoen til din egen sandbox. Et domene du kan bruke kan f.eks være _mittbrukernavn-dev.dataplattform.knowit.no_.
 
 Det finnes nå en stack som heter routes, den oppretter en hostedzone ved deployment.
 For at den skal virke er man nødt til å gå i parameter store og lage et hostedzonenavn parametere må passe med formatet:
-${ssm:/${self:custom.stage}/routes/domain_name}
+${ssm:/${self:custom.stage}/routes/domain_name} Det vil for eksempel være _/dev/routes/domain_name_
 
 ## Sertifikater
 
-Noen av tjenestene i prosjektet er avhengig av et SSL sertifikat. Derfor må du sette opp et eget sertifikat i din aws sandbox. NB dette må gjøres i regionen us-east-1. For å gjøre det gå til aws console -> certificate manager. Så velger du get started under Provision certificate (public) og når du kommer til domene navn bør du bruke: mittbrukernavn-dev.dataplattform.knowit.no og *.mittbrukernavn-dev.dataplattform.knowit.no
-Velg så validering av sertifikatet ved hjelp av DNS og klikk deg gjennom review til du er ferdig. Gå så tilbake til certificate manager og se at sertifikatet ligger der og er pending validation.
+Noen av tjenestene i prosjektet er avhengig av et SSL sertifikat. Derfor må du sette opp et eget sertifikat i din aws sandbox. NB dette må gjøres i regionen **us-east-1**. 
+* Bytt region til us-east-1
+* aws console --> certificate manager
+* Velg Get started under Provision certificate (public) 
+* Domenenavnet burde være _mittbrukernavn.new-dev.dataplattform.knowit.no_ og _*.mittbrukernavn.new-dev.dataplattform.knowit.no_
+* Velg validering av sertifikatet ved hjelp av DNS og klikk deg gjennom review til du er ferdig. 
+* Gå tilbake til certificate manager og se at sertifikatet ligger der og er pending validation. 
 
-Det neste vi må gjøre er å sette opp en hosted zone i aws tjenesten Route 53. Denne skal ha navnet du akkurat valgte, så mittbrukernavn-dev.dataplattform.knowit.no. Nå vil du se en hosted zone med to records. Den av type NS har fire verdier som ser omtrent slik ut ns-1864.awsdns-41.co.uk. Kopier disse til senere bruk.
+Det neste vi må gjøre er å sette opp en hosted zone i aws tjenesten Route 53. Route 53 er global. 
+* create hosted zone med navnet du akkurat valgte: _mittbrukernavn.new-dev.dataplattform.knowit.no_
+* Du vil se en hosted zone med to records. Den av type NS har fire verdier som ser omtrent slik ut _ns-1864.awsdns-41.co.uk._ 
 
-Når det er gjort går du tilbake til certificate manager for å fortsette valideringen av sertifikatet. Åpne sertifikatet her og trykk på knappen Create record in Route 53 og aksepter. Du skal nå ha en tredje record i din hosted zone.
+Når det er gjort går du tilbake til certificate manager for å fortsette valideringen av sertifikatet. 
+* Åpne sertifikatet her og trykk på knappen Create record in Route 53 og aksepter. Du skal nå ha en tredje record i din hosted zone.
 
-Siste steg er å delegere subdomenet fra aws prod kontoen som er ansvarlig for dataplattform.knowit.no til din aws sandbox. Dette gjør man ved å logge inn i prod konsollet og gå til Route 53 her. Velg så hosted zone med navnet dataplattform.knowit.no. Her må du lage en ny record. Record name er ditt brukernavn slik at det matcher ditt domene. Record type er NS og i value limer du inn de fire verdiene du har fra tidligere. Gå så tilbake til din egen sandbox og certificate manager og sjekk at det blir validert ila ca 10 min.
+Siste steg er å delegere subdomenet fra aws prod kontoen som er ansvarlig for dataplattform.knowit.no til din aws sandbox. (Her kan det være en idé å logge inn i incognito for å kunne være pålogget to steder samtidig.) 
+* Logg inn i aws-kontoen knowit-dataplattform-dev, i prod konsollet og gå til Route 53 her. 
+* Trykk på hosted zones og velg så hosted zone med navnet **new-dev.dataplattform.knowit.no**. 
+* Create Record.
+* Record name er ditt brukernavn slik at det matcher ditt domene. _mittbrukernavn.new-dev.dataplattform.knowit.no_
+* Record type er NS 
+* Value limer du inn de fire verdiene du har fra tidligere som så slik ut: _ns-1864.awsdns-41.co.uk. 
+
+Gå så tilbake til din egen sandbox og certificate manager og sjekk at det blir validert ila ca 10 min.
 
 ## Parameter store
 
-Parameter store er en tjeneste under Systems Manager i aws. Den bruker man til å lagre parametere utenfor kodebasen. For å kunne deploye tjenestene i dataplattformen må man sette en del av disse her. Alle parametere må legges til i eu-central-1. 
+Parameter store er en tjeneste under Systems Manager i aws. Den bruker man til å lagre parametere utenfor kodebasen. For å kunne deploye tjenestene i dataplattformen må man sette en del av disse her. Alle parametere må legges til i **eu-central-1**. 
 Det finnes en beskrivelse av de nødvendige parameterene her: [Parametere i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Parametre-i-AWS)
 
 ## Deploy-bruker
