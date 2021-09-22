@@ -56,17 +56,21 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketplace/app/dataplattform/754607022705). Henter regneark og svar fra hhv. google sheets og google forms. Lytter ikke på oppdateringer, så man må laste inn manuelt på nytt om man vil oppdatere.
 
 ### Slack
-* Hentes hver time.
 * Aktivitet i Slack og Emoji-stemningen.
 * Tabeller: 
 * slack_emoji - emoji type og info om hvor positivt, nøytralt og negativt det anses
 * slack_event - all aktivitet i slack
 
 ### Github
-* Hentes hver time.
 * Aktivitet på Knowit sine Github prosjekter.
 * Tabeller: 
 * github_commit - commit og brukernavnet til den som committed
 * github_repository - info om repository 
 
 ## Level-3
+
+### Active Directory
+* Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
+* Tabeller:
+* active_directory - navn, e-post og nærmeste leder for en ansatt
+* ad_number_of_employees - antall ansatte over tid
