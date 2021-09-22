@@ -2,7 +2,7 @@ Dataplattform har en mengde datakilder som CVPartner, kompetansekartleggingen og
 
 # Databeskyttelsesnivåer
 
-De ferdigprosesserte rådataene representeres som strukturerte tabeller som Athena kan sende spørringer mot. Dataene deles inn i ulike _beskyttelsesnivåer_. Disse beskyttelsesnivåene refereres til som _level-1_, _level-2_ og _level-3_. Jo høyere beskyttelsesnivå, jo strengere tilgangsstyring er det for dataene som ligger der. Level-1 er det laveste beskyttelsesnivået, mens level-3 er det høyeste. Brukere i AWS Cognito tilegnes en gruppe, og gruppen sier noe om hvilke data brukeren kan få tak i. Om en bruker legges til i level-3-gruppen, for eksempel, vil brukeren kunne spørre etter dataene i level-3, men også dataene i level-2 og level-1. Alle gruppeledere for eksempel skal i Knowit Objectnet ha tilgang til dataene i level-3 og nedover. 
+De ferdigprosesserte rådataene representeres som strukturerte tabeller vi kan sende spørringer mot. Dataene deles inn i ulike _beskyttelsesnivåer_. Disse beskyttelsesnivåene refereres til som _level-1_, _level-2_ og _level-3_. Jo høyere beskyttelsesnivå, jo strengere tilgangsstyring er det for dataene som ligger der. Level-1 er det laveste beskyttelsesnivået, mens level-3 er det høyeste. Brukere i AWS Cognito tilegnes en gruppe, og gruppen sier noe om hvilke data brukeren kan få tak i. Om en bruker legges til i level-3-gruppen, for eksempel, vil brukeren kunne spørre etter dataene i level-3, men også dataene i level-2 og level-1. Alle gruppeledere for eksempel skal i Knowit Objectnet ha tilgang til dataene i level-3 og nedover. 
 
 # Datakilder
 
