@@ -9,7 +9,7 @@ De ferdigprosesserte rådataene representeres som strukturerte tabeller vi kan s
 Datakildene for hvert beskyttelsesnivå detaljeres under.
 
 ## Level-1 
-
+Åpne data, som enten er avpersonifisert eller generelle. De implementerte datakildene for dette nivået er er [yr](https://www.yr.no), [knowit labs](https://blogg.knowit.no/) og twitter.   
 ### Twitter
 * Hentes hver dag.
 * Sjekke hvor omtalt Knowit er på Twitter.
@@ -30,6 +30,8 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 * yr - detaljert info om været
 
 ## Level-2
+Omfatter flere kategorier. Data som kan inneholde informasjon om personer, men da er det er persondata som er offentlig tilgjengelig.
+Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign. Kildene under dette tilgangsnivået er 
 
 ### UBW Fagtimer
 * Hentes hver uke.
