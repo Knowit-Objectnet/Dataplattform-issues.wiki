@@ -98,6 +98,15 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 
 ### Kompetansekartleggingen
 * Data (brukersvar) fra kompetansekartleggingen til Objectnet. 
+* Tabeller:
+* kompetansekartlegging_users - informasjon om brukere av kompetansekartleggingen, mer eller mindre en e-post-liste
+* kompetansekartlegging_questions - spørsmålene som brukes i kompetansekartleggingen
+* kompetansekartlegging_categories - metadatatabell som beskriver kategorier o.l. for spørsmålene
+* kompetansekartlegging_answers - inneholder alle svarene for de ansatte
+* kompetansekartlegging_catalogs - vet ikke hva denne er til
 
 ### UBW - Kunder/timer
 * Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke. I tillegg lagres et aggregat av antall timer per kunde over tid. 
+* Tabeller:
+* ubw_customer_per_resource - førte timer den foregående uke per konsulent per kunde
+* ubw_per_project_data - aggregerte timer per kunde
