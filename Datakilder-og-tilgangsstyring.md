@@ -74,3 +74,12 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 * Tabeller:
 * active_directory - navn, e-post og nærmeste leder for en ansatt
 * ad_number_of_employees - antall ansatte over tid
+
+### CVPartner
+* All informasjon om en bruker som finnes i CVPartner. 
+
+### Kompetansekartleggingen
+* Data (brukersvar) fra kompetansekartleggingen til Objectnet. 
+
+UBW - Kunder/timer
+* Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke. I tillegg lagres et aggregat av antall timer per kunde over tid. 
