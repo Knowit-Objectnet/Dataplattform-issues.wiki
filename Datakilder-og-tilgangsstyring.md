@@ -54,8 +54,6 @@ Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign
 * JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
 * Navn på kunde burde egentlig vært med i JiraIssueCreated ettersom det finnes når et issue opprettes. Men fra Jira kommer det ikke automatisk med ved opprettelse av issue og derimot blir det lagt manuelt inn i Jira i ettertid. 
 
-### Google Forms/Sheets
-Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketplace/app/dataplattform/754607022705). Henter regneark og svar fra hhv. google sheets og google forms. Lytter ikke på oppdateringer, så man må laste inn manuelt på nytt om man vil oppdatere.
 
 ### Slack
 * Aktivitet i Slack og Emoji-stemningen.
@@ -74,6 +72,10 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 Informasjon som inneholder persondata. I de fleste tilfeller er dette data fra Knowit Objectnets interne fagsystemer.
 I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](Persondata-notat) for å sikre retten til å 
 bli glemt. 
+
+### Google Forms/Sheets
+* En egenutviklet [add-on](https://github.com/knowit/Dataplattform-GSuite-Addon) sørge for at vi kan få
+importert informasjon fra google sheets og forms. I `level-3` fordi det er fritekstinput som potensielt kan inneholde persondata.
 
 ### Active Directory
 * Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
