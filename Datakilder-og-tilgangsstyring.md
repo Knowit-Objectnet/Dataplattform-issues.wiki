@@ -52,10 +52,6 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 * JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
 * Navn på kunde burde egentlig vært med i JiraIssueCreated ettersom det finnes når et issue opprettes. Men fra Jira kommer det ikke automatisk med ved opprettelse av issue og derimot blir det lagt manuelt inn i Jira i ettertid. 
 
-
-
-## Webhook data
-
 ### Google Forms/Sheets
 Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketplace/app/dataplattform/754607022705). Henter regneark og svar fra hhv. google sheets og google forms. Lytter ikke på oppdateringer, så man må laste inn manuelt på nytt om man vil oppdatere.
 
