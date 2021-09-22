@@ -2,6 +2,8 @@ Dataplattform har en mengde datakilder som CVPartner, kompetansekartleggingen og
 
 # Databeskyttelsesnivåer
 
+De ferdigprosesserte rådataene representeres som strukturerte tabeller som Athena kan sende spørringer mot. Dataene deles inn i ulike _beskyttelsesnivåer_. De refereres til som _level-1_, _level-2_ og _level-3_. 
+
 # Datakilder
 
 ## Level-1 
