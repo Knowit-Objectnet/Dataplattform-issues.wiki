@@ -10,12 +10,6 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 
 ## Level-1 
 
-## Level-2
-
-## Level-3
-
-## Poller data
-
 ### Twitter
 * Hentes hver dag.
 * Sjekke hvor omtalt Knowit er på Twitter.
@@ -34,6 +28,12 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 * Været for Oslo, Lakkegata.
 * Tabeller: 
 * yr - detaljert info om været
+
+## Level-2
+
+## Level-3
+
+## Poller data
 
 ### UBW Fagtimer
 * Hentes hver uke.
