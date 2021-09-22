@@ -100,7 +100,7 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 * cv_partner_work_experience - arbeidserfaring for en ansatt
 
 ### Kompetansekartleggingen
-* Data (brukersvar) fra kompetansekartleggingen til Objectnet. 
+* Data fra [kompetansekartleggingsverktøyet](https://kompetanse.knowit.no/) til Knowit Objectnet. 
 * Tabeller:
 * kompetansekartlegging_users - informasjon om brukere av kompetansekartleggingen, mer eller mindre en e-post-liste
 * kompetansekartlegging_questions - spørsmålene som brukes i kompetansekartleggingen
