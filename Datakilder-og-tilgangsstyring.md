@@ -78,7 +78,7 @@ bli glemt.
 importert informasjon fra google sheets og forms. I `level-3` fordi det er fritekstinput som potensielt kan inneholde persondata.
 * Tabeller: 
 * google_forms_data - inneholder brukersvar fra Google Forms-undersøkelser o.l.
-* google_sheets_metadata - usikker på hva denne inneholder
+* google_sheets_metadata - informasjon om hvilke google sheets ark som er lastet opp av hvem
 
 ### Active Directory
 * Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
@@ -89,7 +89,7 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 ### CVPartner
 * All informasjon om en bruker som finnes i CVPartner. 
 * Tabeller:
-* cv_partner_employees - basisdata som navn, telefon, e-post osv. 
+* cv_partner_employees - basisdata som navn, telefon, fødselsår, e-post osv. 
 * cv_partner_blogs - blogginnlegg skrevet av ansatte
 * cv_partner_courses - kurs o.l. som ansatte har gjennomført
 * cv_partner_education - utdanning for de ansatte
@@ -106,7 +106,7 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 * kompetansekartlegging_questions - spørsmålene som brukes i kompetansekartleggingen
 * kompetansekartlegging_categories - metadatatabell som beskriver kategorier o.l. for spørsmålene
 * kompetansekartlegging_answers - inneholder alle svarene for de ansatte
-* kompetansekartlegging_catalogs - vet ikke hva denne er til
+* kompetansekartlegging_catalogs - versjonsinforamasjon om katalogen av kategorier
 
 ### UBW - Kunder/timer
 * Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke. I tillegg lagres et aggregat av antall timer per kunde over tid. 
