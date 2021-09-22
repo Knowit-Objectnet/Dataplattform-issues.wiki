@@ -71,6 +71,10 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 
 ## Level-3
 
+Informasjon som inneholder persondata. I de fleste tilfeller er dette data fra Knowit Objectnets interne fagsystemer.
+I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](Persondata-notat) for å sikre retten til å 
+bli glemt. 
+
 ### Active Directory
 * Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
 * Tabeller:
