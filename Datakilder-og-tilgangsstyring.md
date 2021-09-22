@@ -76,6 +76,9 @@ bli glemt.
 ### Google Forms/Sheets
 * En egenutviklet [add-on](https://github.com/knowit/Dataplattform-GSuite-Addon) sørge for at vi kan få
 importert informasjon fra google sheets og forms. I `level-3` fordi det er fritekstinput som potensielt kan inneholde persondata.
+* Tabeller: 
+* google_forms_data - inneholder brukersvar fra Google Forms-undersøkelser o.l.
+* google_sheets_metadata - usikker på hva denne inneholder
 
 ### Active Directory
 * Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
