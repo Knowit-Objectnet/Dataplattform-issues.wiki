@@ -9,19 +9,19 @@ De ferdigprosesserte rådataene representeres som strukturerte tabeller vi kan s
 Datakildene for hvert beskyttelsesnivå detaljeres under.
 
 ## Level-1 
-Åpne data, som enten er avpersonifisert eller generelle. De implementerte datakildene for dette nivået er er [yr](https://www.yr.no), [knowit labs](https://blogg.knowit.no/) og twitter.   
+Åpne data, som enten er avpersonifisert eller generelle. De implementerte datakildene for dette nivået er [Yr](https://www.yr.no), [Knowit Labs](https://blogg.knowit.no/) og Twitter.   
 ### Twitter
 * Hentes hver dag.
 * Sjekke hvor omtalt Knowit er på Twitter.
 * Tabeller: 
-* twitter_account - info om knowit twitter bruker
-* tweet - info om tweet som har noe med knowit å gjøre, som f.eks knowit hashtag
+* twitter_account - info om Knowits twitter-bruker
+* tweet - info om tweets som har noe med Knowit å gjøre, som f.eks Knowit hashtag
 
 ### Knowit Labs
 * Hentes hver uke.
 * Knowit sin bloggside.
 * Tabeller: 
-* knowitlabs_post - info om knowitlabs blogginnlegg
+* knowitlabs_post - info om Knowit Labs-blogginnlegg
 
 ### Yr
 * Hentes hver dag.
@@ -30,8 +30,8 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 * yr - detaljert info om været
 
 ## Level-2
-Omfatter flere kategorier. Data som kan inneholde informasjon om personer, men da er det er persondata som er offentlig tilgjengelig.
-Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign. Kildene under dette tilgangsnivået er 
+Omfatter flere kategorier. Data som kan inneholde informasjon om personer, men da er det persondata som er offentlig tilgjengelig.
+Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lignende. Kildene under dette tilgangsnivået er:
 
 ### UBW Fagtimer
 * Hentes hver uke.
@@ -44,7 +44,7 @@ Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign
 * Hentes hver time.
 * Henter eventer fra google calendar.
 * Tabeller: 
-* google_event - info om event, hvem som laget det, start- og slutttidspunkter, event kode, om det nå er aktivt og dermed gyldig å stemme på
+* google_event - info om event, hvem som laget det, start- og slutt-tidspunkter, event-kode, om det nå er aktivt og dermed gyldig å stemme på
 
 ### Salgs-data fra Jira
 * Hentes hver dag.
