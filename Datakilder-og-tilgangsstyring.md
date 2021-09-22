@@ -6,6 +6,8 @@ De ferdigprosesserte rådataene representeres som strukturerte tabeller som Athe
 
 # Datakilder
 
+Datakildene for hvert beskyttelsesnivå detaljeres under.
+
 ## Level-1 
 
 ## Level-2
