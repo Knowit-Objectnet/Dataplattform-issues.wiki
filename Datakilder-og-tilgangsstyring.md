@@ -31,10 +31,6 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 
 ## Level-2
 
-## Level-3
-
-## Poller data
-
 ### UBW Fagtimer
 * Hentes hver uke.
 * Totalt antall fagtimer som brukes hver uke.
@@ -76,3 +72,5 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 * Tabeller: 
 * github_commit - commit og brukernavnet til den som committed
 * github_repository - info om repository 
+
+## Level-3
