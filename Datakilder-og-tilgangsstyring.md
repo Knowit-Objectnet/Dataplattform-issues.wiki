@@ -9,3 +9,66 @@ Dataplattform har en mengde datakilder som CVPartner, kompetansekartleggingen og
 ## Level-2
 
 ## Level-3
+
+## Poller data
+
+### Twitter
+* Hentes hver dag.
+* Sjekke hvor omtalt Knowit er på Twitter.
+* Tabeller: 
+* twitter_account - info om knowit twitter bruker
+* tweet - info om tweet som har noe med knowit å gjøre, som f.eks knowit hashtag
+
+### Knowit Labs
+* Hentes hver uke.
+* Knowit sin bloggside.
+* Tabeller: 
+* knowitlabs_post - info om knowitlabs blogginnlegg
+
+### Yr
+* Hentes hver dag.
+* Været for Oslo, Lakkegata.
+* Tabeller: 
+* yr - detaljert info om været
+
+### UBW Fagtimer
+* Hentes hver uke.
+* Totalt antall fagtimer som brukes hver uke.
+* Tabeller: 
+* ubw_fagtimer - fagtimer brukt hver uke
+
+
+### Google Calendar
+* Hentes hver time.
+* Henter eventer fra google calendar.
+* Tabeller: 
+* google_event - info om event, hvem som laget det, start- og slutttidspunkter, event kode, om det nå er aktivt og dermed gyldig å stemme på
+
+### Salgs-data fra Jira
+* Hentes hver dag.
+* Henter issues fra Jira API.
+* Tabeller:
+* JiraIssueCreated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er opprettet i Jira.
+* JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
+* Navn på kunde burde egentlig vært med i JiraIssueCreated ettersom det finnes når et issue opprettes. Men fra Jira kommer det ikke automatisk med ved opprettelse av issue og derimot blir det lagt manuelt inn i Jira i ettertid. 
+
+
+
+## Webhook data
+
+### Google Forms/Sheets
+Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketplace/app/dataplattform/754607022705). Henter regneark og svar fra hhv. google sheets og google forms. Lytter ikke på oppdateringer, så man må laste inn manuelt på nytt om man vil oppdatere.
+
+### Slack
+* Hentes hver time.
+* Aktivitet i Slack og Emoji-stemningen.
+* Tabeller: 
+* slack_emoji - emoji type og info om hvor positivt, nøytralt og negativt det anses
+* slack_event - all aktivitet i slack
+
+### Github
+* Hentes hver time.
+* Aktivitet på Knowit sine Github prosjekter.
+* Tabeller: 
+* github_commit - commit og brukernavnet til den som committed
+* github_repository - info om repository 
