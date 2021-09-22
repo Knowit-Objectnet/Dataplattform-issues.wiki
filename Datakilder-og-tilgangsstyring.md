@@ -85,6 +85,16 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 
 ### CVPartner
 * All informasjon om en bruker som finnes i CVPartner. 
+* Tabeller:
+* cv_partner_employees - basisdata som navn, telefon, e-post osv. 
+* cv_partner_blogs - blogginnlegg skrevet av ansatte
+* cv_partner_courses - kurs o.l. som ansatte har gjennomført
+* cv_partner_education - utdanning for de ansatte
+* cv_partner_key_qualifications - nøkkelkvalifikasjoner for en ansatt
+* cv_partner_languages - språk en ansatt behersker
+* cv_partner_project_experience - prosjekterfaring for en ansatt
+* cv_partner_technology_skills - tekniske ferdigheter en ansatt innehar
+* cv_partner_work_experience - arbeidserfaring for en ansatt
 
 ### Kompetansekartleggingen
 * Data (brukersvar) fra kompetansekartleggingen til Objectnet. 
