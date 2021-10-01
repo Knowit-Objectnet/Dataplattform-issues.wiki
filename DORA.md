@@ -20,7 +20,7 @@ Dette er sensitiv data som krever et ekstra nivå beskyttelse. Denne skal ikke k
 
 Tilgangstyring via roller i IAM er sentralt for å få dette til å fungere på en god måte. Her er det viktig å være obs på at noen roller vil overstyre rolletilgangen satt i selve nøklene. F.eks. vil en bruker med rollen "Admin" alltid ha tilgang til alt innhold som er beskyttet av KMS nøkler selv om det ikke er gitt eksplisitt tilgang til nøkkelen for denne brukeren. 
 
-For selve nøkkelen er det kun root-brukeren som er gitt eksplisitt tilgang til nøkkelen. Dette er for en ekstra sikkerhet. Det må da være klart for root at de ikke skal inn på visse mapper. Tiltak mtp. dette beskrives [her](#kontroll-på-at-brukere-med-tilgang-ikke-misbruker-tilgangen.).
+For selve nøkkelen er det kun root-brukeren som er gitt eksplisitt tilgang til nøkkelen. Dette er for en ekstra sikkerhet. Det må da være klart for root at de ikke skal inn på visse mapper. Tiltak mtp. dette beskrives [her](#kontroll-på-at-brukere-med-tilgang-ikke-misbruker-tilgangen).
 
 Ellers gis ikke tilgang til nøkkelen til enkeltbrukere. Den gis kun til forskjellige AWS services, f.eks. IngestLambdaen for DORA for at disse tjenestene skal kunne kryptere og dekryptere som nødvendig. Poenget med dette oppsettet er for å minimere nødvendigheten av ekstra koding i lambdaene eller andre tjenester. Dette vil gjøre at vi på sikt kan putte inn eksisterende arkitektur i level 4 hvis nødvendig, uten å endre på annet enn serverless-konfigurasjonen. 
 
