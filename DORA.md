@@ -3,8 +3,8 @@
 DORA står for DevOps Research and Assessment og er et prosjekt fra Google som bruker data fra github/jira/etc for å måle hvordan utviklerteamet gjennomfører utviklingen basert på fire forskjellige metrikker: 
   * **Deployment Frequency:** Hvor ofte er det deployments til produksjon?
   * **Lead Time for Changes:** Hvor lang tid tar det før en commit ender opp i produksjon
-  * **Change Failure Rate ** Hvor stor prosent av deployments skaper en feil i produksjon
-  * **Time to Restore Service ** Hvor lang tid brukes det på å fikse en feil som oppstår i produksjon
+  * **Change Failure Rate:** Hvor stor prosent av deployments skaper en feil i produksjon
+  * **Time to Restore Service:** Hvor lang tid brukes det på å fikse en feil som oppstår i produksjon
 
 Google har sluppet sin implementasjon av dette med bruk av GCP, som man kan finne [her](https://github.com/GoogleCloudPlatform/fourkeys).
 
