@@ -29,3 +29,13 @@ Ellers gis ikke tilgang til nøkkelen til enkeltbrukere. Den gis kun til forskje
 Som nevnt tidligere så vil det til en grad være nødvendig at noen brukere har tilgang til dataen. Rett og slett for å kunne utøve resten av rollene de må utøve på AWS. Dette betyr at vi må operere med en grad av tillit til at disse brukerne ikke går inn og ser på data de ikke skal se på. 
 
 Samtidig er det viktig for kunder/brukere av DORA eller annet som skal inn i level-4 at vi har kontroll på om noen faktisk går inn og ser på dataen deres. For å kunne tilby denne graden av sikkerhet for dem så brukes CloudTrail. CloudTrail brukes for å logge og monitorere brukeraktivitet på AWS. Dette vil gi oss oversikt om noen går inn på data de ikke skal se på. (DETTE ER IKKE SATT OPP P.D.D)
+
+## Arkitektur for DORA-prosjektet
+
+Dette må skrives mer utfyllende.
+
+DORA ligger i to forskjellige mapper på dataplattform:
+
+* services/infrastructure/kms: Her ligger opprettelsen av KMS nøkkel og den krypterte bøtta. Her skal så godt som det lar seg gjøre alt som opprettes være så generisk at det kan brukes av andre prosjekter også. Både i form av at vi muligens vil ha mer i samme krypterte bøtte (her må det tas en god diskusjon på konsekvenser), eller bare for generelt gjenbruk av koden på en enkel måte. Det er også ryddigst å beholde mesteparten av avhengighetene til DORA-ingestoren i ingestor-mappen.
+
+* services/ingestion/DORA: Her ligger lambdaene for ingestor og processor av data som hentes inn til DORA prosjektet. I tillegg er serverless-configurasjonen for opprettelse av alle støttefunksjoner som trengs. Sist, men ikke minst er det en egen mappe for forskjellige queries som brukes i prosjektet. Denne mappen er mest for å ha en oversikt over disse, og brukes ikke p.d.d. direkte i noen av kodefilene. 
