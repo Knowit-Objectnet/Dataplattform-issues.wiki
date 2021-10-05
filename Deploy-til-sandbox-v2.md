@@ -10,8 +10,9 @@ Har du ikke opprettet en bruker før i IAM kan du lese om dette [her](https://do
 Dataplattformen sitt dev-miljø kjører på domenet `new-dev.dataplattform.knowit.no`. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge ditt eget subdomene og sette opp en DNS-peker fra dev-domenet til ditt eget subdomene. Et subdomene du kan bruke kan for eksempel være `mittbrukernavn.new-dev.dataplattform.knowit.no`.
 
 Dataplattform oppretter en CloudFormation stack som heter `routes`. Denne oppretter en [Hosted Zone](https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/hosted-zones-working-with.html). 
-For at den skal virke er man nødt til å opprette en parameter i Parameter Store. Dette kan man gjøre vha. CLI:
-`aws ssm put-parameter --type String --name /dev/routes/domain_name --value mittbrukernavn.new-dev.dataplattform.knowit.no` der du erstatter `mittbrukernavn` med ditt brukernavn. 
+For at den skal virke er man nødt til å opprette en parameter i Parameter Store. Dette kan man gjøre vha. kommandoen
+```$ aws ssm put-parameter --type String --name /dev/routes/domain_name --value mittbrukernavn.new-dev.dataplattform.knowit.no``` 
+der du erstatter `mittbrukernavn` med ditt brukernavn. 
 
 # Sertifikater
 
