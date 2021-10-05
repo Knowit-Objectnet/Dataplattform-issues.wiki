@@ -16,13 +16,8 @@ der du erstatter `mittbrukernavn` med ditt brukernavn.
 
 # Sertifikater
 
-Noen av tjenestene i prosjektet er avhengig av et SSL sertifikat. Derfor må du sette opp et eget sertifikat i din aws sandbox. NB dette må gjøres i regionen **us-east-1**. 
-* Bytt region til **us-east-1**
-* aws console -> certificate manager
-* Velg Get started under Provision certificate (public) 
-* Domenenavnet burde være `mittbrukernavn.new-dev.dataplattform.knowit.no` og `*.mittbrukernavn.new-dev.dataplattform.knowit.no`
-* Velg validering av sertifikatet ved hjelp av DNS og klikk deg gjennom review til du er ferdig. 
-* Gå tilbake til certificate manager og se at sertifikatet ligger der og er pending validation. 
+Noen av tjenestene i prosjektet er avhengig av et SSL-sertifikat. Opprett et SSL-sertifikat i sandboxen din ved å kjøre kommandoen
+```aws --region us-east-1 acm request-certificate --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no --validation-method DNS --subject-alternative-names *.mittbrukernavn.new-dev.dataplattform.knowit.no```.
 
 Det neste vi må gjøre er å sette opp en hosted zone i aws tjenesten Route 53. Route 53 er global. 
 * create hosted zone med navnet du akkurat valgte: `mittbrukernavn.new-dev.dataplattform.knowit.no`
