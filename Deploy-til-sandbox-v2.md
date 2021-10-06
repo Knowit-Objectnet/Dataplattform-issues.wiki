@@ -11,7 +11,7 @@ Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dat
 ```console
 dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no
 ```
-der du erstatter `mittbrukernavn` med ditt brukernavn.
+der du erstatter `mittbrukernavn` med ditt brukernavn. I bakgrunnen setter kommandoen opp en _Hosted Zone_, et SSL-sertifikat og noen parametre i _Parameter Store_. 
 
 # Konfigurere DNS-peker til sandbox
 Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med å logge inn i dev-kontoen gjennom SSO. Inne i AWS-konsollen gjør du følgende:
