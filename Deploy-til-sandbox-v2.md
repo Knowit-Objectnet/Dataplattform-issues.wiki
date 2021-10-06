@@ -32,3 +32,7 @@ Før du kan deploye tjenestene må du opprette en fil som heter `config.yml` i m
 bucketName: globalt-unikt-bøttenavn
 ```
 der du erstatter `globalt-unikt-bøttenavn` med et bøttenavn som ikke finnes i AWS fra før, ettersom [bøttenavn må være globalt unike](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html) (egentlig må bøttenavnet være unikt innenfor en partisjon, men jeg er ikke i det pedantiske hjørnet i dag.)
+Når det er gjort kjører du kommandoen
+```console
+dataplattform deploy
+``` og håper på det beste. Om det ikke går prøver du igjen. 
