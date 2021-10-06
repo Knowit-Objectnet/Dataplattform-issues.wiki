@@ -13,9 +13,6 @@ dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform
 ```
 der du erstatter `mittbrukernavn` med ditt brukernavn.
 
-Kjør kommandoen 
-```dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no``` der du erstatter `mittbrukernavn` med ditt brukernavn for å forberede sandboxen din. 
-
 # Sertifikater
 
 Noen av tjenestene i prosjektet er avhengig av et SSL-sertifikat. Opprett et SSL-sertifikat i sandboxen din ved å kjøre kommandoen
