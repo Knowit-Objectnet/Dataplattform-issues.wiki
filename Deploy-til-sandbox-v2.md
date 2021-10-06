@@ -35,4 +35,5 @@ der du erstatter `globalt-unikt-bøttenavn` med et bøttenavn som ikke finnes i 
 Når det er gjort kjører du kommandoen
 ```console
 dataplattform deploy
-``` og håper på det beste. Om det ikke går prøver du igjen. 
+``` 
+og håper på det beste. Om det ikke går prøver du igjen. 
