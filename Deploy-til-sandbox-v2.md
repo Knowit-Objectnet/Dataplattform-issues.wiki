@@ -23,3 +23,5 @@ Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med 
 6. Velg _NS_ som _Record type_.
 7. I _Value_-feltet limer du inn verdiene fra `my_name_servers.txt`.
 8. Trykk på `Create records`. 
+
+I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du kjørte i forrige seksjon gå fra status _Pending validation_ til _Issued_. 
