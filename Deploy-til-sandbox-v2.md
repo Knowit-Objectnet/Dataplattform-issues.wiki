@@ -12,32 +12,3 @@ Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dat
 dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no
 ```
 der du erstatter `mittbrukernavn` med ditt brukernavn.
-
-# Sertifikater
-
-Noen av tjenestene i prosjektet er avhengig av et SSL-sertifikat. Opprett et SSL-sertifikat i sandboxen din ved å kjøre kommandoen
-```aws --region us-east-1 acm request-certificate --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no --validation-method DNS --subject-alternative-names *.mittbrukernavn.new-dev.dataplattform.knowit.no```.
-
-Det neste vi må gjøre er å sette opp en hosted zone i aws tjenesten Route 53. Route 53 er global. 
-* create hosted zone med navnet du akkurat valgte: `mittbrukernavn.new-dev.dataplattform.knowit.no`
-* Du vil se en hosted zone med to records. Den av type NS har fire verdier som ser omtrent slik ut **ns-1864.awsdns-41.co.uk.** 
-
-Når det er gjort går du tilbake til certificate manager for å fortsette valideringen av sertifikatet. 
-* Åpne sertifikatet her og trykk på knappen Create record in Route 53 og aksepter. Du skal nå ha en tredje record i din hosted zone.
-
-Siste steg er å delegere subdomenet fra aws prod kontoen som er ansvarlig for dataplattform.knowit.no til din aws sandbox. (Her kan det være en idé å logge inn i incognito for å kunne være pålogget to steder samtidig.) 
-* Logg inn i aws-kontoen **knowit-dataplattform-dev**, i prod konsollet og gå til Route 53 her. 
-* Trykk på hosted zones og velg så hosted zone med navnet `new-dev.dataplattform.knowit.no`. 
-* Create Record.
-* Record name er ditt brukernavn slik at det matcher ditt domene. **mittbrukernavn.new-dev.dataplattform.knowit.no**
-* Record type er NS 
-* Value limer du inn de fire verdiene du har fra tidligere som så slik ut: **ns-1864.awsdns-41.co.uk.** 
-
-Gå så tilbake til din egen sandbox og certificate manager og sjekk at det blir validert ila ca 10 min.
-
-# Parameter store
-
-Parameter store er en tjeneste under Systems Manager i aws. Den bruker man til å lagre parametere utenfor kodebasen. For å kunne deploye tjenestene i dataplattformen må man sette en del av disse her. Alle parametere må legges til i **eu-central-1**. 
-Det finnes en beskrivelse av de nødvendige parameterene her: [Parametere i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Parametre-i-AWS)
-
-
