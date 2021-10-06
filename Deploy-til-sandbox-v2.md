@@ -10,7 +10,7 @@ Har du ikke opprettet en bruker før i IAM kan du lese om dette [her](https://do
 Dataplattformen sitt dev-miljø kjører på domenet `new-dev.dataplattform.knowit.no`. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge ditt eget subdomene og sette opp en DNS-peker fra dev-domenet til ditt eget subdomene. Et subdomene du kan bruke kan for eksempel være `mittbrukernavn.new-dev.dataplattform.knowit.no`.
 
 Kjør kommandoen 
-```dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no` der du erstatter `mittbrukernavn` med ditt brukernavn for å forberede sandboxen din. 
+```dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no``` der du erstatter `mittbrukernavn` med ditt brukernavn for å forberede sandboxen din. 
 
 # Sertifikater
 
