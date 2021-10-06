@@ -11,7 +11,7 @@ Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dat
 ```console
 dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no
 ```
-Dataplattformen sitt dev-miljø kjører på domenet `new-dev.dataplattform.knowit.no`. For at du skal kunne sette opp din egen versjon av Dataplattformen må du velge ditt eget subdomene og sette opp en DNS-peker fra dev-domenet til ditt eget subdomene. Et subdomene du kan bruke kan for eksempel være `mittbrukernavn.new-dev.dataplattform.knowit.no`.
+der du erstatter `mittbrukernavn` med ditt brukernavn.
 
 Kjør kommandoen 
 ```dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no``` der du erstatter `mittbrukernavn` med ditt brukernavn for å forberede sandboxen din. 
