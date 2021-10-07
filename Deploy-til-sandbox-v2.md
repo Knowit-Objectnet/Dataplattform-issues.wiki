@@ -1,5 +1,8 @@
 Denne guiden viser deg hvordan du kan deploye _alle_ tjenestene som Dataplattform bruker i din egen sandbox. Merk at om du følger denne guiden vil du ikke få en _fullverdig_ versjon av Dataplattform kjørende i sandboxen din -- det vil blant annet mangle autentisering- og autoriseringsflyt som du finner på for eksempel new-dev.dataplattform.knowit.no -- men til de fleste utviklingsformål vil den nesten-fullverdige versjonen du setter opp her fungere helt fint. 
 
+# Forutsetninger
+Forutsetningen for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt, samt at du har satt opp utviklingsverktøyene som beskrivet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start).
+
 # Lage IAM-bruker
 
 Opprett en bruker i IAM med _programmatic access_ og AdministratorAccess og konfigurer AWS-kommandolinjeverktøyet til å bruke credentials for denne brukeren. Programmatic access hukes av i det første steget av brukeropprettelsesprosessen, mens AdministratorAccess kan legges til i _permissions_-steget under _Attach existing policies directly_-fanen. En bruker med AdministratorAccess er som regel ikke å anbefale siden den ikke følger prinsippet [granting of least privilege](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege), men for denne guiden er det OK. 
