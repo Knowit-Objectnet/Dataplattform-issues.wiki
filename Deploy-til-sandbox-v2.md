@@ -6,13 +6,27 @@ Opprett en bruker i IAM med _programmatic access_ og AdministratorAccess og konf
 
 Har du ikke opprettet en bruker før i IAM kan du lese om dette [her](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console), og du kan finne ut hvordan du konfigurerer kommandolinjeverktøyet [her](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html#cli-configure-quickstart-config). Når du konfigurerer kommandolinjeverktøyet er det viktig at du velger `eu-central-1` som `region`. 
 
-# Forbered sandboxen
+# Velge domene
 Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dataplattform.knowit.no`. For å klargjøre sandboxen din for dette kjører du kommandoen
 ```console
+dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no
 dataplattform prepare-sandbox
 ```
+der du erstatter `mittbrukernavn` med ditt brukernavn. I bakgrunnen setter kommandoen opp en _Hosted Zone_, et SSL-sertifikat og noen parametre i _Parameter Store_. I tillegg opprettes en tekstfil, `my_name_servers.txt`, som skal benyttes i neste seksjon. 
 Dette scriptet oppretter noen AWS-ressurser i bakgrunnen som deploy-scriptet avhenger av. 
 
+# Konfigurere DNS-peker til sandbox
+Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med å logge inn i dev-kontoen gjennom SSO. Inne i AWS-konsollen gjør du følgende:
+1. Gå inn i _Route53_.
+2. Gå inn i _Hosted zones_.
+3. Trykk deg inn på _Hosted zone_ som har domenenavn `new-dev.dataplattform.knowit.no`.
+4. Trykk på _Create Record_.
+5. I _Record_ name-feltet skriver du `mittbrukernavn` som definert tidligere.
+6. Velg _NS_ som _Record type_.
+7. I _Value_-feltet limer du inn verdiene fra `my_name_servers.txt`.
+8. Trykk på `Create records`. 
+
+I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du kjørte i forrige seksjon gå fra status _Pending validation_ til _Issued_. Dette kan du sjekke selv i sandbox-kontoen din i AWS-konsollen under tjenesten _Certificate Manager_. **NB: Sertifikatet opprettes i regionen _us-east-1_, så husk å velge riktig region når du sjekker statusen til sertifikatet**. Når sertifikatet har endret status til _Issued_ kan du gå videre til neste seksjon. 
 
 # Deploy tjenestene
 Før du kan deploye tjenestene må du opprette en fil som heter `config.yml` i mappen `services/infrastructure/deploymentBucket`. Innholdet i denne filen skal se slik ut
