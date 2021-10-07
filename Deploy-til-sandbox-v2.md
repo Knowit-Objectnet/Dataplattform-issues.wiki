@@ -41,3 +41,5 @@ Når det er gjort kjører du kommandoen
 dataplattform deploy
 ``` 
 og håper på det beste. Om det ikke går prøver du igjen. 
+
+Når deployment-scriptet omsider er ferdig har du nå en nesten-fullverdig versjon av Dataplattform i din egen sandbox. Ikke dårlig!
