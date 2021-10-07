@@ -6,7 +6,7 @@ Opprett en bruker i IAM med _programmatic access_ og AdministratorAccess og konf
 
 Har du ikke opprettet en bruker før i IAM kan du lese om dette [her](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console), og du kan finne ut hvordan du konfigurerer kommandolinjeverktøyet [her](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html#cli-configure-quickstart-config). Når du konfigurerer kommandolinjeverktøyet er det viktig at du velger `eu-central-1` som `region`. 
 
-# Velge domene
+# Forbered sandboxen
 Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dataplattform.knowit.no`. For å klargjøre sandboxen din for dette kjører du kommandoen
 ```console
 dataplattform prepare-sandbox
