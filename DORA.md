@@ -43,3 +43,21 @@ DORA ligger i to forskjellige mapper på dataplattform:
 Rekkefølgen for deployment er: 
 * services/infrastructure/kms
 * services/ingestion/DORA
+
+## Parameter store 
+
+For å hente inn informasjon fra forskjellige repoer er det laget et system i parameter store for å lagre informasjon om disse repoene. Det trengs tre forskjellige verdier for å hente informasjon fra et repo. 
+
+* URL til events fra repoet
+* URL for å hente ut default branch name
+* API-nøkkel. 
+
+Disse lagres da som tre forskjellige parameter, der API-nøkkelen bruker secure string. Systemet disse lagres på er:
+
+* URL til events fra repoet -> /dev/dora/github/repos/**NAVN**
+* URL for å hente ut default branch name - > /dev/dora/github/defaultBranch/**NAVN**
+* API-nøkkel -> /dev/dora/github/apikey/**NAVN**
+
+Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme repo. Dette fordi navnet vil hentes ut fra /dev/dora/github/repos og så brukes for å hente de andre verdiene.
+
+**NB:** Dette betyr også at man skal _ikke_ bruke stien /dev/dora/github/repos/ til noe annet enn å legge inn URL til events fra repoet som skal brukes i DORA prosjektet. Denne stien brukes for å hente ut alle github-repo navnene som skal inn i DORA. 
