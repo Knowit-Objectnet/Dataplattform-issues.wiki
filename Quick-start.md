@@ -76,3 +76,9 @@ PS: Dette kan faile hvis noen andre prøver å gjennomføre dette samtidig
 3. Naviger til tjenesten du ønsker å teste, f. eks `cd services/ingestion/ubwCustomerPerResource`
 4. Hvis det er første gang du tester tjenesten, sørg for at alle requirements er installert ved å kjøre kommandoen `pip install -r requirements.txt` og `pip install -r requirements-test.txt`
 5. Kjør kommandoen `pytest`
+
+
+## Har du fortsatt problemer med å deploye dataplattform?
+1. Sjekk ut [[Deploy til sandbox]]
+2. Ett av problemene som kan komme hvis man bruker Mac, må du endre fra python til python3 i noen filer siden mac har innebygd python v2.7 som en midlertidig fiks. Endre filene `services/api/documentation/serverless.yml`, `services/api/fileStorageDistribution/serverless.yml`, `services/infrastructure/cognito/serverles.yml`
+Søk opp `python` og endre den til `python3`. 
