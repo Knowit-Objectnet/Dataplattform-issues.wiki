@@ -61,3 +61,8 @@ Disse lagres da som tre forskjellige parameter, der API-nøkkelen bruker secure 
 Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme repo. Dette fordi navnet vil hentes ut fra /dev/dora/github/repos og så brukes for å hente de andre verdiene.
 
 **NB:** Dette betyr også at man skal _ikke_ bruke stien /dev/dora/github/repos/ til noe annet enn å legge inn URL til events fra repoet som skal brukes i DORA prosjektet. Denne stien brukes for å hente ut alle github-repo navnene som skal inn i DORA. 
+
+
+## Queries som trengs for å kjøre DORA
+
+Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer for DORA kan finnes [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
