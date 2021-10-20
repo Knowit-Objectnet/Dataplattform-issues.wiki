@@ -65,4 +65,4 @@ Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme r
 
 ## Queries som trengs for å kjøre DORA
 
-Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer for DORA kan finnes [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
+Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer som trengs for DORA kan man finne [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
