@@ -3,8 +3,8 @@ På denne siden finner du det minste du trenger for å starte å utvikle på dat
 ## Programvare
 Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert
 
-1. **[python 3.7](https://www.python.org/downloads/)** - 
-Dataplattform bruker Python som utviklingsspråk for all AWS kode.
+1. **[Anaconda](https://www.anaconda.com/products/individual)** - 
+Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
 
 2. **[nodejs and npm](https://www.npmjs.com/get-npm)** -
 Du kommer også til å trenge Node.js og NPM som brukes for å installere serverless og plugins til serverless (se nedenfor).
