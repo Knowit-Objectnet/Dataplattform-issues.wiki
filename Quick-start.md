@@ -9,20 +9,20 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 
 - **[Anaconda](https://www.anaconda.com/products/individual)**
     - Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
+    - Når `Anaconda` er ferdiginstallert oppretter du et nytt virtuelt miljø som du kaller hva du vil, for eksempel `dataplattform`, ved å kjøre kommandoen `conda create -n dataplattform`. Svar `y`/`yes` til alle prompts. Når det virtuelle miljøet er ferdig opprettet kan du aktivere det ved å kjøre kommandoen `conda activate dataplattform`. Installer `Python3.7` i det virtuelle miljøet ditt ved å kjøre kommandoen `conda install python==3.7`
 
 - **[nvm](https://github.com/nvm-sh/nvm)**
     - Du kommer til å trenge `node` og `npm`. Den enkleste måten å håndtere `node`- og `npm`-installasjoner er gjennom `nvm`. 
     - Når du har installert `nvm` kan du installere en vilkårlig `node`-versjon `X` ved å kjøre `nvm install X`, og du kan bruke versjonen med kommandoen `nvm use X`. 
     - Du skal installere versjon 12. Kjør kommandoen `nvm install 12 && nvm use 12`. 
 
-3. **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm) | `npm install -g serverless@2.49.0`** -
-Serverless er et verktøy for å forenkle arbeidet med å sette opp skytjenester som Azure og AWS. Prosjektet bruker **versjon 2.49.0** og det er derfor viktig at du installerer med `@2.49.0` som vist. Dette vil sørge for at du har korrekt versjon.
+- **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm)
+    - Installeres ved å kjøre kommandoen `npm install -g serverless@2.49.0`.
+- **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** 
+    - AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
 
-4. **[aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)** -
-AWS sin CLI må være installert for at Serverless skal kunne deploye AWS.
-
-4. [AWS CDK](https://aws.amazon.com/cdk/)
-`sudo npm install -g aws-cdk`
+- [AWS CDK](https://aws.amazon.com/cdk/)
+    - `npm install -g aws-cdk`
 
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din. 
