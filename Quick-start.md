@@ -1,13 +1,16 @@
 På denne siden finner du det minste du trenger for å starte å utvikle på dataplattformen
 
 ## Programvare
-Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert
+Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert.
 
-* **[Anaconda](https://www.anaconda.com/products/individual)**
-    * Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
+- En fungerende terminal.
+    - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
 
-2. **[nodejs and npm](https://www.npmjs.com/get-npm)** -
-Du kommer også til å trenge Node.js og NPM som brukes for å installere serverless og plugins til serverless (se nedenfor).
+- **[Anaconda](https://www.anaconda.com/products/individual)**
+    - Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
+
+- **[nodejs and npm](https://www.npmjs.com/get-npm)**
+    - Du kommer også til å trenge Node.js og NPM som brukes for å installere serverless og plugins til serverless (se nedenfor).
 Node versjon v12.**.*.
 
 3. **[serverless](https://serverless.com/framework/docs/getting-started#install-via-npm) | `npm install -g serverless@2.49.0`** -
