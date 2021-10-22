@@ -19,7 +19,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 - [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm)
     - Installeres ved å kjøre kommandoen `npm install -g serverless@2.49.0`.
 - [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
-    - AWS sin CLI må være installert for at Serverless skal kunne deploye til AWS.
+    - AWS sitt CLI må være installert for at Serverless skal kunne deploye til AWS.
 
 - [AWS CDK](https://aws.amazon.com/cdk/)
     - Installeres ved å kjøre kommandoen `npm install -g aws-cdk`
@@ -35,10 +35,7 @@ For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig
 
 3. Installer de felles pakkene som Dataplattform benytter seg av. Se [[Packages]] for informasjon om hvordan disse installeres. 
 
-4. **Lag en konfigurasjon for deploymentBucket** -
-Deploymentbuckets må være globalt unike, så hvis du skal deploye dataplattform i din egen sandbox kan du ikke bruke default-navnet til deploymentBucket da dette allerede er i bruk. Lag derfor en yaml fil: `services/infrastructure/deploymentBucket/config.yml`. Inni denne fila skriver du `bucketName: [Legg inn et unikt navn her]`. Kjør `npm install` og deploye denne bøtta ved å kjøre `sls deploy` i mappenivået du opprettet `config.yml`. 
-
-**(Optional)** Når en pull request åpnes lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen som workflowene gjør. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+4. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
     "python.linting.enabled": true,
@@ -49,34 +46,26 @@ Deploymentbuckets må være globalt unike, så hvis du skal deploye dataplattfor
 }
 ```
 
-## Setup AWS
-1. Få tilgang til AWS
-2. Logge inn og endre passord på nettsiden
-3. kjør `aws configure` i terminalen
+## Konfigurer AWS CLI
+Når du har fått tilgang til AWS-miljøene våre gjennom SSO (spør teamet eller drift om hjelp dersom tilgangen ikke er på plass ennå) kan du i dev-miljøet [opprette en bruker i IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console) med programmatic access og AdministratorAccess. Når dette er gjort kan du konfigurere CLIet til å bruke nøklene til brukeren din:
+```console
+aws configure
 ```
-AWS Access Key ID: xxxxxxxxxxxxxxxxxxxxxxx
-AWS secret Access Key: xxxxxxxxxxxxxxxxxxxxx
-Default region name: eu-central-1
-Default output format: json
-```
+der du velger `eu-central-1` som region og `json` som output. 
 
 ## Deploy din første lambda
-1. Åpne terminalen
-2. Klone repoet `git clone git@github.com:knowit/Dataplattform.git` (Om kommunikasjon med github failer - legg til [ssh-key](https://docs.github.com/en/github/authenticating-to-github/adding-a-new-ssh-key-to-your-github-account) til din github-account.) 
-3. Naviger deg til /.../Dataplattform/templates/lambda
-4. Kjør kommandoen `npm install` (Dette vil installere plugins til Serverless)
-5. Kjør kommandoen `sls deploy`
-6. Kjør kommandoen `sls invoke -f FUNCTION` (FUNCTION finner du under functions fra forrige steg)
-7. Kjør kommandoen `sls remove`
-PS: Dette kan faile hvis noen andre prøver å gjennomføre dette samtidig
+1. Fra rotmappa til prosjektet navigerer du deg til `templates/lambda` i terminalen. 
+2. Kjør kommandoen `npm install`. Denne kommandoen installerer bl.a. plugins til Serverless. 
+3. Kjør kommandoen `sls deploy`.
+4. Kjør kommandoen `sls invoke -f FUNCTION`. Navnet `FUNCTION` finner du i outputen fra forrige steg.
+5. Kjør kommandoen `sls remove` for å fjerne det du har deployet. Dette kan feile om flere prøver å følge guiden samtidig. 
 
 
 ## Kjøre tester
-1. Installer pytest med kommandoen `pip install -U pytest`
-2. Sørg for at virtual environment er aktivert
-3. Naviger til tjenesten du ønsker å teste, f. eks `cd services/ingestion/ubwCustomerPerResource`
-4. Hvis det er første gang du tester tjenesten, sørg for at alle requirements er installert ved å kjøre kommandoen `pip install -r requirements.txt` og `pip install -r requirements-test.txt`
-5. Kjør kommandoen `pytest`
+1. I ditt virtuelle miljø installerer du `pytest` ved å kjøre `pip install -U pytest`. 
+2. Naviger til tjenesten du ønsker å teste, for eksempel `services/ingestion/ubwCustomerPerResource`.
+3. Installer avhengighetene til tjenesten og testene ved å kjøre `pip install -r requirements.txt && pip install -r requirements-test.txt`. 
+4. Kjør kommandoen `pytest`. 
 
 
 ## Har du fortsatt problemer med å deploye dataplattform?
