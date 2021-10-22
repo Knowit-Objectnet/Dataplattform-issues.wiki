@@ -5,7 +5,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 
 - En fungerende terminal.
     - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
-    - Husk at alle verktøyene som du installerer under må installeres i WSL. 
+    - Husk at alle verktøyene som du installerer under må installeres i din valgte WSL-distro. 
 
 - [Anaconda](https://www.anaconda.com/products/individual)
     - Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
