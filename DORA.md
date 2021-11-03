@@ -34,15 +34,29 @@ Samtidig er det viktig for kunder/brukere av DORA eller annet som skal inn i lev
 
 Dette må skrives mer utfyllende.
 
-DORA ligger i to forskjellige mapper på dataplattform:
+DORA ligger i tre forskjellige mapper på dataplattform:
 
 * services/infrastructure/kms: Her ligger opprettelsen av KMS nøkkel og den krypterte bøtta. Her skal så godt som det lar seg gjøre alt som opprettes være så generisk at det kan brukes av andre prosjekter også. Både i form av at vi muligens vil ha mer i samme krypterte bøtte (her må det tas en god diskusjon på konsekvenser), eller bare for generelt gjenbruk av koden på en enkel måte. Det er også ryddigst å beholde mesteparten av avhengighetene til DORA-ingestoren i ingestor-mappen.
 
-* services/ingestion/DORA: Her ligger lambdaene for ingestor og processor av data som hentes inn til DORA prosjektet. I tillegg er serverless-configurasjonen for opprettelse av alle støttefunksjoner som trengs. Sist, men ikke minst er det en egen mappe for forskjellige queries som brukes i prosjektet. Denne mappen er mest for å ha en oversikt over disse, og brukes ikke p.d.d. direkte i noen av kodefilene. 
+* services/infrastructure/kms: Her ligger opprettelsen av cloudtrail for å følge med på tilgang i KMS bøtta. Dette er en ren DORA trail for øyeblikket, men sepereres ut i egen infrastrukturmappe fordi det vil være et naturlig samlingspunkt for fremtidige trails på tvers av bruksområder.
+
+* services/ingestion/DORA: Her ligger lambdaene for ingestor og processor av data som hentes inn til DORA prosjektet. I tillegg er serverless-konfigurasjonen for opprettelse av alle støttefunksjoner som trengs. Sist, men ikke minst er det en egen mappe for forskjellige queries som brukes i prosjektet. Denne mappen er mest for å ha en oversikt over disse, og brukes ikke p.d.d. direkte i noen av kodefilene. 
 
 Rekkefølgen for deployment er: 
 * services/infrastructure/kms
 * services/ingestion/DORA
+* services/infrastructure/cloudtrail
+
+### Serverless-arkitektur
+
+For å ha en oversiktlig arkitektur på serverlessfilen i dora mappen er denne separert inn i flere forskjellige filer. Her kaller hovedfilen på en egen function.yml for å hente funksjoner, mens ressursene er delt inn i yaml filer basert på hva den tilhører. De forskjellige inndelingene er:
+
+* athena.yml -> Athena workgroup, saved queries etc og tilhørende roller.
+* Cloudwatch.yml -> Log group for Glue crawler
+* function_roles.yml -> Roller for lambdafunksjonene
+* glue.yml -> Glue crawler og tilhørende SecurityEncryptionConfiguration
+* quicksight.yml -> Ressurser for quicksight setup
+* sqs.yml -> Konfigurasjon av event queue
 
 ## Parameter store 
 
