@@ -3,6 +3,11 @@ Denne guiden viser deg hvordan du kan deploye _alle_ tjenestene som Dataplattfor
 # Forutsetninger
 Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt, samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start). I tillegg har du din egen kopi av `develop`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet. 
 
+Før du begynner trenger du å ha installert Docker og ha dette kjørende i bakgrunnen. Eksempel på installering i macOS:
+```console
+brew install --cask docker
+```
+
 # Lage IAM-bruker
 
 **NB**: Bruker skal opprettes i din egen sandbox!
