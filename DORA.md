@@ -76,6 +76,8 @@ Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme r
 
 **NB:** Dette betyr også at man skal _ikke_ bruke stien /dev/dora/github/repos/ til noe annet enn å legge inn URL til events fra repoet som skal brukes i DORA prosjektet. Denne stien brukes for å hente ut alle github-repo navnene som skal inn i DORA. 
 
+###
+For å opprette ressurser i quicksight må en bruker stå som principal for opprettelsene av disse elementene. Denne brukeren settes i parameter store på stien -> _**/dev/dora/quicksight_principal**_
 
 ## Queries som trengs for å kjøre DORA
 
