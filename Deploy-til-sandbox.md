@@ -8,6 +8,11 @@ Før du begynner trenger du å ha installert `Docker` og ha dette kjørende i ba
 brew install --cask docker
 ```
 
+I tillegg trenger du å installere `Yarn`. Eksempel på installering i maxOS:
+```console
+brew install yarn
+```
+
 # Lage IAM-bruker
 
 **NB**: Bruker skal opprettes i din egen sandbox!
