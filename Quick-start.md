@@ -76,5 +76,3 @@ der du velger `eu-central-1` som region og `json` som output.
 
 ## Har du fortsatt problemer med å deploye dataplattform?
 1. Sjekk ut [[Deploy til sandbox]]
-2. Ett av problemene som kan komme hvis man bruker Mac, må du endre fra python til python3 i noen filer siden mac har innebygd python v2.7 som en midlertidig fiks. Endre filene `services/api/documentation/serverless.yml`, `services/api/fileStorageDistribution/serverless.yml`, `services/infrastructure/cognito/serverles.yml`
-Søk opp `python` og endre den til `python3`. 
