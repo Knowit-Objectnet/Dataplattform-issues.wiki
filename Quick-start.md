@@ -7,9 +7,11 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
     - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
     - Husk at alle verktøyene som du installerer under må installeres i din valgte WSL-distro. 
 
-- [Anaconda](https://www.anaconda.com/products/individual)
-    - Anaconda og det tilhørende verktøyet `conda` er den foretrukne måten å arbeide med prosjektet på. Med `conda` kan man bl.a. kontrollere hvilken Python-versjon man bruker i et virtuelt miljø.
-    - Når `Anaconda` er ferdiginstallert oppretter du et nytt virtuelt miljø som du kaller hva du vil, for eksempel `dataplattform`, ved å kjøre kommandoen `conda create -n dataplattform`. Svar `y`/`yes` til alle prompts. Når det virtuelle miljøet er ferdig opprettet kan du aktivere det ved å kjøre kommandoen `conda activate dataplattform`. Installer `Python3.7` i det virtuelle miljøet ditt ved å kjøre kommandoen `conda install python==3.7`
+- [pyenv](https://github.com/pyenv/pyenv#installation)
+    - `pyenv` lar deg håndtere flere Python-versjoner på samme system på en svært enkel måte. 
+    - Når `pyenv` er installert riktig skal kommandoen ```pyenv --version``` gi en output som `pyenv 2.2.0-5-g54889eb8` eller lignende. 
+    - Installer `Python 3.7.12` ved å kjøre kommandoen `pyenv install 3.7.12`. 
+
 
 - [nvm](https://github.com/nvm-sh/nvm)
     - Du kommer til å trenge `node` og `npm`. Den enkleste måten å håndtere `node`- og `npm`-installasjoner er gjennom `nvm`. 
@@ -27,15 +29,24 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din. 
 
-1. Sørg for at det virtuelle miljøet som du opprettet tidligere da du installerte Anaconda er aktivert. 
+1. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. 
 
-2. Sjekk at du kjører riktig node-versjon gjennom å kjøre kommandoen `node --version`. Hvis det ikke er riktig må du instruere `nvm` til å bruke den riktige versjonen ved å kjøre `nvm use 12`. Finnes ikke versjonen må du installere den ved å kjøre `nvm install 12`. 
+2. Opprett et virtuelt miljø i rotmappa i prosjektet med `venv`: `python -m venv env`. 
 
-3. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. 
+3. Aktiver det virtuelle miljøet: `source env/bin/activate`. Når det virtuelle miljøet er aktivt vil du se `(env)` til venstre i terminalen din. Du kan også konfigurere IDEen eller editoren din til å bruke dette virtuelle miljøet for å få kodefullføring og lignende. 
 
-3. Installer de felles pakkene som Dataplattform benytter seg av. Se [[Packages]] for informasjon om hvordan disse installeres. 
+4. Oppgrader `pip`: `pip install --upgrade pip`.
 
-4. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+5. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
+```console
+pip install -e packages/api packages/cli packages/common packages/query packages/testing
+```
+
+6. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
+
+7. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. 
+
+8. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
     "python.linting.enabled": true,
@@ -59,13 +70,6 @@ der du velger `eu-central-1` som region og `json` som output.
 3. Kjør kommandoen `sls deploy`.
 4. Kjør kommandoen `sls invoke -f FUNCTION`. Navnet `FUNCTION` finner du i outputen fra forrige steg.
 5. Kjør kommandoen `sls remove` for å fjerne det du har deployet. Dette kan feile om flere prøver å følge guiden samtidig. 
-
-
-## Kjøre tester
-1. I ditt virtuelle miljø installerer du `pytest` ved å kjøre `pip install -U pytest`. 
-2. Naviger til tjenesten du ønsker å teste, for eksempel `services/ingestion/ubwCustomerPerResource`.
-3. Installer avhengighetene til tjenesten og testene ved å kjøre `pip install -r requirements.txt && pip install -r requirements-test.txt`. 
-4. Kjør kommandoen `pytest`. 
 
 
 ## Har du fortsatt problemer med å deploye dataplattform?
