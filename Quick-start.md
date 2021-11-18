@@ -31,22 +31,24 @@ For å få en best mulig opplevelse om utvikler på dataplattform, er det viktig
 
 1. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. 
 
-2. Opprett et virtuelt miljø i rotmappa i prosjektet med `venv`: `python -m venv env`. 
+2. I rotmappa kjører du kommandoen `pyenv local 3.7.12` for å be `pyenv` bruke `Python 3.7.12` i prosjektet. 
 
-3. Aktiver det virtuelle miljøet: `source env/bin/activate`. Når det virtuelle miljøet er aktivt vil du se `(env)` til venstre i terminalen din. Du kan også konfigurere IDEen eller editoren din til å bruke dette virtuelle miljøet for å få kodefullføring og lignende. 
+3. Opprett et virtuelt miljø i rotmappa i prosjektet med `venv`: `python -m venv env`. 
 
-4. Oppgrader `pip`: `pip install --upgrade pip`.
+4. Aktiver det virtuelle miljøet: `source env/bin/activate`. Når det virtuelle miljøet er aktivt vil du se `(env)` til venstre i terminalen din. Du kan også konfigurere IDEen eller editoren din til å bruke dette virtuelle miljøet for å få kodefullføring og lignende. 
 
-5. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
+5. Oppgrader `pip`: `pip install --upgrade pip`.
+
+6. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
 ```console
 pip install -e packages/api packages/cli packages/common packages/query packages/testing
 ```
 
-6. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
+7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
 
-7. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. 
+8. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. 
 
-8. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+9. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
     "python.linting.enabled": true,
