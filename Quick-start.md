@@ -60,7 +60,7 @@ pip install -e packages/api packages/cli packages/common packages/query packages
 ```
 
 ## Konfigurer AWS CLI
-Når du har fått tilgang til AWS-miljøene våre gjennom SSO (spør teamet eller drift om hjelp dersom tilgangen ikke er på plass ennå) kan du i dev-miljøet [opprette en bruker i IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console) med programmatic access og AdministratorAccess. Når dette er gjort kan du konfigurere CLIet til å bruke nøklene til brukeren din:
+Når du har fått tilgang til AWS-miljøene våre gjennom SSO (spør teamet eller drift om hjelp dersom tilgangen ikke er på plass ennå) kan du få programatisk tilgang ved å hente temporere nøkler til DataplattformDeveloper, på https://kion.awsapps.com/start (Disse varer i 12 timer, så kan ha det som en vane å hente nye hver dag du trenger det. Når dette er gjort kan du konfigurere CLIet til å bruke nøklene til brukeren din:
 ```console
 aws configure
 ```
