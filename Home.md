@@ -12,8 +12,7 @@ Vi har to forskjellige miljøer.
 * Prod
 * Dev
 
-Dev er på en AWS-account, mens Prod skal være på en account vi alle utviklerne ikke har tilgang til og som blir deployet ved en merge til master på github. Det har ikke vært prioritert å lage et test-miljø. Produksjonsmiljø er på i ferd med å bli satt opp.
-
+Dev er på en AWS-account, mens Prod er på en account der ikke alle utviklerne har tilgang til og som blir deployet ved en merge til master på github. Det har ikke vært prioritert å lage et test-miljø. 
 
 
 ### Repoer
