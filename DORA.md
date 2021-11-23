@@ -71,6 +71,7 @@ Disse lagres da som tre forskjellige parameter, der API-nøkkelen bruker secure 
 * URL til events fra repoet -> /dev/dora/github/repos/**NAVN**
 * URL for å hente ut default branch name - > /dev/dora/github/defaultBranch/**NAVN**
 * API-nøkkel -> /dev/dora/github/apikey/**NAVN**
+* Hvis prod er i en annen branch enn default branch -> /dev/dora/github/prod/**NAVN**
 
 Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme repo. Dette fordi navnet vil hentes ut fra /dev/dora/github/repos og så brukes for å hente de andre verdiene.
 
