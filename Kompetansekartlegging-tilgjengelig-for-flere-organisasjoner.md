@@ -10,10 +10,11 @@ Dagens arkitektur for løsningen er beskrevet her:
 
 ## Behov for endringer (overordnet)
 * Integrasjon mot Azure AD. Her må drift involveres for riktige rettigheter mot konsern-AD. Foreløpig implementerer vi manuelt, men på sikt ønsker vi oss mulighet til å dynamisk kunne legge på flere Azure ADer eller andre autentiseringskilder. Hvilken organisasjon du tilhører eksisterer i AD i dag og brukes som utgangspunkt.
-* Bygge ut datamodellen slik at vi kan ha støtte for flere organisasjoner med sine egne kompetanseområder.
-* Søtte ny datamodell med RBAC, slik at medlemmer av en organisasjon ikke ser andre organisasjoners data.
+* Bygge ut datamodellen slik at vi kan ha støtte for flere organisasjoner med sine egne kompetansekataloger (innføre organisasjonsid).
+* Støtte ny datamodell med RBAC, slik at medlemmer av en organisasjon ikke ser andre organisasjoners data.
+* Andre ting som kan være aktuelt er: visuell oppfrisking for å synliggjøre hvilken organisasjon man er logget inn som
 
-2. Mulighet til å ha flere organisasjoner
+* Funksjonalitet vi kan tenke oss på sikt kan være: relasjoner mellom kompetansekategorier på tvers av hele Knowit, betalimgsløsning, utviklerportal med god OpenAPI (swagger) dok på alle API'er, nye URLer, produktwebsider, etc.
 
 ### Avklaringer
 * Finnes nærmeste leder i AD og er det noe vi kan bruke direkte som gruppeleder? Hvordan påvirker det andre organisasjoner enn Objectnet?
