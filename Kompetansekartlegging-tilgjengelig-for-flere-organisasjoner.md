@@ -1,5 +1,5 @@
 # Bakgrunn
-Vi ønsker å bredde ut bruken av kompetansekartleggingen i Knowit. Spesielt Experience Bergen er interessert, men også flere. Dessuten kan dette på sikt være aktuelt for våre kunder enten i form av partnerskap eller salg. Vi har satt oss som [mål at produktet skal brukes av flere](https://okr.knowit.no/verktoy-for-digital-transformasjon/).
+Vi ønsker å bredde ut bruken av kompetansekartleggingen i Knowit. Spesielt Experience Bergen er interessert, men også flere. Dessuten kan dette på sikt være aktuelt for våre kunder enten som en ekstraservice i et partnerskap eller lisenssalg. Vi har satt oss som [mål at produktet skal brukes av flere enn Objectnet internt](https://okr.knowit.no/verktoy-for-digital-transformasjon/).
 
 I første omgang ønsker vi endre løsningen så Knowit Experience Bergen kan logge seg på via Azure AD og ha sitt eget oppsett med egen kompetansekartlegging. Vi skal beholde Objectnet sine data (og evt. pålogging, selv om Objectnet også kan logge på med AD hvis nødvendig). De forskjellige selskapene skal ikke kunne se andres data.
 
