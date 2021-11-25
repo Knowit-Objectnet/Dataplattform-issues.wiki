@@ -19,5 +19,9 @@ For datasettet DeploymentFrequency-id så markerer man kun frequency under Field
 
 Velg korrekt data-set fra nedtrekksmenyen oppe til venstre. I listen over Fields velger man date-column og deployments. Deployments skal være på y-aksen, mens dato på x-aksen. Her velger man graftypen "Vertical stacked bar chart" i menyen under Fields list.
 
+## Filtrering. 
+
+For de fleste brukere vil filtrering være unødvendig. Men for de brukerne som er tilknyttet mer enn et dashboard så vil det være nødvendig. For å opprette filtrering så går man på filter til venstre. Legger så til et filter på en vilkårlig visualisering. Man velger så at den skal filtreres på "partition_1". Etter filteret er laget så trykker man seg inn på filteret igjen. Øverst på innstillingene til filteret kan man velge "Applied to". Her oppdaterer man den så til "All applicable visuals"
+
 ### Row-Level-Security
 Row level security settes ikke på selve analysen, men settes på data-settene som brukes for å opprette analysen. Dette betyr at man trenger ikke å tenke på dette når man setter opp analysen. 
