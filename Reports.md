@@ -6,15 +6,15 @@ A Dataplattform report is a stored SQL query string with an assigned endpoint to
 It can be viewed as a materialized view, as the query result is stored in a csv-file and updated when then source data is updated
 ## Where can I find existing reports
 
-[dev.dataplattform.knowit.no](https://dev.dataplattform.knowit.no/) contains a Swagger UI that you can use to query reports.
+[dev.dataplattform.knowit.no](https://new-dev.dataplattform.knowit.no/) contains a Swagger UI that you can use to query reports.
 
-All existing reports can be found by querying [dev-api.dataplattform.knowit.no/data/report](https://dev-api.dataplattform.knowit.no/data/report) in the Swagger doc or with a GET request (and a valid accessToken).
+All existing reports can be found by querying [dev-api.dataplattform.knowit.no/data/report](https://https://api.new-dev.dataplattform.knowit.no/data/report) in the Swagger doc or with a GET request (and a valid accessToken).
 
 To make queries from the Swagger UI you must have a valid access token, which you can get by pressing the "Authorize" button.
 
 ## How can I create my own report
 
-By using the Swagger UI, or by crafting your own, `POST` request to [/data/report](https://dev-api.dataplattform.knowit.no/data/report).
+By using the Swagger UI, or by crafting your own, `POST` request to [/data/report](https://api.new-dev.dataplattform.knowit.no/data/report).
 
 Request structure:
 ```json
