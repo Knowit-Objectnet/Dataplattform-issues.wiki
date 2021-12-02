@@ -7,10 +7,10 @@ Det har vært et klart ønske om at deployment av tjenestene skal bli mer automa
 Det som også har vært en hindring her er at vi ikke har fått konfigurert et dedikert produksjonsmiljø og at det ikke har blitt prioritert store arktitekturendringer. 
 
 # Persondata
-Det jobbes med å ta inn persondata fra tre ulike kilder, CVPartner, UBW og AD. De skal kobles sammen med en uuid-tabell, som inneholder fullt navn, epost og alias, lagret i DynamoDB basert på data fra AD(Active Directory). Data fra CVPartner og aggregert data fra UBW er allerede inne i dataplattformen. 
+Det taes inn persondata fra 4 ulike kilder, CVPartner, UBW, KompetanseKartegging og AD. De kobles sammen med en uuid-tabell, som inneholder fullt navn, epost og alias, lagret i DynamoDB basert på data fra AD(Active Directory). Data fra CVPartner og aggregert data fra UBW er allerede inne i dataplattformen. 
 
 
 Rådata skal bare bli tatt vare på frem til neste gang man henter data for å sikre at man ikke tar vare på persondata unødvendig lenge. 
-Vi tar nå inn data fra UBW. Det vil være ønskelig å ha krypering av persondata og pseudonymisering når man lagrer tabellene s.a utviklerene ikke ser data om andre ansatte. For eksempel vil det være gå an å bruke en global uuid per person som er felles for alle persondata-datakilder og som man også kan kryptere. 
+Vi tar nå inn data fra UBW. Det vil være ønskelig å ha krypering av persondata og pseudonymisering når man lagrer tabellene s.a utviklerene ikke ser data om andre ansatte. For eksempel vil det være gå an å bruke en global uuid per person som er felles for alle persondata-datakilder og som man også kan kryptere.  Data fra Kompetansekartlegging er bare tilgjengelig selgere, ledere og den enkelte.
 
   
