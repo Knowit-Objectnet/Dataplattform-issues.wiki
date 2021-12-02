@@ -61,7 +61,7 @@ Webhook fra add-on til [google sheets/forms](https://gsuite.google.com/marketpla
 * github_commit - commit og brukernavnet til den som committed
 * github_repository - info om repository 
 
-# (Udatert)
+# (Utdatert)
 ### Event nettside
 * Hentes live.
 * Bruker kan stemme på et event og administrere egne eventer.
