@@ -44,6 +44,7 @@ DORA ligger i tre forskjellige mapper på dataplattform:
 
 Rekkefølgen for deployment er: 
 * services/infrastructure/kms
+* services/infrastructure/glue
 * services/ingestion/DORA
 * services/infrastructure/cloudtrail
 
@@ -87,8 +88,8 @@ Det er flere queries som må legges inn i athena. Dette kan automatiseres, men p
 
 ## Deploy DORA (In progress) 
 
-Først kjør scriptet upload_dora_files.py fra dora/scripts. Denne laster opp nødvendige filer for deployment av DORA. 
+For at DORA skal fungere er det en del filer som må ligge i prosjektet. Disse kan uploades via et script i dora/scripts. For at dette skal fungere må datalake i infrastrukturmappen være deployet. Det er så bare å kjøre scriptet upload_dora_files.py via `python3 upload_dora_files.py`.
 
-Skru på Quicksight Enterprise. Finn quicksight principal og skriv denne inn i parameter store. 
+Det trengs også en aktiv quicksight subscription på kontoen som skal kjøre DORA. For å aktivere dette gå til Quicksight fra AWS konsollen. Skru på Quicksight Enterprise. Når man er ferdig med å fikse abonnementet så må man finne admin brukeren for quicksight. Dette kan finnes via "Manage quicksight". Denne brukeren må settes inn i parameteret quicksight_principal med full ARN. Dette er fordi quicksight kan ikke opprette sine egne ressurser uten at det er en principal som står ansvarlig for dette. Det kan være en ide å på sikt endre dette til en generert bruker. 
 
-Deploy. Følg deploymentrekkefølge sett over
+Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må deployes. Dette gjøres via sls deploy. Følg deploymentrekkefølge sett over
