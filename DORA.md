@@ -30,9 +30,7 @@ Som nevnt tidligere så vil det til en grad være nødvendig at noen brukere har
 
 Samtidig er det viktig for kunder/brukere av DORA eller annet som skal inn i level-4 at vi har kontroll på om noen faktisk går inn og ser på dataen deres. For å kunne tilby denne graden av sikkerhet for dem så brukes CloudTrail. CloudTrail brukes for å logge og monitorere brukeraktivitet på AWS. Dette vil gi oss oversikt om noen går inn på data de ikke skal se på. (DETTE ER IKKE SATT OPP P.D.D)
 
-## Arkitektur for DORA-prosjektet
-
-Dette må skrives mer utfyllende.
+## Arkitektur for DORA
 
 DORA ligger i tre forskjellige mapper på dataplattform:
 
@@ -90,6 +88,7 @@ Det er flere queries som må legges inn i athena. Dette kan automatiseres, men p
 
 For at DORA skal fungere er det en del filer som må ligge i prosjektet. Disse kan uploades via et script i dora/scripts. For at dette skal fungere må datalake i infrastrukturmappen være deployet. Det er så bare å kjøre scriptet upload_dora_files.py via `python3 upload_dora_files.py`.
 
-Det trengs også en aktiv quicksight subscription på kontoen som skal kjøre DORA. For å aktivere dette gå til Quicksight fra AWS konsollen. Skru på Quicksight Enterprise. Når man er ferdig med å fikse abonnementet så må man finne admin brukeren for quicksight. Dette kan finnes via "Manage quicksight". Denne brukeren må settes inn i parameteret quicksight_principal med full ARN. Dette er fordi quicksight kan ikke opprette sine egne ressurser uten at det er en principal som står ansvarlig for dette. Det kan være en ide å på sikt endre dette til en generert bruker. 
+Det trengs også en aktiv quicksight subscription på kontoen som skal kjøre DORA. For å aktivere dette gå til Quicksight fra AWS konsollen. Skru på Quicksight Enterprise. Når man er ferdig med å fikse abonnementet så må man finne admin brukeren for quicksight. Dette kan finnes via "Manage quicksight". Denne brukeren må settes inn i parameteret quicksight_principal med full ARN, dette står det mer om [her](#Parameter-store). Dette er fordi quicksight kan ikke opprette sine egne ressurser uten at det er en principal som står ansvarlig for dette. Det kan være en ide å på sikt endre dette til en generert bruker. 
 
-Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må deployes. Dette gjøres via sls deploy. Følg deploymentrekkefølge sett [her](#Parameter-store)
+Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må deployes. Dette gjøres via sls deploy. Følg deploymentrekkefølge sett [her](#Arkitektur-for-DORA)
+
