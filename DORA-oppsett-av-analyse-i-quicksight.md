@@ -25,3 +25,7 @@ For de fleste brukere vil filtrering være unødvendig. Men for de brukerne som 
 
 ### Row-Level-Security
 Row level security settes ikke på selve analysen, men settes på data-settene som brukes for å opprette analysen. Dette betyr at man trenger ikke å tenke på dette når man setter opp analysen. 
+
+Bilde av nåværende dashboard oppsett:
+
+![](https://github.com/knowit/Dataplattform-issues/blob/master/images/dashboard.png?raw=true)
