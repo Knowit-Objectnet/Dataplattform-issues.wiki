@@ -85,6 +85,10 @@ For å opprette ressurser i quicksight må en bruker stå som principal for oppr
 
 Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer som trengs for DORA kan man finne [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
 
-## Deploy DORA
+## Deploy DORA (In progress) 
 
 Først kjør scriptet upload_dora_files.py fra dora/scripts. Denne laster opp nødvendige filer for deployment av DORA. 
+
+Skru på Quicksight Enterprise. Finn quicksight principal og skriv denne inn i parameter store. 
+
+Deploy. 
