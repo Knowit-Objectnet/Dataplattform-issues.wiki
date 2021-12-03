@@ -91,4 +91,4 @@ Først kjør scriptet upload_dora_files.py fra dora/scripts. Denne laster opp n�
 
 Skru på Quicksight Enterprise. Finn quicksight principal og skriv denne inn i parameter store. 
 
-Deploy. 
+Deploy. Følg deploymentrekkefølge sett over
