@@ -1,7 +1,7 @@
 Denne guiden viser deg hvordan du kan deploye _alle_ tjenestene som Dataplattform bruker i din egen sandbox. Versjonen av Dataplattform du setter opp vil speile dev-miljøet.  Merk at om du følger denne guiden vil du ikke få en _fullverdig_ versjon av Dataplattform kjørende i sandboxen din -- det vil blant annet mangle autentisering- og autoriseringsflyt som du finner på for eksempel new-dev.dataplattform.knowit.no -- men til de fleste utviklingsformål vil den nesten-fullverdige versjonen du setter opp her fungere helt fint. 
 
 # Forutsetninger
-Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt(Begge deler kan du få dersom ved å posten en melding #drift på slack.), samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start). I tillegg har du din egen kopi av `develop`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet. 
+Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt(Begge deler kan du be om ved å posten en melding #drift på slack.), samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start). I tillegg har du din egen kopi av `develop`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet. 
 
 Før du begynner trenger du å ha installert `Docker` og ha dette kjørende i bakgrunnen. Eksempel på installering i macOS:
 ```console
