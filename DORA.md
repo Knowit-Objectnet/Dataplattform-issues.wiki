@@ -43,6 +43,7 @@ DORA ligger i tre forskjellige mapper på dataplattform:
 Rekkefølgen for deployment er: 
 * services/infrastructure/kms
 * services/infrastructure/glue
+* services/infrastructure/events
 * services/ingestion/DORA
 * services/infrastructure/cloudtrail
 
