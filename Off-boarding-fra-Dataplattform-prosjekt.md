@@ -5,4 +5,6 @@ Følgende aktiviteter bør derfor gjennomføres i forbindelse med at en skal slu
 * Opdatere onboarding_dokumentasjon med korrigert informasjon, der du har funnet at ikke alt er helt klart.
 * Sørge for at alle pågående aktiviteter blir avsluttet eller godt dokumentert med status og hva som gjenstår.
 * Opdatere CV-partener med info om deltagelse i prosjektet og ervervet kometanse.
+* Melde seg ut av noen av slack kanalene.
+* Melde seg ut av møter
 
