@@ -47,6 +47,16 @@ You then create a JSON file under the scripts folder called parameters.json. In 
 * **destination_graphql_api_id** can be found by looking in dynamoDB in your sandbox AWS account, and finding the middle part of the table names (Example: User-exampleid-dev).
 * **destination_env** is the sandbox environment name you created in step one.
 
+Empty json file template:
+```
+{
+    "source_iam_user":"",
+    "destination_iam_user":"",
+    "destination_graphql_api_id":"",
+    "destination_env":""
+}
+```
+
 Once this json file is created and filled in, you should be able to run the python script, which will fetch data from kompetansekartlegging-dev and insert it into your sandbox environment.
 
 
