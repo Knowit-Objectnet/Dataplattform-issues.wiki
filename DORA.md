@@ -81,6 +81,8 @@ Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme r
 
 For å opprette ressurser i quicksight må en bruker stå som principal for opprettelsene av disse elementene. Denne brukeren settes i parameter store på stien -> _**/dev/dora/quicksight_principal**_
 
+Brukernavnet må ha full ARN som beskrevet her: https://docs.aws.amazon.com/quicksight/latest/APIReference/qs-resource-arns.html
+
 ## Queries som trengs for å kjøre DORA
 
 Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer som trengs for DORA kan man finne [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
