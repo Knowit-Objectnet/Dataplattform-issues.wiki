@@ -112,4 +112,6 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 * Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke. I tillegg lagres et aggregat av antall timer per kunde over tid. 
 * Tabeller:
 * ubw_customer_per_resource - førte timer den foregående uke per konsulent per kunde
+   * Mock data can be seen [here](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json) 
+   * Unit testing are created [here](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)  
 * ubw_per_project_data - aggregerte timer per kunde
