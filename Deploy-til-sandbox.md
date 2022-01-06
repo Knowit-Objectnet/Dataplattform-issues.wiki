@@ -1,5 +1,9 @@
 Denne guiden viser deg hvordan du kan deploye _alle_ tjenestene som Dataplattform bruker i din egen sandbox. Versjonen av Dataplattform du setter opp vil speile dev-miljøet.  Merk at om du følger denne guiden vil du ikke få en _fullverdig_ versjon av Dataplattform kjørende i sandboxen din -- det vil blant annet mangle autentisering- og autoriseringsflyt som du finner på for eksempel new-dev.dataplattform.knowit.no -- men til de fleste utviklingsformål vil den nesten-fullverdige versjonen du setter opp her fungere helt fint. 
 
+Men det første du bør gjør er å sette opp en billing alert på miljøet, det kan være greit å sette opp en grense på f.eks 10-20 $ så kan du få en melding fort dersom du skulle ha satt opp noen ressurser som bruker mye penger.
+https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html
+
+
 # Forutsetninger
 Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt(Begge deler kan du be om ved å posten en melding #drift på slack.), samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start). I tillegg har du din egen kopi av `develop`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet. 
 
