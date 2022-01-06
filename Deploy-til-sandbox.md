@@ -2,6 +2,7 @@ Denne guiden viser deg hvordan du kan deploye _alle_ tjenestene som Dataplattfor
 
 Men det første du bør gjør er å sette opp en billing alert på miljøet, det kan være greit å sette opp en grense på f.eks 10-20 $ så kan du få en melding fort dersom du skulle ha satt opp noen ressurser som bruker mye penger.
 https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/monitor_estimated_charges_with_cloudwatch.html
+Følger du denne guiden vil det være mulig å sette opp en SNS-topic som sender deg en epost om de estimerte kostnadene skulle bli høyere en terskelen,
 
 
 # Forutsetninger
