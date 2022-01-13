@@ -7,4 +7,5 @@ Følgende aktiviteter bør derfor gjennomføres i forbindelse med at en skal slu
 * Opdatere CV-partener med info om deltagelse i prosjektet og ervervet kometanse.
 * Melde seg ut av noen av slack kanalene.
 * Melde seg ut av møter
+* Vurdere videre kontobehov på AWS konto og sandbox
 
