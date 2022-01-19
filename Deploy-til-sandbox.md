@@ -69,7 +69,7 @@ cd /dataplattform-directory/services/ingestion/ubwCustomerPerResource/
 dataplattform register-table ubw_customer_per_resource
 ```
 
-Dette skal lage en crawler som igjen registrerer tabellen _ubw_customer_per_resource_. Om alt gikk bra, vil du få en tilbakemelding i Json-format tilsvarende denne:
+Dette skal lage en crawler som igjen registrerer tabellen _ubw_customer_per_resource_. Filområdet i S3 legges til tabellen som et "target" for crawleren. Denne crawleren kan da "crawle" dataene og lage metadata. Om alt gikk bra, vil du få en tilbakemelding i Json-format tilsvarende denne:
 ```json
 {
     "status": "new",
@@ -90,6 +90,10 @@ Dette skal lage en crawler som igjen registrerer tabellen _ubw_customer_per_reso
 Deretter kan følgende kommando kjøres for å oppdatere registrerte tabeller:
 ```console
 dataplattform database -e dev -a 3 update-tables
+
+# -e: Environment
+# -a: Access level, hvor 3 vil si level 3
+
 ```
 
 Om stegene tidligere er fulgt, vil tilbakemeldingen være noe lignende:
@@ -127,5 +131,7 @@ Til slutt oppdateres databasen når du skriver følgende i terminalen:
 ```console
 dataplattform database -e dev -a 3 update-tables
 ```
+
+Navn på tabellene kan finnes nederst i en `*process_lambda.py`-fil. Disse skal ligge under `lib` for hver ingestion der det lages en tabell.
 
 Om alt fungerer som normalt, skal du nå kunne se den registrerte tabellen og testdataene i [Athena](https://aws.amazon.com/athena/).
