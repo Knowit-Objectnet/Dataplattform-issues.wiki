@@ -60,3 +60,72 @@ dataplattform deploy
 og håper på det beste. Om det ikke går prøver du igjen. 
 
 Når deployment-scriptet omsider er ferdig har du en nesten-fullverdig kopi av Dataplattform i din egen sandbox. Ikke dårlig!
+
+## Database og testdata
+For å legge inn tabeller i databasen må du manuelt registrere de i sandboxen din. Her er et eksempel for _ubw_customer_per_resource_:
+```console
+cd /dataplattform-directory/services/ingestion/ubwCustomerPerResource/
+
+dataplattform register-table ubw_customer_per_resource
+```
+
+Dette skal lage en crawler som igjen registrerer tabellen _ubw_customer_per_resource_. Om alt gikk bra, vil du få en tilbakemelding i Json-format tilsvarende denne:
+```json
+{
+    "status": "new",
+    "name": "dev_level_3_crawler",
+    "role": "arn:aws:iam::444444444444:role/dev-glue-level-3-glue-access",
+    "database": "dev_level_3_database",
+    "targets": [
+        {
+            "Path": "s3://dev-datalake-bucket-444444444444/data/level-3/ubw/customer_per_resource/structured/ubw_customer_per_resource",
+            "Exclusions": [
+                "*_metadata"
+            ]
+        }
+    ]
+}
+```
+
+Deretter kan følgende kommando kjøres for å oppdatere registrerte tabeller:
+```console
+dataplattform database -e dev -a 3 update-tables
+```
+
+Om stegene tidligere er fulgt, vil tilbakemeldingen være noe lignende:
+```text
+Table update starting ...
+Estimated time left: 15.0 seconds
+Status: SUCCEEDED
+{
+    "run_time": 47.69,
+    "created": 1,
+    "updated": 0
+}
+Tables: 
+[
+    "ubw_customer_per_resource"
+]
+```
+
+### Testdata
+For å lage testdata, må det endre Json-filer som inneholder testdata for den ønskede tabellen.
+Eksempelvis for _ubw_customer_per_resource_ kan man finne testdata i `/dataplattform-directory/services/ingestion/ubwCustomerPerResource/tests/test_data.json`.
+Videre må endringene i mock-data deployes og lambda-funksjoner invokes med følgende kommandoer:
+
+```console
+cd /dataplattform-directory/
+
+sls deploy --stage dev           # Deployer oppdateringene til din sandbox
+
+sls invoke --stage dev -f mock   # Invoker lambda-funksjonen mock
+```
+
+Dersom alt gikk bra, får du en Json-respons med statuskode: 200.
+
+Til slutt oppdateres databasen når du skriver følgende i terminalen:
+```console
+dataplattform database -e dev -a 3 update-tables
+```
+
+Om alt fungerer som normalt, skal du nå kunne se den registrerte tabellen og testdataene i [Athena](https://aws.amazon.com/athena/).
