@@ -63,3 +63,5 @@ Once this json file is created and filled in, you should be able to run the pyth
 
 ### Known errors:
 If you encounter CREATE_FAILED HostedUICustomResourceInputs, it is likely that the chosen environment name is already in use. To fix this, you can change the HostedUIDomainName parameter in the amplify/backend/auth/kompetansekartleggind11d7cce/paramters.json file. This is not an ideal solution, and the changes should be kept locally. The likely reason for this error is that AWS demands that the cognito hosted UI domain name is unique in a given region.
+
+Amplify init fails on the first attempt. You currently need to first write amplify init, followed by the undocumented command amplify build. Once you've run amplify build, you should be able to run amplify init again. After this, you should be able to follow the guide. Hopegully this will be fixed in later versions of Amplify CLI.
