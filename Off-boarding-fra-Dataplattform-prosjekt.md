@@ -4,8 +4,8 @@ Følgende aktiviteter bør derfor gjennomføres i forbindelse med at en skal slu
 
 * Oppdatere onboarding_dokumentasjon med korrigert informasjon, der du har funnet at ikke alt er helt klart.
 * Sørge for at alle pågående aktiviteter blir avsluttet eller godt dokumentert med status og hva som gjenstår.
-* Opdatere CV-partener med info om deltagelse i prosjektet og ervervet kometanse.
-* Melde seg ut av noen av slack kanalene.
+* Opdatere CV-partener med info om deltagelse i prosjektet og ervervet kompetanse.
+* Melde seg ut av noen av slack kanalene(hvis man ikke vil fortsette å følge).
 * Melde seg ut av møter
-* Vurdere videre kontobehov på AWS konto og sandbox
+* Vurdere videre kontobehov på AWS konto og sandbox.
 
