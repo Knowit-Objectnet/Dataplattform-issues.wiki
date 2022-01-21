@@ -1,7 +1,7 @@
 På denne siden finner du det minste du trenger for å starte å utvikle på dataplattformen
 
 ## Programvare
-Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert.
+Det første du må gjøre er å sørge for at du har korrekt programvare lastet ned og installert. (De stedene versjonsnummer er beskrevet er det viktig at du velger denne beskrevne versjonen - refaringsmessig har andre og nye/eldre versjoner gitt problemer.)
 
 - En fungerende terminal.
     - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
