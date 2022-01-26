@@ -129,6 +129,7 @@ FIELDS TERMINATED BY ','
 STORED AS TEXTFILE
 LOCATION 's3://dev-datalake-bucket-*/tablefrequency/'
 `
+
 `
 INSERT INTO frequency
 VALUES (1,'daily'),
