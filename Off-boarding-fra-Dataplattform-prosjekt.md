@@ -7,5 +7,7 @@ Følgende aktiviteter bør derfor gjennomføres i forbindelse med at en skal slu
 * Opdatere CV-partener med info om deltagelse i prosjektet og ervervet kompetanse.
 * Melde seg ut av noen av slack kanalene(hvis man ikke vil fortsette å følge).
 * Melde seg ut av møter
+* "Nuke" sandbox for quicksight elns aktivitet.
 * Vurdere videre kontobehov på AWS konto og sandbox.
+
 
