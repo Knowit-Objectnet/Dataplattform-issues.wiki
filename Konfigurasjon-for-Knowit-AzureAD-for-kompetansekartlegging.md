@@ -27,4 +27,4 @@ Kontaktperson hos Knowit i Sverige og som styrer AD er: Hans-Johan Håland <Hans
 
 ### TODO
 
-- [ ] [Etablere domenenavn på userpool](https://github.com/knowit/Dataplattform-issues/issues/566)
+* [Etablere domenenavn på userpool](https://github.com/knowit/Dataplattform-issues/issues/566)
