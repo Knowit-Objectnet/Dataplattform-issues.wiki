@@ -26,7 +26,7 @@ SSO tilganger til prod-miljøet kan gis ved behov (knowit-dataplattform-produksj
  ### Ting man kan fikse selv
 * Github: I tillegg vil de trenger å være medlemmer av dataplattform-teamet på Github, for å kunne se backlog og kunne lage pull requests osv. Følg denne [guiden](https://docs.github.com/en/enterprise-server@3.0/organizations/organizing-members-into-teams/adding-organization-members-to-a-team) for å legge de til i teamet. Du trenger å vite github-brukernavn
 Dersom du ikke finner brukeren i github-organisasjonen når du søker de opp må du eller utvilkeren spørre i #drift om å legges til knowit-org på github. 
-* dev-api og dev.folk.knowit.no
+* dev-api og dev.folk.knowit.no:
 Apiet for dev finnes her: https://new-dev.dataplattform.knowit.no/. Tilgang til apiet (for både dev og prod) kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
 
 * Produksjonsdata/folk.knowit.no: Tilganger til produksjonsmiljø i AWS kan gis ved behov,  og da spesielt til apiet dersom man opplever at dev data er mangelfull:
