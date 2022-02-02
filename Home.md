@@ -1,6 +1,7 @@
 Velkommen til Dataplattform wiki!
 
 ## Generell info
+* [[Onboarding Dataplattform Python Backend]]
 * [[Quick start]]
 * [[Tjenester og sammenhenger]]
 * [System modeller](Arkitektur)
