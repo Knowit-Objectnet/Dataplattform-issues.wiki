@@ -27,7 +27,7 @@ Tilganger til produksjonsmiljø i AWS kan gis ved behov,  og da spesielt til api
  `https://prod.dataplattform.knowit.no/` .Vi prøver å begrense det da det er persondata om kollegaer i Objectnet i produksjonsmiljøet.
 
 Men tilgang til apiet (for både dev og prod) kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
-Noen ganger vil det være nødvendig å se data fra produksjonsmiljøet ved ev. bugs og se på logger i cloudwatch. Da må man ha SSO tilganger, som nevnt over.
+Noen ganger vil det være nødvendig å se data fra produksjonsmiljøet ved ev. bugs og se på logger i cloudwatch. Da må man ha SSO tilganger, som nevnt over. Det bør gjøres en avveining om man skal forbedre dev-test-dataene til behovet for å reprodusere buggen eller gi prod tilganger.
 
 ## Kommunikasjon
 Daglig kommunikasjon foregår på slack. Det er disse kanalene som er relevante og hvor nye utviklere bør legges til
