@@ -10,11 +10,11 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
   * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
 
 
-## Generell info
-* [[Onboarding Dataplattform Python Backend]]
+## Onboarding rekkefølge for Dataplattform Python Backend
+* [[Dataplattform: Onboarding Dataplattform Python Backend]]
 * [[Dataplattform: Quick start]]
 * [[Dataplattform: Tjenester og sammenhenger]]
-* [System modeller](Dataplattform: Arkitektur)
+* [[Dataplattform: Arkitektur]]
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 
