@@ -12,9 +12,9 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 
 ## Generell info
 * [[Onboarding Dataplattform Python Backend]]
-* [[Quick start]]
-* [[Tjenester og sammenhenger]]
-* [System modeller](Arkitektur)
+* [[Dataplattform: Quick start]]
+* [[Dataplattform: Tjenester og sammenhenger]]
+* [System modeller](Dataplattform: Arkitektur)
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 
