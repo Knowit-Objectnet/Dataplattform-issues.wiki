@@ -16,18 +16,22 @@ Det kan være en fordel dersom man ikke har noe kunnskap om AWS at man bruker li
 
 ## Tilganger
 ### Ting som må fikses av drift (#drift)
-Det er ønskelig at vi forsøker å ha dedikerte sandbox-miljøer for alle utviklerne for utforskning og testing. Får på forespørsel til drift. Deretter kan man følge 
+* Sandbox: 
+Det er ønskelig at vi forsøker å ha dedikerte sandbox-miljøer for alle utviklerne for utforskning og testing. Etter man har fått en slik kan man følge 
 [Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Deploy-til-sandbox).
-Det ønskelig at utviklerne har SSO-tilgang til develop-miljøet. 
-SSO tilganger til prod-miljøet kan gis ved behov. 
- ### Ting man kan fikse selv
-I tillegg vil de trenger å være medlemmer av dataplattform-teamet på Github, for å kunne se backlog og kunne lage pull requests osv. Følg denne [guiden](https://docs.github.com/en/enterprise-server@3.0/organizations/organizing-members-into-teams/adding-organization-members-to-a-team) for å legge de til i teamet. Du trenger å vite github-brukernavn
-Dersom du ikke finner brukeren i github-organisasjonen når du søker de opp må du eller utvilkeren spørre i #drift om å legges til knowit-org på github. 
-Tilganger til produksjonsmiljø i AWS kan gis ved behov,  og da spesielt til apiet dersom man opplever at dev data er mangelfull:
- `https://prod.dataplattform.knowit.no/` .Vi prøver å begrense det da det er persondata om kollegaer i Objectnet i produksjonsmiljøet.
+* SSO AWS: 
+Det ønskelig at utviklerne har SSO-tilgang til develop-miljøet (knowit-dataplattform-dev).
+SSO tilganger til prod-miljøet kan gis ved behov (knowit-dataplattform-produksjon).
 
-Men tilgang til apiet (for både dev og prod) kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
+ ### Ting man kan fikse selv
+* Github: I tillegg vil de trenger å være medlemmer av dataplattform-teamet på Github, for å kunne se backlog og kunne lage pull requests osv. Følg denne [guiden](https://docs.github.com/en/enterprise-server@3.0/organizations/organizing-members-into-teams/adding-organization-members-to-a-team) for å legge de til i teamet. Du trenger å vite github-brukernavn
+Dersom du ikke finner brukeren i github-organisasjonen når du søker de opp må du eller utvilkeren spørre i #drift om å legges til knowit-org på github. 
+* dev-api og dev.folk.knowit.no
+Apiet for dev finnes her: https://new-dev.dataplattform.knowit.no/. Tilgang til apiet (for både dev og prod) kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
 Noen ganger vil det være nødvendig å se data fra produksjonsmiljøet ved ev. bugs og se på logger i cloudwatch. Da må man ha SSO tilganger, som nevnt over. Det bør gjøres en avveining om man skal forbedre dev-test-dataene til behovet for å reprodusere buggen eller gi prod tilganger.
+
+* Produksjonsdata/folk.knowit.no: Tilganger til produksjonsmiljø i AWS kan gis ved behov,  og da spesielt til apiet dersom man opplever at dev data er mangelfull:
+ `https://prod.dataplattform.knowit.no/` .Vi prøver å begrense det da det er persondata om kollegaer i Objectnet i produksjonsmiljøet.
 
 ## Kommunikasjon
 Daglig kommunikasjon foregår på slack. Det er disse kanalene som er relevante og hvor nye utviklere bør legges til
