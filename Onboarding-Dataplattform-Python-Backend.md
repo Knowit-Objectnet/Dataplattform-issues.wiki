@@ -26,18 +26,18 @@ Dersom du ikke finner brukeren i github-organisasjonen når du søker de opp må
 Tilganger til produksjonsmiljø i AWS kan gis ved behov, men vi prøver å begrense det da det er persondata om kollegaer i Objectnet i produksjonsmiljøet, og da spesielt apiet: `https://prod.dataplattform.knowit.no/`
 Dette kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
 
-## Kommunikasjon:
+## Kommunikasjon
 Daglig kommunikasjon foregår på slack. Det er disse kanalene som er relevante og hvor nye utviklere bør legges til
 * #team-dataplattform-backend (må inviteres)
 * #dataplattform (åpen kanal)
 
 
-## Alarmer: 
+## Alarmer 
 Dersom en lambda feiler i prod (og dev) vil det komme en alarm her
 * #dataplattform-aws-alarms (åpen kanal)
 
 
-## Utviklingsmiljø:
+## Utviklingsmiljø
 Følg [Quick Start guiden](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start)
 
 
