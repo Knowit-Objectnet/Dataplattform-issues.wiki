@@ -16,8 +16,7 @@ Datalaken består av tre forskjellige levler som alle er definert gjennom mapper
    |  ├──slack
    |  ├──knowit-labs
    |  ├──linkedin
-   |  ├──ubw
-   |  ├──ad
+   |  ├──ubw (fagtimer)
    |  ├──google-calendar
    |  ├──google-forms
    |  ├──github
