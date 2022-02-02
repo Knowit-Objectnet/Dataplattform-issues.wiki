@@ -12,7 +12,7 @@ Serverless konfigurasjon
 - `test_mylambda.py`
 Tester
 
-- `mylambda.py`
+- `/lib/service_name/mylambda.py`
 modul med lambda handler entrypoint
 
 #### tillegg:
@@ -21,8 +21,12 @@ test konfigurasjon
 
 - `package.json`
 npm manifest for serverless plugin avhengigheter
+- `tox.ini`
+Konfigurering av tox for separare virtuelle miljø brukt i test
+- `setup.py`
+Trengs for å definere pakke for tox
 
-## Felles pakker
+## Fellespakker
 Se [packages](Packages)
 
 
