@@ -1,4 +1,14 @@
 Velkommen til Dataplattform wiki!
+Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-prosjekt paraplyen. 
+- Dataplattform 
+  * En dataplattform skrevet i python ved bruk av Serverless-framework og AWS komponenter
+- Folk webapp 
+  * En SPA hosted i AWS som bruker Dataplattforms API som kilde
+- Kompetansekartleggings GUI 
+  * En AWS Amplify applikasjon som samler inn Objectnets ansattes svar på en kompetansekartlegging.]
+- DORA 
+  * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
+
 
 ## Generell info
 * [[Onboarding Dataplattform Python Backend]]
