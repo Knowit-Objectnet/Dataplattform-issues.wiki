@@ -10,7 +10,7 @@ Det kan være en fordel dersom man ikke har noe kunnskap om AWS at man bruker li
 * AWS Cognito
 * AWS System Manager -> spesielt Parameter Store.
 
-## Kodebase:
+## Kodebase
 * https://github.com/knowit/Dataplattform/
 * https://github.com/knowit/Dataplattform-GSuite-Addon (En ikke-fungerende google forms/sheets add-on for å sende data fra regneark og skjema til dataplattform)
 
