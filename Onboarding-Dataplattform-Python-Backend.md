@@ -1,0 +1,44 @@
+Dette er ment som en guide for onboarding av nye utvilklere på Dataplattform som i all hovedsak skal jobbe på python backend koden. Informasjonen er tenkt brukt både av utviklere og ev. techleads/teamleads/utviklere på prosjektet som skal onboarde nye medarbeidere.
+Hele dataplattformen er bygget på AWS tjenester. 
+Det kan være en fordel dersom man ikke har noe kunnskap om AWS at man bruker litt tid på selvstudium på følgende tjenestene enten ved siden av løsning av oppgaver eller hele dager med dette i fokus.
+* AWS Lambda
+* AWS SNS
+* AWS SQS
+* AWS Athena
+* AWS Glue
+* AWS Cloudfront
+* AWS Cognito
+* AWS System Manager -> spesielt Parameter Store.
+
+## Kodebase:
+* https://github.com/knowit/Dataplattform/
+* https://github.com/knowit/Dataplattform-GSuite-Addon (En ikke-fungerende google forms/sheets add-on for å sende data fra regneark og skjema til dataplattform)
+
+## Tilganger
+### Ting som må fikses av drift (#drift)
+Det er ønskelig at vi forsøker å ha dedikerte sandbox-miljøer for alle utviklerne for utforskning og testing. Får på forespørsel til drift. Deretter kan man følge 
+[Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Deploy-til-sandbox).
+Det ønskelig at utviklerne har SSO-tilgang til develop-miljøet. 
+SSO tilganger til prod-miljøet kan gis ved behov. 
+ ### Ting man kan fikse selv
+I tillegg vil de trenger å være medlemmer av dataplattform-teamet på Github. Følg denne [guiden](https://docs.github.com/en/enterprise-server@3.0/organizations/organizing-members-into-teams/adding-organization-members-to-a-team) for å legge de til i teamet. Du trenger å vite github-brukernavn
+Dersom du ikke finner brukeren i github-organisasjonen når du søker de opp må du eller utvilkeren spørre i #drift om å legges til knowit-org på github.
+Tilganger til produksjonsmiljø i AWS kan gis ved behov, men vi prøver å begrense det da det er persondata om kollegaer i Objectnet i produksjonsmiljøet, og da spesielt apiet: `https://prod.dataplattform.knowit.no/`
+Dette kan man gjøre ved å gjøre de til medlemmer av `level-3` user group i AWS Cognito. Følg info på [side](https://docs.aws.amazon.com/cognito/latest/developerguide/how-to-manage-user-accounts.html) for å legge til vedkomne i rett gruppe.
+
+## Kommunikasjon:
+Daglig kommunikasjon foregår på slack. Det er disse kanalene som er relevante og hvor nye utviklere bør legges til
+* #team-dataplattform-backend (må inviteres)
+* #dataplattform (åpen kanal)
+
+
+## Alarmer: 
+Dersom en lambda feiler i prod (og dev) vil det komme en alarm her
+* #dataplattform-aws-alarms (åpen kanal)
+
+
+## Utviklingsmiljø:
+Følg [Quick Start guiden](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start)
+
+
+
