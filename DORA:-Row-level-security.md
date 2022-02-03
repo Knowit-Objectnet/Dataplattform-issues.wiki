@@ -31,7 +31,8 @@ Basert på brukerne i dora-users.csv så opprettes det brukere og gruppemedlemsk
 I DORA er denne sammenkoblingen satt manuelt. Dette er gjort via en manifest.json fil som opprettes i upload_dora_files.py. Denne brukes for å skape en sammenkobling mellom quicksight og manifest filen som legges på s3. Dette skjer via to serverless ressurser. 
 
 Først opprettes det en Data Source som baseres på manifest.json fila. 
-`S3DataSource:<br/>
+``` 
+S3DataSource:<br/>
     Type: AWS::QuickSight::DataSource  
     Properties:  
       AwsAccountId: !Sub ${AWS::AccountId}
@@ -52,10 +53,10 @@ Først opprettes det en Data Source som baseres på manifest.json fila.
             - quicksight:PassDataSource
             - quicksight:UpdateDataSource
             - quicksight:DeleteDataSource
-`
+```
 Basert på denne data sourcen så opprettes det et dataset som inneholder rollebindingen. 
 
-`
+```
   Rolebindings:
     Type: AWS::QuickSight::DataSet
     Properties:
@@ -77,10 +78,12 @@ Basert på denne data sourcen så opprettes det et dataset som inneholder rolleb
               StartFromRow: 1
               ContainsHeader: True
               Delimiter: ',`
-`
+```
 Til slutt så settes denne rollebindingen på data set resourcen som vi ønsker å beskytte:
 
-`RowLevelPermissionDataSet:
+```
+RowLevelPermissionDataSet:
         Arn: !GetAtt Rolebindings.Arn
         FormatVersion: VERSION_1
-        PermissionPolicy: GRANT_ACCESS`
+        PermissionPolicy: GRANT_ACCESS
+```
