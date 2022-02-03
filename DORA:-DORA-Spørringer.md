@@ -4,7 +4,8 @@ En oversikt over alle spørringer som brukes i DORA prosjektet.
 
 Liste over alle deployments med fikset tidsobjekt til dato fra epoch. 
 
-`CREATE OR REPLACE VIEW "github_deployments"
+```
+CREATE OR REPLACE VIEW "github_deployments"
 AS 
 SELECT
 COUNT(distinct id) AS deployments,
@@ -12,11 +13,13 @@ Date(from_unixtime(merged_at)) as Date,
 partition_1
 FROM
 github_dora_repos
-group by Date(from_unixtime(merged_at)), partition_1;`
+group by Date(from_unixtime(merged_at)), partition_1;
+```
 
 ## Legge til alle datoer uten deployments
 
-`CREATE OR REPLACE VIEW "github_deployments_with_null_values"
+```
+CREATE OR REPLACE VIEW "github_deployments_with_null_values"
 AS 
 WITH all_dates AS (
    SELECT CAST(date_column AS date) date_column
@@ -56,10 +59,10 @@ SELECT
 ) 
 GROUP BY date_column, partition_1
 ORDER BY date_column ASC
-`
+```
 ## Få ut en oversikt over deployment frequency for alle repositories
 
-`
+```
 with daily_values as(
 SELECT
    date_column,
@@ -115,25 +118,25 @@ fixed_table as (
     from aggregate_table group by partition_1
 )
 Select partition_1, frequency from fixed_table join frequency on fixed_table.DeploymentFrequency = frequency.id
-`
+```
 
 ## Støttetabell for å lage en tabell som brukes i deploymentfrequency tabellen. 
 
 Her må det først lastes opp en csv-fil på angitt lokasjon i spørringen. Denne filen finnes i dora/csv-mappen under navnet frequency.csv
 
-`
+```
 CREATE EXTERNAL TABLE IF NOT EXISTS frequency(
   id int, frequency string)
 ROW FORMAT DELIMITED
 FIELDS TERMINATED BY ','
 STORED AS TEXTFILE
 LOCATION 's3://dev-datalake-bucket-*/tablefrequency/'
-`
+```
 
-`
+```
 INSERT INTO frequency
 VALUES (1,'daily'),
 (2, 'weekly'),
  (3, 'monthly'),
  (4, 'yearly')
-`
+```
