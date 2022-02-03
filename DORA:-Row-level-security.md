@@ -31,9 +31,9 @@ Basert på brukerne i dora-users.csv så opprettes det brukere og gruppemedlemsk
 I DORA er denne sammenkoblingen satt manuelt. Dette er gjort via en manifest.json fil som opprettes i upload_dora_files.py. Denne brukes for å skape en sammenkobling mellom quicksight og manifest filen som legges på s3. Dette skjer via to serverless ressurser. 
 
 Først opprettes det en Data Source som baseres på manifest.json fila. 
-`S3DataSource:
-    Type: AWS::QuickSight::DataSource
-    Properties:
+`S3DataSource:  
+    Type: AWS::QuickSight::DataSource  
+    Properties:  
       AwsAccountId: !Sub ${AWS::AccountId}
       Name: DoraWorkGroup-S3DataSource
       Type: S3
