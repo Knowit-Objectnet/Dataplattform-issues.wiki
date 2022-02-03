@@ -24,11 +24,11 @@ AS
 WITH all_dates AS (
    SELECT CAST(date_column AS date) date_column
    FROM
-     ((
- VALUES 
-        "sequence"("date"("date_add"('month', -3, current_date)), "date"(current_date), INTERVAL  '1' DAY)
-   )  t1 (date_array)
-   CROSS JOIN UNNEST(date_array) t2 (date_column))
+    ((
+VALUES 
+      "sequence"("date"("date_add"('month', -3, current_date)), "date"(current_date), INTERVAL  '1' DAY)
+  )  t1 (date_array)
+  CROSS JOIN UNNEST(date_array) t2 (date_column))
 ),
 all_partitions AS (
     SELECT distinct(partition_1) from github_deployments
@@ -37,25 +37,25 @@ cross_product AS(
     SELECT * from all_partitions cross join all_dates
 )
 SELECT
-  date_column, 
-  partition_1, 
+   date_column, 
+   partition_1, 
   "sum"(val) deployments
 FROM
   (
-   SELECT
-     date date_column
-   , partition_1
-   , deployments val
-   FROM
-     github_deployments
+  SELECT
+  date date_column
+  , partition_1
+  , deployments val
+  FROM
+    github_deployments
 UNION
 SELECT
      date_column
-   , partition_1
-   , 0
-   FROM
-     cross_product
-   WHERE ((date_column >= "date_add"('month', -3, current_date)) AND (date_column <= current_date))
+     , partition_1
+     , 0
+     FROM
+       cross_product
+     WHERE ((date_column >= "date_add"('month', -3, current_date)) AND (date_column <= current_date))
 ) 
 GROUP BY date_column, partition_1
 ORDER BY date_column ASC
@@ -122,21 +122,17 @@ Select partition_1, frequency from fixed_table join frequency on fixed_table.Dep
 
 ## Støttetabell for å lage en tabell som brukes i deploymentfrequency tabellen. 
 
-Her må det først lastes opp en csv-fil på angitt lokasjon i spørringen. Denne filen finnes i dora/csv-mappen under navnet frequency.csv
+Her må det først lastes opp en csv-fil på angitt lokasjon i spørringen. Denne filen lastes opp av scriptet upload_dora_files.py
 
 ```
-CREATE EXTERNAL TABLE IF NOT EXISTS frequency(
-  id int, frequency string)
-ROW FORMAT DELIMITED
-FIELDS TERMINATED BY ','
-STORED AS TEXTFILE
-LOCATION 's3://dev-datalake-bucket-*/tablefrequency/'
-```
-
-```
-INSERT INTO frequency
-VALUES (1,'daily'),
-(2, 'weekly'),
- (3, 'monthly'),
- (4, 'yearly')
+CREATE EXTERNAL TABLE IF NOT EXISTS `dev_level_4_database`.`frequency` (
+  `id` int,
+  `frequency` string
+)
+ROW FORMAT SERDE 'org.apache.hadoop.hive.serde2.lazy.LazySimpleSerDe' 
+WITH SERDEPROPERTIES (
+  'serialization.format' = ',',
+  'field.delim' = ','
+) LOCATION 's3://dev-datalake-bucket-#{AWS::AccountId}/data/level-3/dora/frequency/'
+TBLPROPERTIES ('has_encrypted_data'='false');
 ```
