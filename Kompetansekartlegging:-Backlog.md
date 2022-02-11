@@ -2,7 +2,7 @@
 Den aktive backlogen for Kompetansekartlegging finner du [her på milestone: Kompetansekartlegging](https://github.com/knowit/Dataplattform-issues/projects/5?card_filter_query=milestone%3Akompetansekartlegging).
 
 # Nice2haves
-Lista under er ting og ideer som avventer backlog og som gjennomgås med jevne mellomrom.
+Lista under er ting og ideer som vi avventer å putte i backlog og som gjennomgås med jevne mellomrom.
 
 * Objectnet-Katalog som mal
 * Legge til gruppeledere som ikke finnes i Cognito?
