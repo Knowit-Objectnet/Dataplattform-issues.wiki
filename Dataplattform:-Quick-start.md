@@ -75,4 +75,4 @@ der du velger `eu-central-1` som region og `json` som output.
 
 
 ## Har du fortsatt problemer med å deploye dataplattform?
-1. Sjekk ut [[Deploy til sandbox]]
+1. Sjekk ut [[Dataplattform: Deploy til sandbox]]
