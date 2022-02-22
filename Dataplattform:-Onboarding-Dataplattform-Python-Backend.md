@@ -45,7 +45,6 @@ Dersom en lambda feiler i prod (og dev) vil det komme en alarm her
 
 
 ## Utviklingsmiljø
-Følg [Quick Start guiden](https://github.com/knowit/Dataplattform-issues/wiki/Quick-start)
-
+Følg [Quick Start guiden](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Quick-start)
 
 
