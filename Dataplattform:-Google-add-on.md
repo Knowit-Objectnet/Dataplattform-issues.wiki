@@ -25,7 +25,7 @@ from json import dumps, load
 
 import os
 
-with (open(os.path.join(os.path.dirname(__file__), 'test_data.json'), 'r')) as json_file:
+with (open(os.path.join(os.path.dirname(__ file __), 'test_data.json'), 'r')) as json_file:
     body = dumps(load(json_file))
 
 event = APIGateway(headers={}, body=body)
