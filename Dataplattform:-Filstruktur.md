@@ -1,4 +1,9 @@
 # Filstruktur på S3
+Generellt følger alle filstier dette mønsteret
+
+- `s3://<>/<level-x>/<datakilde>/raw` - json fil med rådata
+- `s3//<>/level-x/<datakilde>/structured` - en eller flere parquet filer. 
+
 Under kommer en oversikt over filstrukturen på S3 og hvilke datakilder som hører under hvilken sti.
 Det finnes også noe informasjon i [denne](Datakilder.md) filen, men den er ment som supplement da en del av informasjonen der er 
 udatert. 
