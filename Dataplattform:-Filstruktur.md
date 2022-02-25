@@ -27,7 +27,7 @@ Samlet rapport om antall fagtimer brukt av Objectnet per uke.
 
 ## `level-3/*`
 Informasjon som inneholder persondata. I de fleste tilfeller er dette data fra Knowit Objectnets interne fagsystemer.
-I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](Persondata-notat) for å sikre retten til å 
+I nåværende versjon av dataplattform er flertallet av disse dataene ikke lagret over [lang tid](Persondata-notat) for å sikre retten til å 
 bli glemt. 
 #### `activeDirectory/*`
 Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
