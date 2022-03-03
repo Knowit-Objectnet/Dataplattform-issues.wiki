@@ -96,4 +96,14 @@ For å ha en oversiktlig arkitektur på serverlessfilen i dora mappen er denne s
 
 Det er flere queries som må legges inn i athena. Dette kan automatiseres, men per nå må dette manuelt legges inn i athena under workgroupen DoraWorkgroups som blir opprettet når DORA deployes. Dette for å samle alle spørringer i DORA. Spørringer som trengs for DORA kan man finne [her](https://github.com/knowit/Dataplattform-issues/wiki/DORA-Sp%C3%B8rringer).
 
+# Legge til medlemmer i RLS
 
+For å legge til medlemmer i RLS så gjøres dette via scriptet members.py i dora/scripts. 
+
+Dette scriptet kan kjøres med tre kommandoer.
+
+* add -> Dette legger til nye medlemmer. Det krever tre argumenter, --name, --email og --group. Her er --name brukernavn.
+* remove -> Denne kommandoen sletter en medlem. Det krever kun argumentet --member, som er brukernavn for den man vil slette-
+* get -> Denne kommandoen henter alle brukere i csv'en. 
+
+For mer informasjon om RLS se: https://github.com/knowit/Dataplattform-issues/wiki/DORA:-Row-level-security
