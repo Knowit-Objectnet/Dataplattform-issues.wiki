@@ -42,8 +42,10 @@ Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må d
 * services/infrastructure/kms
 * services/infrastructure/glue
 * services/infrastructure/events
-* services/ingestion/DORA
+* services/ingestion/DORA*
 * services/infrastructure/cloudtrail
+
+For at quicksight-modulen skal lages må det kjøres en del kommandoer. For å forenkle dette for øyeblikket så er det laget en konfigurasjonslambda. Dette betyr at første gang man deployer DORA, må man kommentere ut quicksight. Det er nok å kommentere denne ut under resources i serverless. Når man så har deployet må man invoke funksjonen configuration. Etter dette er gjort, så kjører man deploy igjen med quicksight. Dette er en midlertidig løsning.
 
 ## Quicksight
 Hvis alt har blitt satt opp riktig skal to datasett dukke opp i Quicksight: `DeploymentsNullValues-id` og `DeploymentFrequency-id`. Følg [denne guiden](https://github.com/knowit/Dataplattform-issues/wiki/DORA-oppsett-av-analyse-i-quicksight) for å sette opp analyser for disse datasettene.
