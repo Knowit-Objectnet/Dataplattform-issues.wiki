@@ -50,6 +50,7 @@ For at quicksight-modulen skal lages må det kjøres en del kommandoer. For å f
 ## Quicksight
 Hvis alt har blitt satt opp riktig skal to datasett dukke opp i Quicksight: `DeploymentsNullValues-id` og `DeploymentFrequency-id`. Følg [denne guiden](https://github.com/knowit/Dataplattform-issues/wiki/DORA-oppsett-av-analyse-i-quicksight) for å sette opp analyser for disse datasettene.
 
+For at quicksight skal ha alle tilganger den trenger så må den også ha tilgang til athena og s3. Dette kan dessverre ikke settes gjennom serverless per nå, men gjøres manuelt. Dette gjøres via å gå på "Manage Quicksight" under profilen sin i høyre topphjørne -> Security Permissions. Trykker så på "Manage" under "QuickSight access to AWS services". Her velger man så Athena og S3 (Her må man huke av på både datalake og kms bucket, og gi skreive + lesetillatelse)
 
 # Dataplattform sin implementasjon av Four Keys/DORA
 
