@@ -74,9 +74,12 @@ Ferdig!
 ## Frontend Deployment
 1. Kjør `npm install` i frontend folderen, og npm install i frontend-cdk folderen. (Alternativt: Kjør install.sh scriptet i kompetansekartlegging-app mappen.)
 2. Dersom man ikke har gjort backend deployment, gjør det nå. Kjør deretter `npm run codegen` i cdk mappen. (Dersom man bruker kommandoen `./deploybackend.sh full` i kompetansekartlegging-app mappen vil codegen bli gjort samtidig med backend deploy)
-3. Bytt over til Frontend mappen og kjør npm run build
-4. Kjør `cdk deploy` i frontend-cdk mappen. Alternativ: Kjør deployfrontend.sh scriptet :)
-5. Følg stegene beskrevet i Oppsett av domenenavn for dev.kompetanse.knowit.no og kompetanse.knowit.no for å koble CloudFront distribusjonen opp mot rett domenenavn.
+3. Bytt over til Frontend mappen
+4. Lag en .env fil dersom det ikke eksisterer.
+    1. Legg til REACT_APP_USER_BRANCH=master
+5. kjør `npm run build`
+6. Kjør `cdk deploy` i frontend-cdk mappen. Alternativ: Kjør deployfrontend.sh scriptet :)
+7. Følg stegene beskrevet i Oppsett av domenenavn for dev.kompetanse.knowit.no og kompetanse.knowit.no for å koble CloudFront distribusjonen opp mot rett domenenavn.
 NB! Når man gjør endringer i CloudFront med CDK, vil Alternative Domainname og Sertifikatet bli fjernet, så det må settes opp igjen.
 
 
