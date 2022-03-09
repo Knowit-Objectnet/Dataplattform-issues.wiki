@@ -115,12 +115,5 @@ Parameters.json eksempel:
 
 
 ### Cleanup
-amplify destroy (test på dev-b først)
 Slett gammel userplan (userplan-old)
-Fjerne hosted zone kompetanse.knowit.no i prod-a (kompetansekartlegging)-kontoen
-Arkivere github-prosjektet (kompetansekartlegging-gui)
-Skrive en god readme for “vanlig jobbing”
-Backend og frontend
-Dokumentere hvor “den litt større” deploymentdokumentasjonen ligger.
-
 
