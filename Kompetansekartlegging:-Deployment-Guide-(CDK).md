@@ -12,7 +12,7 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
 * Kjør `npm install` i cdk folder, samt i src-folder til funksjoner i backend og i presigup folderen. Alternativt, kjør install.sh scriptet i cdk eller toppfolder
 
 * Kjør kommandoen `export AWS_PROFILE=xxxx` hvor xxxx representerer profilen i aws credentials filen som tilhører AWS kontoen.
-* I cdk.json, endre ENV til ønsket
+* I cdk.json, endre ENV til ønsket environment navn. Burde være prod dersom backend blir prodsatt. (Navnet på CDK stacken er KompetanseStack-{ENV})
 * Lag en fil kalt cdk.context.json
 * Legg til GOOGLE_ID; Skal inneholde Google client id fra GCP
 * Legg til GOOGLE_SECRET; Skal inneholde Google Secret Key fra GCP
