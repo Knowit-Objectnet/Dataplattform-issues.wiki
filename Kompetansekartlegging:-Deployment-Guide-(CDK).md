@@ -9,7 +9,7 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
 ## Backend deploy steg
 * Kjør `npm install` i cdk folder, samt i src-folder til funksjoner i backend og i presigup folderen. Alternativt, kjør install.sh scriptet i cdk eller toppfolder
 
-* Kjør kommandoen “export AWS_PROFILE=xxxx” hvor xxxx representerer profilen i aws credentials filen som tilhører AWS kontoen.
+* Kjør kommandoen `export AWS_PROFILE=xxxx` hvor xxxx representerer profilen i aws credentials filen som tilhører AWS kontoen.
 * I cdk.json, endre ENV til ønsket
 * Lag en fil kalt cdk.context.json
 * Legg til GOOGLE_ID; Skal inneholde Google client id fra GCP
@@ -25,7 +25,7 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
     "AZURE": "https://login.microsoftonline.com/xxxxxxxxxxxxx/federationmetadata/2007-06/federationmetadata.xml?appid=xxxxxx"
 }
 ```
-* Kjør npm run deploy (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen)
+* Kjør `npm run deploy` (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen)
 
 ## Ekstra steg ved Prodsetting:
 ### Legg til Custom Domain i Userpool:
@@ -70,10 +70,10 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
 Ferdig!
 
 ## Frontend Deployment
-1. Kjør npm install i frontend folderen, og npm install i frontend-cdk folderen. (Alternativt: Kjør install.sh scritptet i kompetansekartlegging-app mappen.)
-2. Dersom man ikke har gjort backend deployment, gjør det nå. Kjør deretter npm run codegen i cdk mappen. (Dersom man har brukt kommandoen “./deploybackend.sh full” vil codegen ha blitt gjort)
+1. Kjør `npm install` i frontend folderen, og npm install i frontend-cdk folderen. (Alternativt: Kjør install.sh scriptet i kompetansekartlegging-app mappen.)
+2. Dersom man ikke har gjort backend deployment, gjør det nå. Kjør deretter `npm run codegen` i cdk mappen. (Dersom man bruker kommandoen `./deploybackend.sh full` i kompetansekartlegging-app mappen vil codegen bli gjort samtidig med backend deploy)
 3. Bytt over til Frontend mappen og kjør npm run build
-4. Kjør cdk deploy i frontend-cdk mappen. Alternativ: Kjør deployfrontend.sh scriptet :)
+4. Kjør `cdk deploy` i frontend-cdk mappen. Alternativ: Kjør deployfrontend.sh scriptet :)
 5. Følg stegene beskrevet i Oppsett av domenenavn for dev.kompetanse.knowit.no og kompetanse.knowit.no for å koble CloudFront distribusjonen opp mot rett domenenavn.
 NB! Når man gjør endringer i CloudFront med CDK, vil Alternative Domainname og Sertifikatet bli fjernet, så det må settes opp igjen.
 
@@ -107,6 +107,7 @@ Parameters.json eksempel:
 ### Migrere Cognito
 1. Dersom det eksisterer en parameters.json fil, pass på at det er en source_userpool_id og en destination_userpool_id i filen.
 2. Kjør migrate_cognito.py
+
 ### API-nøkler
 1. Legg til api-nøkler
 2. Endre navn på gammel userplan til userplan-old
