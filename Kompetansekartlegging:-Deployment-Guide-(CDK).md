@@ -1,3 +1,5 @@
+For å minimere nede tid, gjør først Backend Deploymentstegene og Frontend Deploymentstegene før man oppdaterer Domenenavn.
+
 ## Requirements
 Dette prosjektet krever at man har npm og cdk installert.
 
