@@ -9,14 +9,14 @@ Gå til cdk-mappen \
 Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
 
 ## Backend deploy steg
-* Kjør `npm install` i cdk folder, samt i src-folder til funksjoner i backend og i presigup folderen. Alternativt, kjør install.sh scriptet i cdk eller toppfolder
+1. Kjør `npm install` i cdk folder, samt i src-folder til funksjoner i backend og i presigup folderen. Alternativt, kjør install.sh scriptet i cdk eller toppfolder
 
-* Kjør kommandoen `export AWS_PROFILE=xxxx` hvor xxxx representerer profilen i aws credentials filen som tilhører AWS kontoen.
-* I cdk.json, endre ENV til ønsket environment navn. Burde være prod dersom backend blir prodsatt. (Navnet på CDK stacken er KompetanseStack-{ENV})
-* Lag en fil kalt cdk.context.json
-* Legg til GOOGLE_ID; Skal inneholde Google client id fra GCP
-* Legg til GOOGLE_SECRET; Skal inneholde Google Secret Key fra GCP
-* Legg til AZURE; Skal inneholde Azure Metadata link
+2. Kjør kommandoen `export AWS_PROFILE=xxxx` hvor xxxx representerer profilen i aws credentials filen som tilhører AWS kontoen.
+3. I cdk.json, endre ENV til ønsket environment navn. Burde være prod dersom backend blir prodsatt. (Navnet på CDK stacken er KompetanseStack-{ENV})
+4. Lag en fil kalt cdk.context.json
+5. Legg til GOOGLE_ID; Skal inneholde Google client id fra GCP
+6. Legg til GOOGLE_SECRET; Skal inneholde Google Secret Key fra GCP
+7. Legg til AZURE; Skal inneholde Azure Metadata link
 #### Eksempel fil:
 ```
 {
@@ -27,7 +27,7 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
     "AZURE": "https://login.microsoftonline.com/xxxxxxxxxxxxx/federationmetadata/2007-06/federationmetadata.xml?appid=xxxxxx"
 }
 ```
-* Kjør `npm run deploy` (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen)
+8. Kjør `npm run deploy` (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen)
 
 ## Ekstra steg ved Prodsetting:
 ### Legg til Custom Domain i Userpool:
