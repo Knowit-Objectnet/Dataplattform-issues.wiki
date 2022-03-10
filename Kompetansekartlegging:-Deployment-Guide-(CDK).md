@@ -122,3 +122,6 @@ Parameters.json eksempel:
 ### Cleanup
 Slett gammel userplan (userplan-old)
 
+### Nåværende prod
+ENV navnet for nåværende prod miljø er "prod", og det er hostet på AWS kontoen kompetansekartlegging-prod-b (#780493740934)
+
