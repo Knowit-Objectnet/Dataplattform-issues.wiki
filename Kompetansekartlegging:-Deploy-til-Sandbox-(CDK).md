@@ -83,4 +83,6 @@ Eksempel parameters.json fil:
 * [AWS Credentials Setup](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html)
 * [AWS CDK Docs](https://docs.aws.amazon.com/cdk/api/v2/)
 * [AWS SDK Docs](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/)
+* [AppSync Transformer](https://github.com/kcwinner/cdk-appsync-transformer)
+* [AppSync codegen](https://github.com/kcwinner/advocacy/tree/master/cdk-amplify-appsync-helpers)
 
