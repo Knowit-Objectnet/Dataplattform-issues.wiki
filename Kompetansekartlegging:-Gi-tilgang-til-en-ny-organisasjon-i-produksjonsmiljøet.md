@@ -18,3 +18,18 @@ I User-poolet legger man så til 3 grupper.
 Måten applikasjonen skiller på forskjellige organisasjoner, er ved å hente ut data og brukere som er knyttet opp mot disse cognito-gruppene.
 
 Når organisasjonen er blitt lagt til via "Rediger organisasjoner" siden, og gruppene er blitt laget i Cognito, er det mulig for medlemmer av organisasjonen å ta i bruk Kompetansekartlegging
+
+## Lage admin brukere manuelt for organisasjon
+For å lage en admin bruker for en organisasjon har man to alternativer.
+Det første alternativet er at personen som skal bli admin logger inn på nettsiden, slik at PreSignUpTrigger lager en ny bruker for dem og legger dem til i organisasjonen. En superadmin logger så inn i AWS Konsollet og legger personen til i {orgid}0admin gruppen.
+
+Alternativ nr 2:
+En super-admin lager en ny bruker i Cognito userpoolet, hvor brukernavnet er emailen til personen som skal bli gitt adminrettigheter.
+Stegene for dette er:
+1. Gå til Userpoolet
+2. Trykk på "Users" og der etter "Create user"
+3. Skriv inn e-posten til personen i Username-feltet og E-mail feltet. Pass på at de er Lowercase. "Mark email as verified" kan bli markert.
+4. Pass på at boksen for "Send an invitation to the new user" ikke er avkrysset, vi ønsker ikke å sende en email til dem. (I den nye userpool UI-et er det en radio knapp for "Don't send invitation to user", velg denne)
+5. Trykk "Create User"
+6. Gå inn på den nye brukerprofilen i Cognito. Dette burde være i det nye Cognito UI-et, ettersom at vi er nødt til å legge til en attributt.
+7. Under "Groups", trykk 
