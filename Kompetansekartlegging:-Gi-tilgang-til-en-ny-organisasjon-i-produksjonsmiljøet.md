@@ -32,4 +32,9 @@ Stegene for dette er:
 4. Pass på at boksen for "Send an invitation to the new user" ikke er avkrysset, vi ønsker ikke å sende en email til dem. (I den nye userpool UI-et er det en radio knapp for "Don't send invitation to user", velg denne)
 5. Trykk "Create User"
 6. Gå inn på den nye brukerprofilen i Cognito. Dette burde være i det nye Cognito UI-et, ettersom at vi er nødt til å legge til en attributt.
-7. Under "Groups", trykk 
+7. Under "Group Memberships", trykk "Add user to Group"
+8. Legg brukeren til gruppen kalt {orgid} og gruppen kalt {orgid}0admin.
+9. Ved siden av "User Attributes" tabellen, trykk "Edit".
+10. Dersom brukeren har attributten kalt "custom:OrganizationID", pass på at det organisasjons-iden står der. Dersom den ikke har attributten, trykk "Add attribute" knappen og velg "custom:OrganizationID". Sett verdien av "custom:OrganizationID" til å være organiasjons-id. (Dette er det samme som {orgid} gruppenavnet)
+
+Da skal organisasjonen ha en Admin bruker.
