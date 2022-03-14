@@ -7,7 +7,7 @@ Her trykker han "Legg til organisasjon" knappen.
 * ID-attributten er DynamoDB indeksen til organisasjonen. I neste steg må man lage cognito grupper basert på denne ID-en.
 * Identifier Attribute er attributten som kommer med når brukeren logger inn første gang. Denne blir brukt av PreSignUp trigger for å koble nye kontoer opp mot organisasjonen.
 
-Denne kan enten være navnet på en provider i Cognito (Eksempel: "Google" for Knowit objectnet) eller et navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
+Identifier Attribute kan enten være navnet på en provider i Cognito (Eksempel: "Google" for Knowit objectnet) eller et navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
 
 ## Manuell Cognito steg
 Etter at en super-admin har lagt til organisasjonen på "Rediger organisasjon" siden, er man nødt til å gå til Cognito i AWS konsollet. \
