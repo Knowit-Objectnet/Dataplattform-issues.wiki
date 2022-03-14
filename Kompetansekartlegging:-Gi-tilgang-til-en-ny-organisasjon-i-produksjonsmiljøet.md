@@ -44,4 +44,5 @@ Da skal organisasjonen ha en Admin bruker.
 destination_iam_user er AWS CLI profilen til miljøet kategorien skal legges til i. \
 destination_graphql_api_id er "KompetanseStack", og "destination_env" er det samme som "ENV" context variablen. \
 "api_key" er en API nøkkel som er knyttet opp mot `api.kompetanse.knowit.no`
-2. Pass på at Boto3 er installert, og at du har Python 3.8 (eller nyere?) installert. Kjør så kommandoen `python create_default_catalog.py {orgid}` i scripts-mappen, hvor `{orgid}` er ID-en til organisasjonen du ønsker å lage en mal-katalog for
+2. Pass på at Boto3 er installert, og at du har Python 3.8 (eller nyere?) installert.
+3. Kjør så kommandoen `python create_default_catalog.py {orgid}` i scripts-mappen, hvor `{orgid}` er ID-en til organisasjonen du ønsker å lage en mal-katalog for
