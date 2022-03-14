@@ -19,6 +19,13 @@ Måten applikasjonen skiller på forskjellige organisasjoner, er ved å hente ut
 
 Når organisasjonen er blitt lagt til via "Rediger organisasjoner" siden, og gruppene er blitt laget i Cognito, er det mulig for medlemmer av organisasjonen å ta i bruk Kompetansekartlegging
 
+### Python script
+1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id" \
+Hvor "destination_iam_user" er AWS CLI-profilen til miljøet \
+Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx")
+2. Kjør kommandoen `python add_cognito_groups.py {orgid}` i scripts-mappen
+
+
 ## Lage admin brukere manuelt for organisasjon
 For å lage en admin bruker for en organisasjon har man to alternativer.
 Det første alternativet er at personen som skal bli admin logger inn på nettsiden, slik at PreSignUpTrigger lager en ny bruker for dem og legger dem til i organisasjonen. En superadmin logger så inn i AWS Konsollet og legger personen til i {orgid}0admin gruppen.
@@ -36,6 +43,12 @@ Stegene for dette er:
 8. Legg brukeren til gruppen kalt {orgid} og gruppen kalt {orgid}0admin.
 9. Ved siden av "User Attributes" tabellen, trykk "Edit".
 10. Dersom brukeren har attributten kalt "custom:OrganizationID", pass på at det organisasjons-iden står der. Dersom den ikke har attributten, trykk "Add attribute" knappen og velg "custom:OrganizationID". Sett verdien av "custom:OrganizationID" til å være organiasjons-id. (Dette er det samme som {orgid} gruppenavnet)
+
+### Python script
+1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id" \
+Hvor "destination_iam_user" er AWS CLI-profilen til miljøet \
+Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx")
+2. Kjør kommandoen `python add_admin_user_to_org.py {adminEmail} {orgid}` i scripts-mappen
 
 Da skal organisasjonen ha en Admin bruker.
 
