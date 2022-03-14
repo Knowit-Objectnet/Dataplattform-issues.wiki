@@ -38,3 +38,10 @@ Stegene for dette er:
 10. Dersom brukeren har attributten kalt "custom:OrganizationID", pass på at det organisasjons-iden står der. Dersom den ikke har attributten, trykk "Add attribute" knappen og velg "custom:OrganizationID". Sett verdien av "custom:OrganizationID" til å være organiasjons-id. (Dette er det samme som {orgid} gruppenavnet)
 
 Da skal organisasjonen ha en Admin bruker.
+
+## Legge til Mal Katalog i ny organisasjon
+1. Ha en parameters.json fil som inneholder "destination_iam_user", "destination_graphql_api_id", "destination_env" og "api_key". \
+destination_iam_user er AWS CLI profilen til miljøet kategorien skal legges til i. \
+destination_graphql_api_id er "KompetanseStack", og "destination_env" er det samme som "ENV" context variablen. \
+"api_key" er en API nøkkel som er knyttet opp mot `api.kompetanse.knowit.no`
+2. Pass på at Boto3 er installert, og at du har Python 3.8 (eller nyere?) installert. Kjør så kommandoen `python create_default_catalog.py {orgid}` i scripts-mappen, hvor `{orgid}` er ID-en til organisasjonen du ønsker å lage en mal-katalog for
