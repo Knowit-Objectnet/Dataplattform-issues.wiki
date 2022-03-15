@@ -4,8 +4,8 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
   * En dataplattform skrevet i python ved bruk av Serverless-framework og AWS komponenter
 - Folk webapp 
   * En SPA hosted i AWS som bruker Dataplattforms API som kilde
-- Kompetansekartleggings GUI 
-  * En AWS Amplify applikasjon som samler inn Objectnets ansattes svar på en kompetansekartlegging.]
+- Kompetansekartleggings app 
+  * En web-applikasjon som samler inn Objectnets ansattes svar på en kompetansekartlegging. CDK er brukt for backend og React for frontend
 - DORA 
   * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
 
