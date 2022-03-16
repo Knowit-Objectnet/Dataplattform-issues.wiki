@@ -21,7 +21,7 @@ Datalaken består av tre forskjellige levler som alle er definert gjennom mapper
    |  ├──google-forms
    |  ├──github
    |  └──twitter
-   └──level-3
+   └──level-3 (level-4)
       └──ubw
       └──cvpartner
       └──kompetansekartlegging
