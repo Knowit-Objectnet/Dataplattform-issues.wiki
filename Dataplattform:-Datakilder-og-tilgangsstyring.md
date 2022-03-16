@@ -14,20 +14,20 @@ Datakildene for hvert beskyttelsesnivå detaljeres under.
 * Hentes hver dag.
 * Sjekke hvor omtalt Knowit er på Twitter.
 * Tabeller: 
-* twitter_account - info om Knowits twitter-bruker
-* tweet - info om tweets som har noe med Knowit å gjøre, som f.eks Knowit hashtag
+  * twitter_account - info om Knowits twitter-bruker
+  * tweet - info om tweets som har noe med Knowit å gjøre, som f.eks Knowit hashtag
 
 ### Knowit Labs
 * Hentes hver uke.
 * Knowit sin bloggside.
 * Tabeller: 
-* knowitlabs_post - info om Knowit Labs-blogginnlegg
+  * knowitlabs_post - info om Knowit Labs-blogginnlegg
 
 ### Yr
 * Hentes hver dag.
 * Været for Oslo, Lakkegata.
 * Tabeller: 
-* yr - detaljert info om været
+  * yr - detaljert info om været
 
 ## Level-2
 Omfatter flere kategorier. Data som kan inneholde informasjon om personer, men da er det persondata som er offentlig tilgjengelig.
@@ -37,35 +37,35 @@ Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign
 * Hentes hver uke.
 * Totalt antall fagtimer som brukes hver uke.
 * Tabeller: 
-* ubw_fagtimer - fagtimer brukt hver uke
+  * ubw_fagtimer - fagtimer brukt hver uke
 
 
 ### Google Calendar
 * Hentes hver time.
 * Henter eventer fra google calendar.
 * Tabeller: 
-* google_event - info om event, hvem som laget det, start- og slutt-tidspunkter, event-kode, om det nå er aktivt og dermed gyldig å stemme på
+  * google_event - info om event, hvem som laget det, start- og slutt-tidspunkter, event-kode, om det nå er aktivt og dermed gyldig å stemme på
 
 ### Salgs-data fra Jira
 * Hentes hver dag.
 * Henter issues fra Jira API.
 * Tabeller:
-* JiraIssueCreated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er opprettet i Jira.
-* JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
+  * JiraIssueCreated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er opprettet i Jira.
+  * JiraIssueUpdated - Hver rad inneholder Jira issue (id) og timestamp for når issuene er oppdatert, samt navn på kunde og status.
 * Navn på kunde burde egentlig vært med i JiraIssueCreated ettersom det finnes når et issue opprettes. Men fra Jira kommer det ikke automatisk med ved opprettelse av issue og derimot blir det lagt manuelt inn i Jira i ettertid. 
 
 
 ### Slack
 * Aktivitet i Slack og Emoji-stemningen.
 * Tabeller: 
-* slack_emoji - emoji type og info om hvor positivt, nøytralt og negativt det anses
-* slack_event - all aktivitet i slack
+  * slack_emoji - emoji type og info om hvor positivt, nøytralt og negativt det anses
+  * slack_event - all aktivitet i slack
 
 ### Github
 * Aktivitet på Knowit sine Github prosjekter.
 * Tabeller: 
-* github_commit - commit og brukernavnet til den som committed
-* github_repository - info om repository 
+  * github_commit - commit og brukernavnet til den som committed
+  * github_repository - info om repository 
 
 ## Level-3(level-4)
 
@@ -77,41 +77,57 @@ bli glemt.
 * En egenutviklet [add-on](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Google-add-on) sørge for at vi kan få
 importert informasjon fra google sheets og forms. I `level-3` fordi det er fritekstinput som potensielt kan inneholde persondata.
 * Tabeller: 
-* google_forms_data - inneholder brukersvar fra Google Forms-undersøkelser o.l.
-* google_sheets_metadata - informasjon om hvilke Google Sheets-ark som er lastet opp av hvem
+  * google_forms_data - inneholder brukersvar fra Google Forms-undersøkelser o.l.
+  * google_sheets_metadata - informasjon om hvilke Google Sheets-ark som er lastet opp av hvem
 
 ### Active Directory
 * Basisinformasjon om ansatte i Knowit Objectnet fra Azure Active Directory. Navn, epost, nærmeste leder etc.
 * Tabeller:
-* active_directory - navn, e-post og nærmeste leder for en ansatt
-* ad_number_of_employees - antall ansatte over tid
+  * active_directory - navn, e-post og nærmeste leder for en ansatt
+  * ad_number_of_employees - antall ansatte over tid
 
 ### CVPartner
 * All informasjon om en bruker som finnes i CVPartner. 
 * Tabeller:
-* cv_partner_employees - basisdata som navn, telefon, fødselsår, e-post osv. 
-* cv_partner_blogs - blogginnlegg skrevet av ansatte
-* cv_partner_courses - kurs o.l. som ansatte har gjennomført
-* cv_partner_education - utdanning for de ansatte
-* cv_partner_key_qualifications - nøkkelkvalifikasjoner for en ansatt
-* cv_partner_languages - språk en ansatt behersker
-* cv_partner_project_experience - prosjekterfaring for en ansatt
-* cv_partner_technology_skills - tekniske ferdigheter en ansatt innehar
-* cv_partner_work_experience - arbeidserfaring for en ansatt
+  * cv_partner_employees - basisdata som navn, telefon, fødselsår, e-post osv. 
+  * cv_partner_blogs - blogginnlegg skrevet av ansatte
+  * cv_partner_courses - kurs o.l. som ansatte har gjennomført
+  * cv_partner_education - utdanning for de ansatte
+  * cv_partner_key_qualifications - nøkkelkvalifikasjoner for en ansatt
+  * cv_partner_languages - språk en ansatt behersker
+  * cv_partner_project_experience - prosjekterfaring for en ansatt
+  * cv_partner_technology_skills - tekniske ferdigheter en ansatt innehar
+  * cv_partner_work_experience - arbeidserfaring for en ansatt
 
 ### Kompetansekartleggingen
 * Data fra [kompetansekartleggingsverktøyet](https://kompetanse.knowit.no/) til Knowit Objectnet. 
 * Tabeller:
-* kompetansekartlegging_users - informasjon om brukere av kompetansekartleggingen, mer eller mindre en e-post-liste
-* kompetansekartlegging_questions - spørsmålene som brukes i kompetansekartleggingen
-* kompetansekartlegging_categories - metadatatabell som beskriver kategorier o.l. for spørsmålene
-* kompetansekartlegging_answers - inneholder alle svarene for de ansatte
-* kompetansekartlegging_catalogs - versjonsinformasjon om katalogen av kategorier
+  * kompetansekartlegging_users - informasjon om brukere av kompetansekartleggingen, mer eller mindre en e-post-liste
+  * kompetansekartlegging_questions - spørsmålene som brukes i kompetansekartleggingen
+  * kompetansekartlegging_categories - metadatatabell som beskriver kategorier o.l. for spørsmålene
+  * kompetansekartlegging_answers - inneholder alle svarene for de ansatte
+  * kompetansekartlegging_catalogs - versjonsinformasjon om katalogen av kategorier
 
 ### UBW - Kunder/timer
-* Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke. I tillegg lagres et aggregat av antall timer per kunde over tid. 
-* Tabeller:
-* ubw_customer_per_resource - førte timer den foregående uke per konsulent per kunde
-   * Mock data for devmiljøet finnes [here](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json) 
-   * Data for unit testing ligger [here](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)  
-* ubw_per_project_data - aggregerte timer per kunde
+* Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke (TODO: stemmer dette?). I tillegg lagres et aggregat av antall timer per kunde over tid. 
+
+#### `ubw_customer_per_resource`
+
+Rangert oversikt over alle kunder hver konsulent har ført timer på siste periode (WIP: 4 uker?). Én oppføring per konsulent per kunde.
+
+| Kolonne | Beskrivelse | Eksempeldata |
+| ------- | ----------- | ------------ |
+| alias | Alias for ansatt | `'frearn'`, `'olaber'` (WIP: lower/uppercase?) |
+| reg_period | WIP: Årstall og ukenummer for periode | `'202042'`, `'202205'` |
+| customer | Navn på kunde | `'Entur'` |
+| work_order | WIP: Navn på arbeidsordre (prosjekt) | WIP: `'Entur Team Salg'` |
+| work_order_description | WIP: Beskrivelse av arbeidsordre (prosjekt) | `'Drift, forvalting og support'` |
+| project_type | Om prosjektet er internt eller eksternt | `'External Projects'`, `'Local Projects'` |
+| time | WIP | WIP |
+| weight | Rangering av antall timer ført, der vekt `1` betyr at dette er kunden som konsulenten har ført flest timer på denne perioden. Dersom konsulenten har ført samme antall timer på ulike kunder, vil kundene få ulik vekt, og rangeres alfabetisk. | `1`, `2`, `3` |
+
+* Mock data for devmiljøet [finnes her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json) 
+* Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)  
+
+#### `ubw_per_project_data`
+Aggregerte timer per kunde.
