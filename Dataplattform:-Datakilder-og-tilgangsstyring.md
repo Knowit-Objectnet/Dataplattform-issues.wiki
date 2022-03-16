@@ -70,7 +70,7 @@ Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign
 ## Level-3(level-4)
 
 Informasjon som inneholder persondata. I de fleste tilfeller er dette data fra Knowit Objectnets interne fagsystemer.
-I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](-Persondata-notat) for å sikre retten til å 
+I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Persondata-notat) for å sikre retten til å 
 bli glemt. 
 
 ### Google Forms/Sheets
