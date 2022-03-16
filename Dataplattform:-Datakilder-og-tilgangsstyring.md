@@ -2,7 +2,7 @@ Dataplattform har en mengde datakilder som CVPartner, kompetansekartleggingen og
 
 # Databeskyttelsesnivåer
 
-De ferdigprosesserte rådataene representeres som strukturerte tabeller vi kan sende spørringer mot. Dataene deles inn i ulike _beskyttelsesnivåer_. Disse beskyttelsesnivåene refereres til som _level-1_, _level-2_ og _level-3_(, og _level-4_). Jo høyere beskyttelsesnivå, jo strengere tilgangsstyring er det for dataene som ligger der. Level-1 er det laveste beskyttelsesnivået, mens level-3 er det høyeste. Brukere i AWS Cognito tilegnes en gruppe, og gruppen sier noe om hvilke data brukeren kan få tak i. Om en bruker legges til i level-3-gruppen, for eksempel, vil brukeren kunne spørre etter dataene i level-3, men også dataene i level-2 og level-1. Alle gruppeledere for eksempel skal i Knowit Objectnet ha tilgang til dataene i level-3 og nedover. 
+De ferdigprosesserte rådataene representeres som strukturerte tabeller vi kan sende spørringer mot. Dataene deles inn i ulike _beskyttelsesnivåer_. Disse beskyttelsesnivåene refereres til som _level-1_, _level-2_ og _level-3_(, og _level-4_) (level-4 settes i parantes for å signalisere nytt nivå - som blir innarbeidet). Jo høyere beskyttelsesnivå, jo strengere tilgangsstyring er det for dataene som ligger der. Level-1 er det laveste beskyttelsesnivået, mens level-3(level-4) er det høyeste. Brukere i AWS Cognito tilegnes en gruppe, og gruppen sier noe om hvilke data brukeren kan få tak i. Om en bruker legges til i level-3-gruppen, for eksempel, vil brukeren kunne spørre etter dataene i level-3(level-4), men også dataene i level-2 og level-1. Alle gruppeledere for eksempel skal i Knowit Objectnet ha tilgang til dataene i level-3(level-4) og nedover. 
 
 # Datakilder
 
@@ -67,7 +67,7 @@ Videre er det data som krever tilgangsskontroll i form av API-nøkler eller lign
 * github_commit - commit og brukernavnet til den som committed
 * github_repository - info om repository 
 
-## Level-3
+## Level-3(level-4)
 
 Informasjon som inneholder persondata. I de fleste tilfeller er dette data fra Knowit Objectnets interne fagsystemer.
 I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke lagret over [lang tid](Persondata-notat) for å sikre retten til å 
