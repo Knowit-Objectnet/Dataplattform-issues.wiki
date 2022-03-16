@@ -74,7 +74,7 @@ I nåværende versjon av dataplattform er ikke flertallet av disse dataene ikke 
 bli glemt. 
 
 ### Google Forms/Sheets
-* En egenutviklet [add-on](https://github.com/knowit/Dataplattform-GSuite-Addon) sørge for at vi kan få
+* En egenutviklet [add-on](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Google-add-on) sørge for at vi kan få
 importert informasjon fra google sheets og forms. I `level-3` fordi det er fritekstinput som potensielt kan inneholde persondata.
 * Tabeller: 
 * google_forms_data - inneholder brukersvar fra Google Forms-undersøkelser o.l.
