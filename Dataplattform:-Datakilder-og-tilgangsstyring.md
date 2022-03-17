@@ -109,25 +109,26 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
   * kompetansekartlegging_catalogs - versjonsinformasjon om katalogen av kategorier
 
 ### UBW - Kunder/timer
-* Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke (TODO: stemmer dette?). I tillegg lagres et aggregat av antall timer per kunde over tid. 
+* Informasjon om hvilket prosjekt en ansatt har ført timer på foregående uke (TODO: stemmer dette?). I tillegg lagres et aggregat av antall timer per kunde over tid.
 
 #### `ubw_customer_per_resource`
 
-Rangert oversikt over alle kunder hver konsulent har ført timer på siste periode (WIP: 4 uker?). Én oppføring per konsulent per kunde.
+Rangert oversikt over alle kunder hver konsulent har ført timer på siste periode. Én oppføring for hver periode per kunde for hver konsulent.
 
-| Kolonne | Beskrivelse | Eksempeldata |
-| ------- | ----------- | ------------ |
-| alias | Alias for ansatt | `'frearn'`, `'olaber'` (WIP: lower/uppercase?) |
-| reg_period | WIP: Årstall og ukenummer for periode | `'202042'`, `'202205'` |
-| customer | Navn på kunde | `'Entur'` |
-| work_order | WIP: Navn på arbeidsordre (prosjekt) | WIP: `'Entur Team Salg'` |
-| work_order_description | WIP: Beskrivelse av arbeidsordre (prosjekt) | `'Drift, forvalting og support'` |
-| project_type | Om prosjektet er internt eller eksternt | `'External Projects'`, `'Local Projects'` |
-| time | WIP | WIP |
-| weight | Rangering av antall timer ført, der vekt `1` betyr at dette er kunden som konsulenten har ført flest timer på denne perioden. Dersom konsulenten har ført samme antall timer på ulike kunder, vil kundene få ulik vekt, og rangeres alfabetisk. | `1`, `2`, `3` |
+| Kolonne                | Beskrivelse                                                                                                                                                                                                                                     | Datatype | Nullable | Eksempeldata                               |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|----------|--------------------------------------------|
+| reg_period             | Årstall og ukenummer for periode i UBW (merk at dette kan være "korte" og "lange" uker på begynnelse/slutt av måneden)                                                                                                                                                         | string   | Nei      | `202042`, `202205`                         |
+| alias                  | Alias for ansatt (tre første bokstaver fra for- og etternavn)                                                                                                                                                                                   | string   | Nei      | `frearn`, `olaber`                         |
+| project_type           | Om prosjektet er internt eller eksternt                                                                                                                                                                                                         | string   | Nei      | `External Projects`, `Local Projects`      |
+| work_order             | Navn på arbeidsordre (prosjekt)                                                                                                                                                                                                                 | string   | Nei      | `Entur Team Salg`                          |
+| work_order_description | Beskrivelse av arbeidsordre (prosjekt)                                                                                                                                                                                                          | string   | Nei      | `Drift, forvalting og support`             |
+| customer               | Navn på kunde                                                                                                                                                                                                                                   | string   | Nei      | `Entur`                                    |
+| time                   | Tidsstempel for når raden sist ble oppdatert                                                                                                                                                                                                    | integer  | Nei      | `1646999395`                               |
+| weight                 | Rangering av antall timer ført, der vekt `1` betyr at dette er kunden som konsulenten har ført flest timer på denne perioden. Dersom konsulenten har ført samme antall timer på ulike kunder, vil kundene få ulik vekt, og rangeres alfabetisk. | integer  | Nei      | `1`, `2`, `3`                              |
+| guid                   | Unik ID for ansatt                                                                                                                                                                                                                              | string   | Nei      | `b051b402346144a6cdcceb0027f6e80d29019f50` |
 
-* Mock data for devmiljøet [finnes her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json) 
-* Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)  
+* Mock data for dev-miljøet [finnes her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json)
+* Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)
 
 #### `ubw_per_project_data`
 Aggregerte timer per kunde.
