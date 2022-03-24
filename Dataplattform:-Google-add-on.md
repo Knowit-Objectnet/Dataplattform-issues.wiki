@@ -8,6 +8,8 @@ Installer den her: [Google workspace marketplace](https://workspace.google.com/m
 4. Velg filnavn
 5. Trykk videre, i sheets kan man velge å bare sende markerte data ved å avhuke "Post data kun fra den aktive seleksjonen?"
 6. Når du ønsker å sende inn dataene trykker du "Fullfør" 
+7. Kjør crawler for å lage ny tabell, nye tabellen med mail test_test@knowit.no vil hete test_test_knowit_no_filnavn
+8. Endre rapporter til å bruke den nye tabellen 
 
 ## Repo
 Github repoet: https://github.com/knowit/Dataplattform-GSuite-Addon
