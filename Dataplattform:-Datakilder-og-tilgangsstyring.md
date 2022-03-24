@@ -96,21 +96,21 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad per ansatt.
 
-| Kolonne            | Datatype | Har alltid verdi   | Beskrivelse                                                                                                                                               | Eksempeldata                                            |
-|--------------------|----------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| user_id            | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                                                                                | TODO                                                    |
-| default_cv_id      | string   | :white_check_mark: | Unik ID for den ansattes CV i CVPartner.                                                                                                                  | TODO                                                    |
-| guid               | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabeller for bl.a. Active Directory og UBW.                                                             | TODO                                                    |  
-| navn               | string   | :white_check_mark: | Navn på den ansatte                                                                                                                                       | `Ola Nordmann`, `Kari Nordmann`                         |
-| email              | string   | :white_check_mark: | E-postadresse                                                                                                                                             | `fornavn.etternavn@knowit.no`                           |
-| telefon            | string   | :warning:*         | Telefonnummer                                                                                                                                             | `98765432`                                              |  
-| title              | string   | :warning:*         | Stillingstittel                                                                                                                                           | `Systemkonsulent`, `Utvikler`, `Designer`, `Rådgiver` * |  
-| born_year          | integer  | :white_check_mark: | Fødselsår                                                                                                                                                 | `1968`, `1995`                                          |  
-| nationality        | string   | :warning:*         | Nasjonalitet                                                                                                                                              | `Norsk`, `Svensk` *                                     |  
-| place_of_residence | string   | :warning:*         | Bosted                                                                                                                                                    | `Oslo`, `Stavanger` *                                   |  
-| twitter            | string   | :warning:*         | TODO                                                                                                                                                      | TODO                                                    |Er et fritekstfelt i CVPartner
-| image_key          | string   | :warning:          | Filnavn for profilbilde, dersom den ansatte har lastet opp dette i CVPartner. Disse filene hentes samtidig som dataene i denne tabellen, og lagres i AWS. | TODO                                                    |  
-| link               | string   | :white_check_mark: | TODO                                                                                                                                                      | TODO                                                    |
+| Kolonne            | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                               | Eksempeldata                                            |
+|--------------------|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
+| user_id            | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                                                                                | TODO                                                    |
+| default_cv_id      | string   | ✅                | Unik ID for den ansattes CV i CVPartner.                                                                                                                  | TODO                                                    |
+| guid               | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabeller for bl.a. Active Directory og UBW.                                                             | TODO                                                    |  
+| navn               | string   | ✅                | Navn på den ansatte                                                                                                                                       | `Ola Nordmann`, `Kari Nordmann`                         |
+| email              | string   | ✅                | E-postadresse                                                                                                                                             | `fornavn.etternavn@knowit.no`                           |
+| telefon            | string   | :warning:*       | Telefonnummer                                                                                                                                             | `98765432`                                              |  
+| title              | string   | :warning:*       | Stillingstittel                                                                                                                                           | `Systemkonsulent`, `Utvikler`, `Designer`, `Rådgiver` * |  
+| born_year          | integer  | ✅                | Fødselsår                                                                                                                                                 | `1968`, `1995`                                          |  
+| nationality        | string   | :warning:*       | Nasjonalitet                                                                                                                                              | `Norsk`, `Svensk` *                                     |  
+| place_of_residence | string   | :warning:*       | Bosted                                                                                                                                                    | `Oslo`, `Stavanger` *                                   |  
+| twitter            | string   | :warning:*       | TODO                                                                                                                                                      | TODO                                                    |Er et fritekstfelt i CVPartner
+| image_key          | string   | :warning:        | Filnavn for profilbilde, dersom den ansatte har lastet opp dette i CVPartner. Disse filene hentes samtidig som dataene i denne tabellen, og lagres i AWS. | TODO                                                    |  
+| link               | string   | ✅                | TODO                                                                                                                                                      | TODO                                                    |
 
 *Er et valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
@@ -127,16 +127,16 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hver utdanning for hver ansatt.
 
-| Kolonne     | Datatype | Har alltid verdi       | Beskrivelse                                                                | Eksempeldata |
-|-------------|----------|------------------------|----------------------------------------------------------------------------|--------------|
-| user_id     | string   | :white_check_mark:     | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| degree      | string   | TODO                   | TODO                                                                       | TODO         |
-| school      | string   | TODO                   | TODO                                                                       | TODO         |
-| description | string   | TODO                   | TODO                                                                       | TODO         |
-| year_from   | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_from  | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
-| year_to     | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_to    | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
+| Kolonne     | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
+|-------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
+| user_id     | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| degree      | string   | TODO                    | TODO                                                                       | TODO         |
+| school      | string   | TODO                    | TODO                                                                       | TODO         |
+| description | string   | TODO                    | TODO                                                                       | TODO         |
+| year_from   | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_from  | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| year_to     | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_to    | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
 
 </details>
 
@@ -145,16 +145,16 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hvert arbeidsforhold for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi       | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|------------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | :white_check_mark:     | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| employer         | string   | TODO                   | TODO                                                                       | TODO         |
-| description      | string   | TODO                   | TODO                                                                       | TODO         |
-| long_description | string   | TODO                   | TODO                                                                       | TODO         |
-| year_from        | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_from       | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
-| year_to          | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_to         | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
+|------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
+| user_id          | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| employer         | string   | TODO                    | TODO                                                                       | TODO         |
+| description      | string   | TODO                    | TODO                                                                       | TODO         |
+| long_description | string   | TODO                    | TODO                                                                       | TODO         |
+| year_from        | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_from       | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| year_to          | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_to         | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
 
 </details>
 
@@ -163,20 +163,20 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hver deltakelse/periode i hvert prosjekt for hver ansatt.
 
-| Kolonne                   | Datatype | Har alltid verdi       | Beskrivelse                                                                | Eksempeldata |
-|---------------------------|----------|------------------------|----------------------------------------------------------------------------|--------------|
-| user_id                   | string   | :white_check_mark:     | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| customer                  | string   | TODO                   | TODO                                                                       | TODO         |
-| description               | string   | TODO                   | TODO                                                                       | TODO         |
-| long_description          | string   | TODO                   | TODO                                                                       | TODO         |
-| year_from                 | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_from                | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
-| year_to                   | integer  | TODO                   | TODO                                                                       | TODO         |
-| month_to                  | integer  | :warning:Kan være `-1` | TODO                                                                       | TODO         |
-| percent_allocated         | integer  | TODO                   | TODO                                                                       | TODO         |
-| industry                  | string   | TODO                   | TODO                                                                       | TODO         |
-| project_experience_skills | string   | TODO                   | TODO                                                                       | TODO         |
-| roles                     | string   | TODO                   | TODO                                                                       | TODO         | 
+| Kolonne                   | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
+|---------------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
+| user_id                   | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| customer                  | string   | TODO                    | TODO                                                                       | TODO         |
+| description               | string   | TODO                    | TODO                                                                       | TODO         |
+| long_description          | string   | TODO                    | TODO                                                                       | TODO         |
+| year_from                 | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_from                | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| year_to                   | integer  | TODO                    | TODO                                                                       | TODO         |
+| month_to                  | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| percent_allocated         | integer  | TODO                    | TODO                                                                       | TODO         |
+| industry                  | string   | TODO                    | TODO                                                                       | TODO         |
+| project_experience_skills | string   | TODO                    | TODO                                                                       | TODO         |
+| roles                     | string   | TODO                    | TODO                                                                       | TODO         | 
 
 </details>
 
@@ -185,11 +185,11 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hvert språk for hver ansatt.
 
-| Kolonne | Datatype | Har alltid verdi   | Beskrivelse                                                                | Eksempeldata |
-|---------|----------|--------------------|----------------------------------------------------------------------------|--------------|
-| user_id | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| name    | string   | TODO               | TODO                                                                       | TODO         |
-| level   | string   | TODO               | TODO                                                                       | TODO         |
+| Kolonne | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
+|---------|----------|------------------|----------------------------------------------------------------------------|--------------|
+| user_id | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| name    | string   | TODO             | TODO                                                                       | TODO         |
+| level   | string   | TODO             | TODO                                                                       | TODO         |
 
 </details>
 
@@ -198,11 +198,11 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for (TODO: hver ferdighet for) hver ansatt.
 
-| Kolonne           | Datatype | Har alltid verdi   | Beskrivelse                                                                | Eksempeldata |
-|-------------------|----------|--------------------|----------------------------------------------------------------------------|--------------|
-| user_id           | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| category          | string   | TODO               | TODO                                                                       | TODO         |
-| technology_skills | string   | TODO               | TODO                                                                       | TODO         |
+| Kolonne           | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
+|-------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
+| user_id           | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| category          | string   | TODO             | TODO                                                                       | TODO         |
+| technology_skills | string   | TODO             | TODO                                                                       | TODO         |
 
 </details>
 
@@ -211,14 +211,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hvert blogginnlegg for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi   | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|--------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| month            | integer  | TODO               | TODO                                                                       | TODO         |
-| year             | integer  | TODO               | TODO                                                                       | TODO         |
-| url              | string   | TODO               | TODO                                                                       | TODO         |
-| name             | string   | TODO               | TODO                                                                       | TODO         |
-| long_description | string   | TODO               | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
+|------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| month            | integer  | TODO             | TODO                                                                       | TODO         |
+| year             | integer  | TODO             | TODO                                                                       | TODO         |
+| url              | string   | TODO             | TODO                                                                       | TODO         |
+| name             | string   | TODO             | TODO                                                                       | TODO         |
+| long_description | string   | TODO             | TODO                                                                       | TODO         |
 
 </details>
 
@@ -227,13 +227,13 @@ All informasjon om en bruker som finnes i CVPartner.
 
 Én rad for hvert kurs for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi   | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|--------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | :white_check_mark: | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| name             | string   | TODO               | TODO                                                                       | TODO         |
-| program          | string   | TODO               | TODO                                                                       | TODO         |
-| year             | string   | TODO               | TODO                                                                       | TODO         |
-| long_description | string   | TODO               | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
+|------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
+| name             | string   | TODO             | TODO                                                                       | TODO         |
+| program          | string   | TODO             | TODO                                                                       | TODO         |
+| year             | string   | TODO             | TODO                                                                       | TODO         |
+| long_description | string   | TODO             | TODO                                                                       | TODO         |
 
 </details>
 
@@ -252,21 +252,23 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 **Tabeller:**
 
 <details>
-<summary><code>ubw_customer_per_resource</code>: Rangert oversikt over alle kunder hver konsulent har ført timer på siste (TODO: 4 perioder / bare siste periode).</summary>
+<summary><code>ubw_customer_per_resource</code>: Rangert oversikt over alle kunder hver konsulent har ført timer på den siste tiden.</summary>
+
+Inneholder data for sist registrerte periode ("uke" i UBW), pluss fire perioder tilbake (totalt fem perioder).
 
 Én rad for hver periode per kunde for hver konsulent.
 
-| Kolonne                | Datatype | Har alltid verdi   | Beskrivelse                                                                                                                                                                                                                                                                                                      | Eksempeldata                          |
-|------------------------|----------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
-| reg_period             | string   | :white_check_mark: | Årstall og ukenummer for periode i UBW (merk at dette kan være "korte" og "lange" uker på begynnelse/slutt av måneden)                                                                                                                                                                                           | `202042`, `202205`                    |
-| alias                  | string   | :white_check_mark: | Alias for ansatt (tre første bokstaver fra for- og etternavn)                                                                                                                                                                                                                                                    | `frearn`, `olaber`                    |
-| project_type           | string   | :white_check_mark: | Om prosjektet er internt eller eksternt                                                                                                                                                                                                                                                                          | `External Projects`, `Local Projects` |
-| work_order             | string   | :white_check_mark: | Navn på arbeidsordre (prosjekt)                                                                                                                                                                                                                                                                                  | `Entur Team Salg`                     |
-| work_order_description | string   | :white_check_mark: | Beskrivelse av arbeidsordre (prosjekt)                                                                                                                                                                                                                                                                           | `Drift, forvalting og support`        |
-| customer               | string   | :white_check_mark: | Navn på kunde                                                                                                                                                                                                                                                                                                    | `Entur`                               |
-| time                   | integer  | :white_check_mark: | Tidsstempel for når raden sist ble oppdatert                                                                                                                                                                                                                                                                     | `1646999395`                          |
-| weight                 | integer  | :white_check_mark: | Rangering av antall timer ført, der vekt `1` betyr at dette er kunden som konsulenten har ført flest timer på denne perioden. Tanken er at dette er konsulentens "primærkunde" for øyeblikket. Dersom konsulenten har ført samme antall timer på ulike kunder, vil kundene få ulik vekt, og rangeres alfabetisk. | `1`, `2`, `3`                         |
-| guid                   | string   | :white_check_mark: | Unik ID for ansatt                                                                                                                                                                                                                                                                                               | `b051b402346144a6cdcc`                |
+| Kolonne                  | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                                                                                                                                                                                      | Eksempeldata                          |
+|--------------------------|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
+| reg_period               | string   | ✅                | Årstall og ukenummer for periode i UBW (merk at dette kan være "korte" og "lange" uker på begynnelse/slutt av måneden)                                                                                                                                                                                           | `202042`, `202205`                    |
+| guid                     | string   | ✅                | Unik ID for ansatt                                                                                                                                                                                                                                                                                               | `b051b402346144a6cdcc`                |
+| alias                    | string   | ✅                | Alias for ansatt (tre første bokstaver fra for- og etternavn)                                                                                                                                                                                                                                                    | `frearn`, `olaber`                    |
+| customer                 | string   | ✅                | Navn på kunde                                                                                                                                                                                                                                                                                                    | `Entur`                               |
+| work_order               | string   | ✅                | Navn på arbeidsordre (prosjekt)                                                                                                                                                                                                                                                                                  | `Entur Team Salg`                     |
+| work_order_description   | string   | ✅                | Beskrivelse av arbeidsordre (prosjekt)                                                                                                                                                                                                                                                                           | `Drift, forvalting og support`        |
+| project_type             | string   | ✅                | Om prosjektet er internt eller eksternt                                                                                                                                                                                                                                                                          | `External Projects`, `Local Projects` |
+| time                     | integer  | ✅                | Tidsstempel for når raden sist ble oppdatert                                                                                                                                                                                                                                                                     | `1646999395`                          |
+| weigth (merk skrivefeil) | integer  | ✅                | Rangering av antall timer ført, der vekt `1` betyr at dette er kunden som konsulenten har ført flest timer på denne perioden. Tanken er at dette er konsulentens "primærkunde" for øyeblikket. Dersom konsulenten har ført samme antall timer på ulike kunder, vil kundene få ulik vekt, og rangeres alfabetisk. | `1`, `2`, `3`                         |
 
 * Mock data for dev-miljøet [finnes her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json)
 * Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)
@@ -275,15 +277,17 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 <details>
 <summary><code>ubw_per_project_data</code>: Aggregert informasjon om antall ansatte og registrerte timer per prosjekt over tid.</summary>
 
-Én rad for hver periode for hvert prosjekt som har registrering den perioden.
+Inneholder historiske data over tid.
 
-| Kolonne    | Datatype | Har alltid verdi   | Beskrivelse                                                                                                            | Eksempeldata       |
-|------------|----------|--------------------|------------------------------------------------------------------------------------------------------------------------|--------------------|
-| reg_period | string   | :white_check_mark: | Årstall og ukenummer for periode i UBW (merk at dette kan være "korte" og "lange" uker på begynnelse/slutt av måneden) | `202042`, `202205` |
-| customer   | string   | :white_check_mark: | Navn på kunde                                                                                                          | `Entur`            |
-| work_order | string   | :white_check_mark: | Navn på arbeidsordre (prosjekt)                                                                                        | `Entur Team Salg`  |
-| hours      | float    | :white_check_mark: | Sum av totalt antall timer registrert på prosjektet denne perioden                                                     | `5.5`, `20.0`      |
-| employees  | integer  | :white_check_mark: | Antall ansatte som har registrert timer på prosjektet denne perioden                                                   | `1`, `5`, `12`     |
-| timestamp  | integer  | :white_check_mark: | Tidsstempel for når raden sist ble oppdatert                                                                           | `1646999395`       |
+Én rad for hver periode for hvert prosjekt som har registrering den perioden. :warning: OBS! Kan inneholde duplikate rader, der raden med siste `timestamp` er den som gjelder.
+
+| Kolonne    | Datatype | Har alltid verdi | Beskrivelse                                                                                                            | Eksempeldata       |
+|------------|----------|------------------|------------------------------------------------------------------------------------------------------------------------|--------------------|
+| reg_period | string   | ✅                | Årstall og ukenummer for periode i UBW (merk at dette kan være "korte" og "lange" uker på begynnelse/slutt av måneden) | `202042`, `202205` |
+| customer   | string   | ✅                | Navn på kunde                                                                                                          | `Entur`            |
+| work_order | string   | ✅                | Navn på arbeidsordre (prosjekt)                                                                                        | `Entur Team Salg`  |
+| hours      | float    | ✅                | Sum av totalt antall timer registrert på prosjektet denne perioden                                                     | `5.5`, `20.0`      |
+| employees  | integer  | ✅                | Antall ansatte som har registrert timer på prosjektet denne perioden                                                   | `1`, `5`, `12`     |
+| timestamp  | integer  | ✅                | Tidsstempel for når raden sist ble oppdatert                                                                           | `1646999395`       |
 
 </details>
