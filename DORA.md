@@ -84,7 +84,7 @@ DORA ligger i tre forskjellige mapper på dataplattform:
 
 * services/infrastructure/kms: Her ligger opprettelsen av KMS nøkkel og den krypterte bøtta. Her skal så godt som det lar seg gjøre alt som opprettes være så generisk at det kan brukes av andre prosjekter også. Både i form av at vi muligens vil ha mer i samme krypterte bøtte (her må det tas en god diskusjon på konsekvenser), eller bare for generelt gjenbruk av koden på en enkel måte. Det er også ryddigst å beholde mesteparten av avhengighetene til DORA-ingestoren i ingestor-mappen.
 
-* services/infrastructure/kms: Her ligger opprettelsen av cloudtrail for å følge med på tilgang i KMS bøtta. Dette er en ren DORA trail for øyeblikket, men sepereres ut i egen infrastrukturmappe fordi det vil være et naturlig samlingspunkt for fremtidige trails på tvers av bruksområder.
+* services/infrastructure/cloudtrail: Her ligger opprettelsen av cloudtrail for å følge med på tilgang i KMS bøtta. Dette er en ren DORA trail for øyeblikket, men sepereres ut i egen infrastrukturmappe fordi det vil være et naturlig samlingspunkt for fremtidige trails på tvers av bruksområder.
 
 * services/ingestion/DORA: Her ligger lambdaene for ingestor og processor av data som hentes inn til DORA prosjektet. I tillegg er serverless-konfigurasjonen for opprettelse av alle støttefunksjoner som trengs. Sist, men ikke minst er det en egen mappe for forskjellige queries som brukes i prosjektet. Denne mappen er mest for å ha en oversikt over disse, og brukes ikke p.d.d. direkte i noen av kodefilene. 
 
