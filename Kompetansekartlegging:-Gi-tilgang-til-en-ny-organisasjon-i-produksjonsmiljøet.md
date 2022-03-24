@@ -44,6 +44,7 @@ Stegene for dette er:
 8. Legg brukeren til gruppen kalt {orgid} og gruppen kalt {orgid}0admin.
 9. Ved siden av "User Attributes" tabellen, trykk "Edit".
 10. Dersom brukeren har attributten kalt "custom:OrganizationID", pass på at det organisasjons-iden står der. Dersom den ikke har attributten, trykk "Add attribute" knappen og velg "custom:OrganizationID". Sett verdien av "custom:OrganizationID" til å være organiasjons-id. (Dette er det samme som {orgid} gruppenavnet)
+11. Når man lager en bruker i AWS Konsollet, blir statusen satt til "Force change password". Denne må bli endret til "Confirmed". For å gjøre dette, må man kjøre scriptet "confirm_user.py". Scriptet trenger en parameters.json fil med "destination_iam_user" og "destination_userpool_id" definert. Gå inn i scriptet og endre linje 18 fra `users = []` til `users = ["{brukerNavn}"]`. Kjør så scriptet med kommandoen `python create_user.py` 
 
 ### Python script
 1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id" \
@@ -59,4 +60,4 @@ destination_iam_user er AWS CLI profilen til miljøet kategorien skal legges til
 destination_graphql_api_id er "KompetanseStack", og "destination_env" er det samme som "ENV" context variablen. \
 "api_key" er en API nøkkel som er knyttet opp mot `api.kompetanse.knowit.no`
 2. Pass på at Boto3 er installert, og at du har Python 3.8 (eller nyere?) installert.
-3. Kjør så kommandoen `python create_default_catalog.py {orgid}` i scripts-mappen, hvor `{orgid}` er ID-en til organisasjonen du ønsker å lage en mal-katalog for
+3. Kjør så kommandoen `python create_default_form_definition.py {orgid}` i scripts-mappen, hvor `{orgid}` er ID-en til organisasjonen du ønsker å lage en mal-katalog for
