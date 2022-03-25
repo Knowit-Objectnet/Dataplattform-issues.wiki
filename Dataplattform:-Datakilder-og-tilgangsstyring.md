@@ -91,41 +91,43 @@ All informasjon om en bruker som finnes i CVPartner.
 
 **Tabeller:**
 
+#### `cv_partner_employees`
+
+Basisdata for en ansatt.
+
 <details>
-<summary><code>cv_partner_employees</code>: Basisdata for en ansatt.</summary>
+<summary>Innhold i tabellen</summary>
 
-Én rad per ansatt.
+* Én rad per ansatt.
 
-| Kolonne            | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                               | Eksempeldata                                            |
-|--------------------|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| user_id            | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                                                                                | TODO                                                    |
-| default_cv_id      | string   | ✅                | Unik ID for den ansattes CV i CVPartner.                                                                                                                  | TODO                                                    |
-| guid               | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabeller for bl.a. Active Directory og UBW.                                                             | TODO                                                    |  
-| navn               | string   | ✅                | Navn på den ansatte                                                                                                                                       | `Ola Nordmann`, `Kari Nordmann`                         |
-| email              | string   | ✅                | E-postadresse                                                                                                                                             | `fornavn.etternavn@knowit.no`                           |
-| telefon            | string   | :warning:*       | Telefonnummer                                                                                                                                             | `98765432`                                              |  
-| title              | string   | :warning:*       | Stillingstittel                                                                                                                                           | `Systemkonsulent`, `Utvikler`, `Designer`, `Rådgiver` * |  
-| born_year          | integer  | ✅                | Fødselsår                                                                                                                                                 | `1968`, `1995`                                          |  
-| nationality        | string   | :warning:*       | Nasjonalitet                                                                                                                                              | `Norsk`, `Svensk` *                                     |  
-| place_of_residence | string   | :warning:*       | Bosted                                                                                                                                                    | `Oslo`, `Stavanger` *                                   |  
-| twitter            | string   | :warning:*       | TODO                                                                                                                                                      | TODO                                                    |Er et fritekstfelt i CVPartner
-| image_key          | string   | :warning:        | Filnavn for profilbilde, dersom den ansatte har lastet opp dette i CVPartner. Disse filene hentes samtidig som dataene i denne tabellen, og lagres i AWS. | TODO                                                    |  
-| link               | string   | ✅                | TODO                                                                                                                                                      | TODO                                                    |
+| Kolonne            | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                                                                                  | Eksempeldata                                                                                                          |
+|--------------------|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| user_id            | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                                                                                                                                   | `616d31b6fd94bb11c92ec19a`                                                                                            |
+| default_cv_id      | string   | ✅                | Unik ID for den ansattes CV i CVPartner.                                                                                                                                                                     | `616d3345a086861134890d4a`                                                                                            |
+| guid               | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabeller for bl.a. Active Directory og UBW.                                                                                                                | `b051b402346144a6cdccs...`                                                                                            |  
+| navn               | string   | ✅                | Navn på den ansatte                                                                                                                                                                                          | `Ola Nordmann`, `Kari Nordmann`                                                                                       |
+| email              | string   | ✅                | E-postadresse                                                                                                                                                                                                | `fornavn.etternavn@knowit.no`                                                                                         |
+| telefon            | string   | :warning:*       | Telefonnummer                                                                                                                                                                                                | `98765432`                                                                                                            |  
+| title              | string   | :warning:*       | Stillingstittel                                                                                                                                                                                              | `Systemkonsulent`, `Utvikler`, `Designer`, `Rådgiver` *                                                               |  
+| born_year          | integer  | ✅                | Fødselsår                                                                                                                                                                                                    | `1968`, `1995`                                                                                                        |  
+| nationality        | string   | :warning:*       | Nasjonalitet                                                                                                                                                                                                 | `Norsk`, `Svensk`, `Norwegian` *                                                                                      |  
+| place_of_residence | string   | :warning:*       | Bosted                                                                                                                                                                                                       | `Oslo`, `Stavanger` *                                                                                                 |  
+| twitter            | string   | :warning:*       | Fritekstfelt i CVPartner for brukernavn, url el.l for den ansattes twitter-profil                                                                                                                            | *                                                                                                                     |Er et fritekstfelt i CVPartner
+| image_key          | string   | Kan være `null`  | Filnavn for profilbilde, dersom den ansatte har lastet opp dette i CVPartner. Disse filene hentes samtidig som dataene i denne tabellen, og lagres i AWS.                                                    | `d6e395c...9f1e66.jpg`, `d6e395c...9f1e66.png`, `null`                                                                |  
+| link               | string   | ✅                | Mal (template) for linker til nedlasting av CV som fil. Har to placeholdere som må erstattes for at linken skal fungere: <br/>(1) `{LANG}` – språk: `no`/`int` <br/>(2) `{FORMAT}` – filformat: `pdf`/`word` | `https://knowit.cvpartner.com/ v1/cvs/download/ 616d31b6fd94bb11c92ec19a/ 616d3345a086861134890d4a/ {LANG}/{FORMAT}/` |
 
 *Er et valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
 </details>
 
-<details>
-<summary><code>cv_partner_key_qualifications</code>: Nøkkelkvalifikasjoner for en ansatt. </summary>
+#### `cv_partner_education`
 
-*TODO: Lurer på om denne tabellen er faset ut?*
-</details>
+Utdanning for de ansatte.
 
 <details>
-<summary><code>cv_partner_education</code>: Utdanning for de ansatte.</summary>
+<summary>Innhold i tabellen</summary>
 
-Én rad for hver utdanning for hver ansatt.
+* Én rad for hver utdanning for hver ansatt.
 
 | Kolonne     | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
 |-------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
@@ -140,8 +142,12 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
+#### `cv_partner_work_experience`
+
+Arbeidserfaring for en ansatt.
+
 <details>
-<summary><code>cv_partner_work_experience</code>: Arbeidserfaring for en ansatt.</summary>
+<summary>Innhold i tabellen</summary>
 
 Én rad for hvert arbeidsforhold for hver ansatt.
 
@@ -158,10 +164,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
-<details>
-<summary><code>cv_partner_project_experience</code>: Prosjekterfaring for en ansatt.</summary>
+#### `cv_partner_project_experience`
 
-Én rad for hver deltakelse/periode i hvert prosjekt for hver ansatt.
+Prosjekterfaring for en ansatt.
+
+<details>
+<summary>Innhold i tabellen</summary>
+
+* Én rad for hver deltakelse/periode i hvert prosjekt for hver ansatt.
 
 | Kolonne                   | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
 |---------------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
@@ -180,10 +190,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
-<details>
-<summary><code>cv_partner_languages</code>: Språk en ansatt behersker.</summary>
+#### `cv_partner_languages`
 
-Én rad for hvert språk for hver ansatt.
+Språk en ansatt behersker.
+
+<details>
+<summary>Innhold i tabellen</summary>
+
+* Én rad for hvert språk for hver ansatt.
 
 | Kolonne | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
 |---------|----------|------------------|----------------------------------------------------------------------------|--------------|
@@ -193,10 +207,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
-<details>
-<summary><code>cv_partner_technology_skills</code>: Tekniske ferdigheter en ansatt innehar. </summary>
+#### `cv_partner_technology_skills`
 
-Én rad for (TODO: hver ferdighet for) hver ansatt.
+Tekniske ferdigheter en ansatt innehar. 
+
+<details>
+<summary>Innhold i tabellen</summary>
+
+* Én rad for (TODO: hver ferdighet for) hver ansatt.
 
 | Kolonne           | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
 |-------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
@@ -206,10 +224,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
-<details>
-<summary><code>cv_partner_blogs</code>: Blogginnlegg skrevet av ansatte. </summary>
+#### `cv_partner_blogs`
 
-Én rad for hvert blogginnlegg for hver ansatt.
+Blogginnlegg skrevet av ansatte. 
+
+<details>
+<summary>Innhold i tabellen</summary>
+
+* Én rad for hvert blogginnlegg for hver ansatt.
 
 | Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
 |------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
@@ -222,10 +244,14 @@ All informasjon om en bruker som finnes i CVPartner.
 
 </details>
 
-<details>
-<summary><code>cv_partner_courses</code>: Kurs o.l. som ansatte har gjennomført.</summary>
+#### `cv_partner_courses`
 
-Én rad for hvert kurs for hver ansatt.
+Kurs o.l. som ansatte har gjennomført.
+
+<details>
+<summary>Innhold i tabellen</summary>
+
+* Én rad for hvert kurs for hver ansatt.
 
 | Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
 |------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
@@ -236,6 +262,10 @@ All informasjon om en bruker som finnes i CVPartner.
 | long_description | string   | TODO             | TODO                                                                       | TODO         |
 
 </details>
+
+#### `cv_partner_key_qualifications`
+
+Nøkkelkvalifikasjoner for en ansatt. *TODO: Lurer på om denne tabellen er faset ut?*
 
 ### Kompetansekartleggingen
 * Data fra [kompetansekartleggingsverktøyet](https://kompetanse.knowit.no/) til Knowit Objectnet. 
@@ -251,12 +281,15 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 
 **Tabeller:**
 
+#### `ubw_customer_per_resource`
+
+* Rangert oversikt over alle kunder hver konsulent har ført timer på den siste tiden.
+* Inneholder data for sist registrerte periode ("uke" i UBW), pluss fire perioder tilbake (totalt fem perioder).
+
 <details>
-<summary><code>ubw_customer_per_resource</code>: Rangert oversikt over alle kunder hver konsulent har ført timer på den siste tiden.</summary>
+<summary>Innhold i tabellen</summary>
 
-Inneholder data for sist registrerte periode ("uke" i UBW), pluss fire perioder tilbake (totalt fem perioder).
-
-Én rad for hver periode per kunde for hver konsulent.
+* Én rad for hver periode per kunde for hver konsulent.
 
 | Kolonne                  | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                                                                                                                                                                                      | Eksempeldata                          |
 |--------------------------|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
@@ -274,12 +307,16 @@ Inneholder data for sist registrerte periode ("uke" i UBW), pluss fire perioder 
 * Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)
 </details>
 
+#### `ubw_per_project_data`
+
+* Aggregert informasjon om antall ansatte og registrerte timer per prosjekt over tid.
+* Inneholder historiske data over tid. 
+
 <details>
-<summary><code>ubw_per_project_data</code>: Aggregert informasjon om antall ansatte og registrerte timer per prosjekt over tid.</summary>
+<summary>Innhold i tabellen</summary>
 
-Inneholder historiske data over tid.
-
-Én rad for hver periode for hvert prosjekt som har registrering den perioden. :warning: OBS! Kan inneholde duplikate rader, der raden med siste `timestamp` er den som gjelder.
+* Én rad for hver periode for hvert prosjekt som har registrering den perioden.
+* :warning: OBS! Kan inneholde duplikate rader, der raden med siste tidsstempel (`timestamp`) er den som gjelder.
 
 | Kolonne    | Datatype | Har alltid verdi | Beskrivelse                                                                                                            | Eksempeldata       |
 |------------|----------|------------------|------------------------------------------------------------------------------------------------------------------------|--------------------|
