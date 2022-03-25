@@ -90,14 +90,20 @@ importert informasjon fra google sheets og forms. I `level-3` fordi det er frite
 All informasjon om en bruker som finnes i CVPartner.
 
 **Tabeller:**
+* [`cv_partner_employees`](#cv_partner_employees)
+* [`cv_partner_education`](#cv_partner_education)
+* [`cv_partner_work_experience`](#cv_partner_work_experience)
+* [`cv_partner_project_experience`](#cv_partner_project_experience)
+* [`cv_partner_languages`](#cv_partner_languages)
+* [`cv_partner_technology_skills`](#cv_partner_technology_skills)
+* [`cv_partner_blogs`](#cv_partner_blogs)
+* [`cv_partner_courses`](#cv_partner_courses)
+* [`cv_partner_key_qualifications`](#cv_partner_key_qualifications)
+
 
 #### `cv_partner_employees`
 
-Basisdata for en ansatt.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Basisdata for en ansatt.
 * Én rad per ansatt.
 
 | Kolonne            | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                                                                                  | Eksempeldata                                                                                                          |
@@ -118,15 +124,9 @@ Basisdata for en ansatt.
 
 *Er et valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
-</details>
-
 #### `cv_partner_education`
 
-Utdanning for de ansatte.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Utdanning for de ansatte.
 * Én rad for hver utdanning for hver ansatt.
 
 | Kolonne     | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
@@ -140,16 +140,10 @@ Utdanning for de ansatte.
 | year_to     | integer  | TODO                    | TODO                                                                       | TODO         |
 | month_to    | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
 
-</details>
-
 #### `cv_partner_work_experience`
 
-Arbeidserfaring for en ansatt.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
-Én rad for hvert arbeidsforhold for hver ansatt.
+* Arbeidserfaring for en ansatt.
+* Én rad for hvert arbeidsforhold for hver ansatt.
 
 | Kolonne          | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
 |------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
@@ -162,15 +156,9 @@ Arbeidserfaring for en ansatt.
 | year_to          | integer  | TODO                    | TODO                                                                       | TODO         |
 | month_to         | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
 
-</details>
-
 #### `cv_partner_project_experience`
 
-Prosjekterfaring for en ansatt.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Prosjekterfaring for en ansatt.
 * Én rad for hver deltakelse/periode i hvert prosjekt for hver ansatt.
 
 | Kolonne                   | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
@@ -188,15 +176,9 @@ Prosjekterfaring for en ansatt.
 | project_experience_skills | string   | TODO                    | TODO                                                                       | TODO         |
 | roles                     | string   | TODO                    | TODO                                                                       | TODO         | 
 
-</details>
-
 #### `cv_partner_languages`
 
-Språk en ansatt behersker.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Språk en ansatt behersker.
 * Én rad for hvert språk for hver ansatt.
 
 | Kolonne | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
@@ -205,15 +187,9 @@ Språk en ansatt behersker.
 | name    | string   | TODO             | TODO                                                                       | TODO         |
 | level   | string   | TODO             | TODO                                                                       | TODO         |
 
-</details>
-
 #### `cv_partner_technology_skills`
 
-Tekniske ferdigheter en ansatt innehar. 
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Tekniske ferdigheter en ansatt innehar. 
 * Én rad for (TODO: hver ferdighet for) hver ansatt.
 
 | Kolonne           | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
@@ -222,15 +198,9 @@ Tekniske ferdigheter en ansatt innehar.
 | category          | string   | TODO             | TODO                                                                       | TODO         |
 | technology_skills | string   | TODO             | TODO                                                                       | TODO         |
 
-</details>
-
 #### `cv_partner_blogs`
 
-Blogginnlegg skrevet av ansatte. 
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Blogginnlegg skrevet av ansatte.
 * Én rad for hvert blogginnlegg for hver ansatt.
 
 | Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
@@ -242,15 +212,9 @@ Blogginnlegg skrevet av ansatte.
 | name             | string   | TODO             | TODO                                                                       | TODO         |
 | long_description | string   | TODO             | TODO                                                                       | TODO         |
 
-</details>
-
 #### `cv_partner_courses`
 
-Kurs o.l. som ansatte har gjennomført.
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Kurs o.l. som ansatte har gjennomført.
 * Én rad for hvert kurs for hver ansatt.
 
 | Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
@@ -260,8 +224,6 @@ Kurs o.l. som ansatte har gjennomført.
 | program          | string   | TODO             | TODO                                                                       | TODO         |
 | year             | string   | TODO             | TODO                                                                       | TODO         |
 | long_description | string   | TODO             | TODO                                                                       | TODO         |
-
-</details>
 
 #### `cv_partner_key_qualifications`
 
@@ -285,10 +247,6 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 
 * Rangert oversikt over alle kunder hver konsulent har ført timer på den siste tiden.
 * Inneholder data for sist registrerte periode ("uke" i UBW), pluss fire perioder tilbake (totalt fem perioder).
-
-<details>
-<summary>Innhold i tabellen</summary>
-
 * Én rad for hver periode per kunde for hver konsulent.
 
 | Kolonne                  | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                                                                                                                                                                                      | Eksempeldata                          |
@@ -305,16 +263,11 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 
 * Mock data for dev-miljøet [finnes her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/test_data.json)
 * Data for unit testing [ligger her](https://github.com/knowit/Dataplattform/blob/develop/services/ingestion/ubwCustomerPerResource/tests/unit_test_data.json)
-</details>
 
 #### `ubw_per_project_data`
 
 * Aggregert informasjon om antall ansatte og registrerte timer per prosjekt over tid.
-* Inneholder historiske data over tid. 
-
-<details>
-<summary>Innhold i tabellen</summary>
-
+* Inneholder historiske data over tid.
 * Én rad for hver periode for hvert prosjekt som har registrering den perioden.
 * :warning: OBS! Kan inneholde duplikate rader, der raden med siste tidsstempel (`timestamp`) er den som gjelder.
 
@@ -326,5 +279,3 @@ Informasjon om hvilke ansatte som har jobbet på hvilke prosjekter, og antall ti
 | hours      | float    | ✅                | Sum av totalt antall timer registrert på prosjektet denne perioden                                                     | `5.5`, `20.0`      |
 | employees  | integer  | ✅                | Antall ansatte som har registrert timer på prosjektet denne perioden                                                   | `1`, `5`, `12`     |
 | timestamp  | integer  | ✅                | Tidsstempel for når raden sist ble oppdatert                                                                           | `1646999395`       |
-
-</details>
