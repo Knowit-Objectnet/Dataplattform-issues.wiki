@@ -135,9 +135,9 @@ All informasjon om en bruker som finnes i CVPartner.
 | degree      | string   | :warning: *      | Oppnådd grad                                                               | `Bachelor Informatikk`, `Master Programmering og Nettverk` * |
 | school      | string   | :warning: *      | Skole / universitet                                                        | `NTNU`, `Universitetet i Bergen`, `UiO` *                    |
 | description | string   | :warning: *      | Beskrivelse av utdannelsen                                                 | *                                                            |
-| year_from   | integer  | :warning: **     | Årstall for da utdannelsen startet                                         | `1986`, `2002` **                                            |
+| year_from   | integer  | :warning: **     | Årstall da utdannelsen startet                                             | `1986`, `2002` **                                            |
 | month_from  | integer  | :warning: **     | Måned da utdannelsen startet                                               | `1`, `8` **                                                  |
-| year_to     | integer  | :warning: **     | Årstall for da utdannelsen sluttet                                         | `1993`, `2005` **                                            |
+| year_to     | integer  | :warning: **     | Årstall da utdannelsen sluttet                                             | `1993`, `2005` **                                            |
 | month_to    | integer  | :warning: **     | Måned da utdannelsen sluttet                                               | `6`, `12` **                                                 |
 
 *Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
@@ -154,9 +154,9 @@ All informasjon om en bruker som finnes i CVPartner.
 | employer         | string   | :warning: *      | Arbeidsgiver                                                               | `Knowit Objectnet` *       |
 | description      | string   | :warning: *      | Stilling                                                                   | `Systemkonsulent` *        |
 | long_description | string   | :warning: *      | Beskrivelse av arbeidserfaringen                                           | *                          |
-| year_from        | integer  | :warning: **     | Årstall for da arbeidsforholdet startet                                    | `2000`, `2015` **          |
+| year_from        | integer  | :warning: **     | Årstall da arbeidsforholdet startet                                        | `2000`, `2015` **          |
 | month_from       | integer  | :warning: **     | Måned da arbeidsforholdet startet                                          | `1`, `8` **                |
-| year_to          | integer  | :warning: **     | Årstall for da arbeidsforholdet sluttet                                    | `2005`, `2018` **          |
+| year_to          | integer  | :warning: **     | Årstall da arbeidsforholdet sluttet                                        | `2005`, `2018` **          |
 | month_to         | integer  | :warning: **     | Måned da arbeidsforholdet sluttet                                          | `6`, `12` **               |
 
 *Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
@@ -173,9 +173,9 @@ All informasjon om en bruker som finnes i CVPartner.
 | customer                  | string   | :warning: *      | Navn på kunde                                                                                                                                           | `Entur`, `Skatteetaten` *               |
 | description               | string   | :warning: *      | Navn på prosjektet                                                                                                                                      | `Team Betjent`, `Min Side` *            |
 | long_description          | string   | :warning: *      | Prosjektbeskrivelse                                                                                                                                     | *                                       |
-| year_from                 | integer  | :warning: **     | Årstall for da prosjektdeltakelsen startet                                                                                                              | `2000`, `2015` **                       |
+| year_from                 | integer  | :warning: **     | Årstall da prosjektdeltakelsen startet                                                                                                                  | `2000`, `2015` **                       |
 | month_from                | integer  | :warning: **     | Måned da prosjektdeltakelsen startet                                                                                                                    | `1`, `8` **                             |
-| year_to                   | integer  | :warning: **     | Årstall for da prosjektdeltakelsen sluttet                                                                                                              | `2000`, `2015` **                       |
+| year_to                   | integer  | :warning: **     | Årstall da prosjektdeltakelsen sluttet                                                                                                                  | `2000`, `2015` **                       |
 | month_to                  | integer  | :warning: **     | Måned da prosjektdeltakelsen sluttet                                                                                                                    | `1`, `8` **                             |
 | percent_allocated         | integer  | :warning: **     | Stillingsprosent for prosjektdeltakelsen                                                                                                                | `50`, `80`, `100` **                    |
 | industry                  | string   | :warning: *      | Kundesektor                                                                                                                                             | `Offentlig`, `Privat`, `Rekruttering` * |
@@ -211,34 +211,50 @@ All informasjon om en bruker som finnes i CVPartner.
 
 #### `cv_partner_blogs`
 
-* Blogginnlegg skrevet av ansatte.
+* Blogginnlegg skrevet av ansatte, manuelt lagt inn i CVPartner.
 * Én rad for hvert blogginnlegg for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata               |
-|------------------|----------|------------------|----------------------------------------------------------------------------|----------------------------|
-| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a` |
-| month            | integer  | TODO             | TODO                                                                       | TODO                       |
-| year             | integer  | TODO             | TODO                                                                       | TODO                       |
-| url              | string   | TODO             | TODO                                                                       | TODO                       |
-| name             | string   | TODO             | TODO                                                                       | TODO                       |
-| long_description | string   | TODO             | TODO                                                                       | TODO                       |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata                   |
+|------------------|----------|------------------|----------------------------------------------------------------------------|--------------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a`     |
+| month            | integer  | :warning: **     | Årstall for publikasjon av blogginnlegg                                    | `2020`, `2022` **              |
+| year             | integer  | :warning: **     | Måned for publikasjon av blogginnlegg                                      | `2`, `9` **                    |
+| url              | string   | :warning: *      | URL-adresse til blogginnlegget                                             | `http://blogg.knowit.no/...` * |
+| name             | string   | :warning: *      | Tittel på blogginnlegget                                                   | *                              |
+| long_description | string   | :warning: *      | Beskrivelse av blogginnlegget                                              | *                              |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+<br/>**Valgfritt nummer-felt i CVPartner. Tom verdi er i utgangspunktet `-1`, men det kan også forekomme `0`.
 
 #### `cv_partner_courses`
 
-* Kurs o.l. som ansatte har gjennomført.
+* Kurs som ansatte har gjennomført.
 * Én rad for hvert kurs for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata               |
-|------------------|----------|------------------|----------------------------------------------------------------------------|----------------------------|
-| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a` |
-| name             | string   | TODO             | TODO                                                                       | TODO                       |
-| program          | string   | TODO             | TODO                                                                       | TODO                       |
-| year             | string   | TODO             | TODO                                                                       | TODO                       |
-| long_description | string   | TODO             | TODO                                                                       | TODO                       |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata                              |
+|------------------|----------|------------------|----------------------------------------------------------------------------|-------------------------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a`                |
+| name             | string   | :warning: *      | Navn på kurset                                                             | `Prosjektledelse`, `Continous Delivery` * |
+| program          | string   | :warning: *      | Arrangør av kurset                                                         | `Knowit Academy` *                        |
+| year             | string   | :warning: *      | Årstall for kurset                                                         | `2019`, `2021` *                          |
+| long_description | string   | :warning: *      | Beskrivelse av kurset                                                      | *                                         |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
 #### `cv_partner_key_qualifications`
 
-Nøkkelkvalifikasjoner for en ansatt. *TODO: Lurer på om denne tabellen er faset ut?*
+* Sammendrag av kvalifikasjoner for en ansatt.
+* Én rad for hvert sammendrag (kan være flere) for hver ansatt.
+
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata                                                                   |
+|------------------|----------|------------------|----------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a`                                                     |
+| label            | string   | :warning: *      | Navn på sammendrag                                                         | `Standard`, `For NAV` *                                                        |
+| long_description | string   | :warning: *      | Fritekst som summerer opp kvalifikasjonene for en ansatt.                  | `... er en nysgjerrig og engasjert utvikler som har lang erfaring innen ...` * |
+| tag_line         | string   | :warning: *      | Korversjon av fritekst som summerer opp kvalifikasjonene for en ansatt.    | `... er en engasjert utvikler ...` *                                           |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+
 
 ### Kompetansekartleggingen
 * Data fra [kompetansekartleggingsverktøyet](https://kompetanse.knowit.no/) til Knowit Objectnet. 
