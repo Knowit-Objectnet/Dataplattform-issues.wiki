@@ -122,108 +122,119 @@ All informasjon om en bruker som finnes i CVPartner.
 | image_key          | string   | Kan være `null`  | Filnavn for profilbilde, dersom den ansatte har lastet opp dette i CVPartner. Disse filene hentes samtidig som dataene i denne tabellen, og lagres i AWS.                                                    | `d6e395c...9f1e66.jpg`, `d6e395c...9f1e66.png`, `null`                                                                |  
 | link               | string   | ✅                | Mal (template) for linker til nedlasting av CV som fil. Har to placeholdere som må erstattes for at linken skal fungere: <br/>(1) `{LANG}` – språk: `no`/`int` <br/>(2) `{FORMAT}` – filformat: `pdf`/`word` | `https://knowit.cvpartner.com/ v1/cvs/download/ 616d31b6fd94bb11c92ec19a/ 616d3345a086861134890d4a/ {LANG}/{FORMAT}/` |
 
-*Er et valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
 #### `cv_partner_education`
 
 * Utdanning for de ansatte.
 * Én rad for hver utdanning for hver ansatt.
 
-| Kolonne     | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
-|-------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
-| user_id     | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| degree      | string   | TODO                    | TODO                                                                       | TODO         |
-| school      | string   | TODO                    | TODO                                                                       | TODO         |
-| description | string   | TODO                    | TODO                                                                       | TODO         |
-| year_from   | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_from  | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
-| year_to     | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_to    | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| Kolonne     | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata                                                 |
+|-------------|----------|------------------|----------------------------------------------------------------------------|--------------------------------------------------------------|
+| user_id     | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a`                                   |
+| degree      | string   | :warning: *      | Oppnådd grad                                                               | `Bachelor Informatikk`, `Master Programmering og Nettverk` * |
+| school      | string   | :warning: *      | Skole / universitet                                                        | `NTNU`, `Universitetet i Bergen`, `UiO` *                    |
+| description | string   | :warning: *      | Beskrivelse av utdannelsen                                                 | *                                                            |
+| year_from   | integer  | :warning: **     | Årstall for da utdannelsen startet                                         | `1986`, `2002` **                                            |
+| month_from  | integer  | :warning: **     | Måned da utdannelsen startet                                               | `1`, `8` **                                                  |
+| year_to     | integer  | :warning: **     | Årstall for da utdannelsen sluttet                                         | `1993`, `2005` **                                            |
+| month_to    | integer  | :warning: **     | Måned da utdannelsen sluttet                                               | `6`, `12` **                                                 |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+<br/>**Valgfritt nummer-felt i CVPartner. Tom verdi er i utgangspunktet `-1`, men det kan også forekomme `0`.
 
 #### `cv_partner_work_experience`
 
 * Arbeidserfaring for en ansatt.
 * Én rad for hvert arbeidsforhold for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| employer         | string   | TODO                    | TODO                                                                       | TODO         |
-| description      | string   | TODO                    | TODO                                                                       | TODO         |
-| long_description | string   | TODO                    | TODO                                                                       | TODO         |
-| year_from        | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_from       | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
-| year_to          | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_to         | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata               |
+|------------------|----------|------------------|----------------------------------------------------------------------------|----------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a` |
+| employer         | string   | :warning: *      | Arbeidsgiver                                                               | `Knowit Objectnet` *       |
+| description      | string   | :warning: *      | Stilling                                                                   | `Systemkonsulent` *        |
+| long_description | string   | :warning: *      | Beskrivelse av arbeidserfaringen                                           | *                          |
+| year_from        | integer  | :warning: **     | Årstall for da arbeidsforholdet startet                                    | `2000`, `2015` **          |
+| month_from       | integer  | :warning: **     | Måned da arbeidsforholdet startet                                          | `1`, `8` **                |
+| year_to          | integer  | :warning: **     | Årstall for da arbeidsforholdet sluttet                                    | `2005`, `2018` **          |
+| month_to         | integer  | :warning: **     | Måned da arbeidsforholdet sluttet                                          | `6`, `12` **               |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+<br/>**Valgfritt nummer-felt i CVPartner. Tom verdi er i utgangspunktet `-1`, men det kan også forekomme `0`.
 
 #### `cv_partner_project_experience`
 
 * Prosjekterfaring for en ansatt.
 * Én rad for hver deltakelse/periode i hvert prosjekt for hver ansatt.
 
-| Kolonne                   | Datatype | Har alltid verdi        | Beskrivelse                                                                | Eksempeldata |
-|---------------------------|----------|-------------------------|----------------------------------------------------------------------------|--------------|
-| user_id                   | string   | ✅                       | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| customer                  | string   | TODO                    | TODO                                                                       | TODO         |
-| description               | string   | TODO                    | TODO                                                                       | TODO         |
-| long_description          | string   | TODO                    | TODO                                                                       | TODO         |
-| year_from                 | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_from                | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
-| year_to                   | integer  | TODO                    | TODO                                                                       | TODO         |
-| month_to                  | integer  | :warning: Kan være `-1` | TODO                                                                       | TODO         |
-| percent_allocated         | integer  | TODO                    | TODO                                                                       | TODO         |
-| industry                  | string   | TODO                    | TODO                                                                       | TODO         |
-| project_experience_skills | string   | TODO                    | TODO                                                                       | TODO         |
-| roles                     | string   | TODO                    | TODO                                                                       | TODO         | 
+| Kolonne                   | Datatype | Har alltid verdi | Beskrivelse                                                                                                                                             | Eksempeldata                            |
+|---------------------------|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------|
+| user_id                   | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                                                                              | `616d31b6fd94bb11c92ec19a`              |
+| customer                  | string   | :warning: *      | Navn på kunde                                                                                                                                           | `Entur`, `Skatteetaten` *               |
+| description               | string   | :warning: *      | Navn på prosjektet                                                                                                                                      | `Team Betjent`, `Min Side` *            |
+| long_description          | string   | :warning: *      | Prosjektbeskrivelse                                                                                                                                     | *                                       |
+| year_from                 | integer  | :warning: **     | Årstall for da prosjektdeltakelsen startet                                                                                                              | `2000`, `2015` **                       |
+| month_from                | integer  | :warning: **     | Måned da prosjektdeltakelsen startet                                                                                                                    | `1`, `8` **                             |
+| year_to                   | integer  | :warning: **     | Årstall for da prosjektdeltakelsen sluttet                                                                                                              | `2000`, `2015` **                       |
+| month_to                  | integer  | :warning: **     | Måned da prosjektdeltakelsen sluttet                                                                                                                    | `1`, `8` **                             |
+| percent_allocated         | integer  | :warning: **     | Stillingsprosent for prosjektdeltakelsen                                                                                                                | `50`, `80`, `100` **                    |
+| industry                  | string   | :warning: *      | Kundesektor                                                                                                                                             | `Offentlig`, `Privat`, `Rekruttering` * |
+| project_experience_skills | string   | :warning:        | Semikolon-separert liste med teknologisk kompetanse (ferdighet) brukt eller tilegnet gjennom prosjektdeltakelsen, dersom dette er lagt inn i CVPartner. | `Yarn;VS Code;TypeScript;Python`        |
+| roles                     | string   | :warning:        | Semikolon-separert liste med roller den ansatte hadde i prosjektet, dersom dette er lagt inn i CVPartner.                                               | `Frontendutvikler;Backendutvikler`      | 
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
+<br/>**Valgfritt nummer-felt i CVPartner. Tom verdi er i utgangspunktet `-1`, men det kan også forekomme `0`.
 
 #### `cv_partner_languages`
 
 * Språk en ansatt behersker.
 * Én rad for hvert språk for hver ansatt.
 
-| Kolonne | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
-|---------|----------|------------------|----------------------------------------------------------------------------|--------------|
-| user_id | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| name    | string   | TODO             | TODO                                                                       | TODO         |
-| level   | string   | TODO             | TODO                                                                       | TODO         |
+| Kolonne | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata                             |
+|---------|----------|------------------|----------------------------------------------------------------------------|------------------------------------------|
+| user_id | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a`               |
+| name    | string   | :warning: *      | Navn på språket                                                            | `Engelsk`, `Norsk`, `Norsk - nynorsk` *  |
+| level   | string   | :warning: *      | Ferdighetsnivå for språket                                                 | `Flytende`, `Grunnleggende`, `Morsmål` * |
+
+*Valgfritt fritekst-felt i CVPartner. Kan med andre ord være tomt.
 
 #### `cv_partner_technology_skills`
 
-* Tekniske ferdigheter en ansatt innehar. 
-* Én rad for (TODO: hver ferdighet for) hver ansatt.
+* Teknologisk kompetanse (ferdigheter) en ansatt innehar. 
+* Én rad for hver kategori (gruppering) for hver ansatt.
 
-| Kolonne           | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
-|-------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
-| user_id           | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| category          | string   | TODO             | TODO                                                                       | TODO         |
-| technology_skills | string   | TODO             | TODO                                                                       | TODO         |
+| Kolonne           | Datatype | Har alltid verdi | Beskrivelse                                                                                       | Eksempeldata                                              |
+|-------------------|----------|------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------------------|
+| user_id           | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner.                        | `616d31b6fd94bb11c92ec19a`                                |
+| category          | string   | :warning:        | Navn på kategori (gruppering) av teknologiske ferdigheter                                         | `Systemutvikling`, `UX Design`                            |
+| technology_skills | string   | :warning:        | Semikolon-separert liste med teknologisk kompetanse (ferdighet) som gjelder for denne kategorien. | `Yarn;VS Code;TypeScript;Python`, `Figma;Adobe Photoshop` |
 
 #### `cv_partner_blogs`
 
 * Blogginnlegg skrevet av ansatte.
 * Én rad for hvert blogginnlegg for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| month            | integer  | TODO             | TODO                                                                       | TODO         |
-| year             | integer  | TODO             | TODO                                                                       | TODO         |
-| url              | string   | TODO             | TODO                                                                       | TODO         |
-| name             | string   | TODO             | TODO                                                                       | TODO         |
-| long_description | string   | TODO             | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata               |
+|------------------|----------|------------------|----------------------------------------------------------------------------|----------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a` |
+| month            | integer  | TODO             | TODO                                                                       | TODO                       |
+| year             | integer  | TODO             | TODO                                                                       | TODO                       |
+| url              | string   | TODO             | TODO                                                                       | TODO                       |
+| name             | string   | TODO             | TODO                                                                       | TODO                       |
+| long_description | string   | TODO             | TODO                                                                       | TODO                       |
 
 #### `cv_partner_courses`
 
 * Kurs o.l. som ansatte har gjennomført.
 * Én rad for hvert kurs for hver ansatt.
 
-| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata |
-|------------------|----------|------------------|----------------------------------------------------------------------------|--------------|
-| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | TODO         |
-| name             | string   | TODO             | TODO                                                                       | TODO         |
-| program          | string   | TODO             | TODO                                                                       | TODO         |
-| year             | string   | TODO             | TODO                                                                       | TODO         |
-| long_description | string   | TODO             | TODO                                                                       | TODO         |
+| Kolonne          | Datatype | Har alltid verdi | Beskrivelse                                                                | Eksempeldata               |
+|------------------|----------|------------------|----------------------------------------------------------------------------|----------------------------|
+| user_id          | string   | ✅                | Unik ID som brukes for å identifisere en ansatt i tabellene for CVPartner. | `616d31b6fd94bb11c92ec19a` |
+| name             | string   | TODO             | TODO                                                                       | TODO                       |
+| program          | string   | TODO             | TODO                                                                       | TODO                       |
+| year             | string   | TODO             | TODO                                                                       | TODO                       |
+| long_description | string   | TODO             | TODO                                                                       | TODO                       |
 
 #### `cv_partner_key_qualifications`
 
