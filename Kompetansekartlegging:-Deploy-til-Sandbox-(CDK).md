@@ -34,7 +34,7 @@ Dersom man ikke har lyst til å kjøre scriptet, må man kjøre `npm install` i 
 1. Åpne cdk.json og endre DEVELOPMENT_ENV til "dev" under context, og ENV til f.eks. "kstambox". (ENV burde være unikt, siden Cognito krever unike domenenavn)
 1. Lag en fil kalt cdk.context.json, og legg til et felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. \
 GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google. \
-AZURE er metadatalenken til AzureAD for føderert innlogging.
+AZURE er metadatalenken til AzureAD for føderert innlogging. \
 Tom cdk.context.json fil:
 ```
 {
