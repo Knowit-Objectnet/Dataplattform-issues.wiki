@@ -29,6 +29,8 @@ Kjør `cdk bootstrap` for å installere CDK toolkit i AWS profilen
 ```
 8. Kjør `npm run deploy` (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen)
 
+NOTE: Produksjons kontekst verdiene kan bli funnet i Parameter Store med navnet ProductionCDK_Context på Kompetansekartlegging-prod-b kontoen (#780493740934)
+
 ## Ekstra steg ved Prodsetting:
 ### Legg til Custom Domain i Userpool:
 1. Slett CNAME-recorden for auth.kompanse.knowit.no route53
