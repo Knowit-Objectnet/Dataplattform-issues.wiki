@@ -20,7 +20,7 @@ Google app script filen ligger i dataplattform driven, og den kan åpnes i googl
 ## Testing
 1. Lag mock data f.eks. test_data.json
 2. Lag et python script som genererer et event fra test_dataen:
-
+```
 from dataplattform.testing.events import APIGateway
 
 from json import dumps, load
@@ -34,6 +34,7 @@ event = APIGateway(headers={}, body=body)
 
 with open('test_event.json', 'w') as outfile:
     outfile.write(event.to_json())
+```
 
 3. kjør `sls invoke -f ingest -s dev -p test_event.json`
 
