@@ -3,7 +3,7 @@ En add-on for Google sheets og forms for å sende data til Dataplattform.
 ## Hvordan bruker du det?
 Installer den her: [Google workspace marketplace](https://workspace.google.com/marketplace/app/dataplattform/754607022705)
 1. Åpne sheets/forms med data du ønsker sendt
-2. Trykk på utvidelser i Google sheets
+2. Trykk på utvidelser (i Google sheets)
 3. Åpne Dataplattform
 4. Velg filnavn
 5. Trykk videre, i sheets kan man velge å bare sende markerte data ved å avhuke "Post data kun fra den aktive seleksjonen?"
