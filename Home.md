@@ -5,7 +5,7 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 - Folk webapp 
   * En SPA hosted i AWS som bruker Dataplattforms API som kilde
 - Kompetansekartleggings app 
-  * En web-applikasjon som samler inn Objectnets ansattes svar på en kompetansekartlegging. CDK er brukt for backend og React for frontend
+  * En web-applikasjon som samler inn ansattes svar på en kompetansekartlegging. CDK er brukt for backend og React for frontend. Web-applikasjonen er tilbudt mange av Objectnet sine søsterselskaper, slik at de også kan kartlegge egen kompetanse.
 - DORA 
   * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
 
