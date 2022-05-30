@@ -44,7 +44,7 @@ som får lov til å bruke hvilke ressurser og hvordan. Eksempler på dette kan m
 Samt at den får lov til å sette i gang Download Lambda og sende meldinger på SQS. 
 
 ### RBAC i dataplattform
-Som nevnt i avsnittet om [filstruktur](Filstruktur) så lagres data etter definert sensitivitet. 
+Som nevnt i avsnittet om [filstruktur](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Filstruktur) så lagres data etter definert sensitivitet. 
 De samme mekanismene med rolle og policies kan man bruke til å sørge for POLP til de ulike filnivåene på S3. 
 Hvis man da definere ulike grupper med ulik tilgang til å lese på ulike prefixes så kan man definere 
 rollebasert tilgangsstyring på filnivå. 
