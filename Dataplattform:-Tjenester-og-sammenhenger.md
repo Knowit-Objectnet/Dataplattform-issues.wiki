@@ -12,7 +12,7 @@ Hver datakilde har sin egen filsti i S3. Rådata for CVPartner lagres under:
    
    `level-3/cvpartner/raw`
 
-Ellers er dataene delt opp i tre nivå etter [sensitivitet](Filstruktur)
+Ellers er dataene delt opp i tre nivå etter [sensitivitet](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Filstruktur)
 De to neste stegene er markert med paranteser fordi de ikke er felles for alle lambdasystemene, men for helheten av presentasjonen er de med.
    
 3. ([Download Lambda](https://github.com/knowit/Dataplattform/blob/master/services/utils/downloadToBucket/download_to_bucket.py): Fra REST API til CVPartner er det også mulig å hente CV'er på to ulike språk (norsk/engelsk) og formater (pdf/docx).
