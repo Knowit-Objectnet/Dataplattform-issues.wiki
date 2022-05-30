@@ -34,7 +34,7 @@ Dette er en pub/sub-tjeneste som gjør at brukere at dataplattformen kan få bes
 skjemadefinisjoner av dataene ved hjelp av [Glue Crawlers](https://docs.aws.amazon.com/glue/latest/dg/crawler-running.html). Crawlerne for dataplattform er definert i [denne filen](https://github.com/knowit/Dataplattform/blob/develop/packages/cli/dataplattform/cli/commands/register_table.py)
 
 Når dataene er lastet inn i S3 er de i utgangspunktet klare for å brukes, men hittil er de jo bare tilgjengelige fra AWS SDK/API eller AWS consollet, som ikke gjøre at de kan brukes videre i tredjepartsapplikasjoner eller for generell datautforskining.
-Vi trenger noe for å eksponere dataene ut. [Her](API) er en oversikt over hvordan APIet er laget
+Vi trenger noe for å eksponere dataene ut. [Her](-API) er en oversikt over hvordan APIet er laget
 
 To prinsipper som har stått sentralt i utviklingen er [POLP - Principle of least privilege](https://en.wikipedia.org/wiki/Principle_of_least_privilege) og [RBAC - Role Based Access Control](https://docs.aws.amazon.com/cognito/latest/developerguide/role-based-access-control.html)
 ### POLP i dataplattform
