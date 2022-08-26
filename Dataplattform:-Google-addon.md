@@ -14,7 +14,7 @@ Installer den her: [Google workspace marketplace](https://workspace.google.com/m
 Addonen er satt til å automatisk trigge onsdag klokka 12-13. 
 
 ## Repo
-[Github repo](https://github.com/knowit/Dataplattform-GSuite-Addon) Google apps scriptet for addonen finner man i google driven til Dataplattform
+[Github repo](https://github.com/knowit/Dataplattform-GSuite-Addon). Google apps scriptet for addonen finner man i google driven til Dataplattform
 
 ## Endring av nøkler og api-gateways
 Google app script filen ligger i dataplattform driven, og den kan åpnes i google sitt app script UI. Alle kode endringer gjøres slik som beskrevet i repoet, mens endring av konfig gjøres i UI'et. Bare eier av filen har mulighet til å endre disse verdiene. Man finner disse verdiene i det gamle UI'et ved å velge Fil -> Prosjektegenskaper -> Skriptegenskaper
