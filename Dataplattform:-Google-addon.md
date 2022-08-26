@@ -11,8 +11,10 @@ Installer den her: [Google workspace marketplace](https://workspace.google.com/m
 7. Kjør crawler for å lage ny tabell, nye tabellen med mail test_test@knowit.no vil hete test_test_knowit_no_filnavn
 8. Endre rapporter til å bruke den nye tabellen 
 
+Addonen er satt til å automatisk trigge onsdag klokka 12-13. 
+
 ## Repo
-Github repoet: https://github.com/knowit/Dataplattform-GSuite-Addon
+[Github repo](https://github.com/knowit/Dataplattform-GSuite-Addon) Google apps scriptet for addonen finner man i google driven til Dataplattform
 
 ## Endring av nøkler og api-gateways
 Google app script filen ligger i dataplattform driven, og den kan åpnes i google sitt app script UI. Alle kode endringer gjøres slik som beskrevet i repoet, mens endring av konfig gjøres i UI'et. Bare eier av filen har mulighet til å endre disse verdiene. Man finner disse verdiene i det gamle UI'et ved å velge Fil -> Prosjektegenskaper -> Skriptegenskaper
