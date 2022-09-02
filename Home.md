@@ -16,7 +16,7 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 * [[Dataplattform: Tjenester og sammenhenger]]
 * [[Dataplattform: Arkitektur]]
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/5)
-* [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
+* [Backlog](https://github.com/knowit/Dataplattform-issues/projects/6)
 
 ## Offboarding
 Her er de aktiviteter som skal utføres før man er ferdig i DataPlattForm prosjektet og starter i nytt prosjekt [Offboarding](https://github.com/knowit/Dataplattform-issues/wiki/Felles:-Off-boarding-fra-Dataplattform-prosjekt).
