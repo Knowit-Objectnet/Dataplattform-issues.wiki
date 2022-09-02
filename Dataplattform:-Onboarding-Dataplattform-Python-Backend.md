@@ -18,7 +18,7 @@ Det kan være en fordel dersom man ikke har noe kunnskap om AWS at man bruker li
 ### Ting som må fikses av drift (#drift)
 * Sandbox: 
 Det er ønskelig at vi forsøker å ha dedikerte sandbox-miljøer for alle utviklerne for utforskning og testing. Etter man har fått en slik kan man følge 
-[Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox).
+[Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox). Når man slutter i dataplattform og går over i andre prosjekter blir sandboxen din slettet etter 30 dager passivitet. meld til drift om det er behov for å beholde den lenger.
 * SSO AWS: 
 Det ønskelig at utviklerne har SSO-tilgang til develop-miljøet (knowit-dataplattform-dev).
 SSO tilganger til prod-miljøet kan gis ved behov (knowit-dataplattform-produksjon).
