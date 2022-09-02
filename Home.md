@@ -15,7 +15,7 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 * [[Dataplattform: Quick start]]
 * [[Dataplattform: Tjenester og sammenhenger]]
 * [[Dataplattform: Arkitektur]]
-* [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
+* [Worklog](https://github.com/knowit/Dataplattform-issues/projects/5)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 
 ## Offboarding
