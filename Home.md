@@ -18,6 +18,8 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/3)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/4)
 
+## Offboarding
+Her er de aktiviteter som skal utføres før man er ferdig i DataPlattForm prosjektet og starter i nytt prosjekt [Offboarding](https://github.com/knowit/Dataplattform-issues/wiki/Felles:-Off-boarding-fra-Dataplattform-prosjekt).
 ### Miljøer
 Vi har to forskjellige miljøer.
 * Prod
