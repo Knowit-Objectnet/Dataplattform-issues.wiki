@@ -39,6 +39,7 @@ Her er det viktig at navnet er nøyaktig likt i alle tre parameterne for samme r
 
 ## Deploy
 Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må deployes. Dette gjøres via sls deploy. Deployments må gjøres i følgende rekkefølge:
+
 * services/infrastructure/kms
 * services/infrastructure/glue
 * services/infrastructure/events
@@ -48,6 +49,8 @@ Nå skal alt være oppe unntatt selve deploymentsene. Det er fire ting som må d
 * services/ingestion/DORA *
 * services/infrastructure/quicksight
 * services/infrastructure/cloudtrail
+
+PS: Etter å ha deployet KMS må Quicksight få tilgang til nøkler for kunne dekryptere data. Dette gjøres ved å legge til en policy med denne tilgangen til `aws-quicksight-service-role-v0` rollen. Gå inn på IAM --> velg `aws-quicksight-service-role-v0` --> Add permission + Create inline policy --> Service: KMS, Action: decrypt, Resources: arn verdien til nøkkelen. 
 
 For at quicksight-modulen skal lages må det kjøres en del kommandoer. For å forenkle dette for øyeblikket så er det laget en konfigurasjonslambda. Dette betyr at første gang man deployer DORA, må man kjøre kommandoen `sls invoke -f configuration` fra dora.
 
