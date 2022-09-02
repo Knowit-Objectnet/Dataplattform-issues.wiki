@@ -8,6 +8,8 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
   * En web-applikasjon som samler inn ansattes svar på en kompetansekartlegging. CDK er brukt for backend og React for frontend. Web-applikasjonen er tilbudt mange av Objectnet sine søsterselskaper, slik at de også kan kartlegge egen kompetanse.
 - DORA 
   * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
+- Teknologitradar app
+  * En visualisering av av teknologi trender og Objectnet.fagledelses vurdering av disse verktøy, metoder ol. [Teknologiradar](https://teknologiradar-objectnet.knowit.no/index.html)
 
 
 ## Onboarding rekkefølge for Dataplattform Python Backend
