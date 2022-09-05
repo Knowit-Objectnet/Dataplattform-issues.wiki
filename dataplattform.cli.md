@@ -23,5 +23,6 @@ En pakke for samling av alle kommandolinjeverktøy
 - `services (optional)`: En liste av mapper hvor det skal søkes etter tjenester som skal deployes. Default: `.`
 - `remove (optional)`: Hvis dette flagget er oppgitt vil alle de oppgitte tjenestene un-deployes fra aws i stedet for å deployes.
 - `parallel (optional)`: Hvis dette flagget er oppgitt vil tjenestene deployes/un-deployes fra aws parallelt dersom mulig. Obs, ved tvungen avslutning av scriptet kan det ligge en .txt fil i tjenesten som var i ferd med å deployes/undeployes ved avslutningen. Denne kan bare slettes.
+- `ignore (optional)`: En liste av services som ikke skal deployes (ignoreres). Default: ``
 
 
