@@ -61,6 +61,16 @@ og håper på det beste. Om det ikke går prøver du igjen.
 
 Når deployment-scriptet omsider er ferdig har du en nesten-fullverdig kopi av Dataplattform i din egen sandbox. Ikke dårlig!
 
+Det er i tillegg mulig å deploye spesifikke tjenester ved bruk av `-s`. For å deploye kun `quicksight` og `kms` ville man kjørt
+```console
+dataplattform deploy -s services/infrastructure/quicksight services/infrastructure/kms
+``` 
+
+Hvis man ønsker å ignore noen services kan man gjøre det ved bruk av `-i`. For å deploye alle services unntatt `quicksight` og `kms` ville man kjørt
+```console
+dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/kms
+``` 
+
 ## Database og testdata
 For å legge inn tabeller i databasen må du manuelt registrere de i sandboxen din. Her er et eksempel for _ubw_customer_per_resource_:
 ```console
