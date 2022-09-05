@@ -66,7 +66,7 @@ Det er i tillegg mulig å deploye spesifikke tjenester ved bruk av `-s`. For å 
 dataplattform deploy -s services/infrastructure/quicksight services/infrastructure/kms
 ``` 
 
-Hvis man ønsker å ignore noen services kan man gjøre det ved bruk av `-i`. For å deploye alle services unntatt `quicksight` og `kms` ville man kjørt
+Hvis man ønsker å ignorere noen services kan man gjøre det ved bruk av `-i`. For å deploye alle services unntatt `quicksight` og `kms` ville man kjørt
 ```console
 dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/kms
 ``` 
