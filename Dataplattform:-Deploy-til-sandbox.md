@@ -79,6 +79,12 @@ For `dataplattform deploy` kommandoen brukes `-i` argumentet til å oppgi spesif
  
 Grunnen til at vi gjør det på denne måten er for å unngå å deploye unødvendig mye til sandbox. Alle ingestorene ligger i tjenestemappen `services/ingestion`, så vi har valgt å la denne utebli siden det som oftest ikke er nødvendig å deploye alle ingestorer til en sandbox. Det er heller ikke nødvendig å deploye tjenestene Quicksight og Dora til sandbox, så vi har valgt å ignorere disse.
 
+
+## Feilsøking ved feil
+
+Dersom `dataplattform deploy` kommandoen feiler uten å gi deg en fornuftig feilmelding, et tips er å gå inn på **CloudFormation** konsollet i AWS. Finn stacken som er forsøkt deployet, ofte ligger den under *Failed* eller *Deleted*. Når du finner den, trykk deg inn på den og åpne *Events* fanen. Ofte finner man bedre forklaringer på problemet her.
+
+
 ## Deploy en ingestor
 
 Dersom du skal videreutvikle en ingestor, f. eks. cv-partner ingestoren, så må denne deployes etter at kommandoen over har kjørt ferdig. I tillegg må du se i [Dataplattform: Parametre i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Parametre-i-AWS) om ingestoren krever at du setter inn parametre manuelt før ingestoren deployes.
