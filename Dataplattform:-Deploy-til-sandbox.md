@@ -22,7 +22,13 @@ brew install yarn
 
 **NB**: Bruker skal opprettes i din egen sandbox!
 
-Opprett en bruker i IAM med _programmatic access_ og AdministratorAccess _i sandboxen din_ og konfigurer AWS-kommandolinjeverktøyet til å bruke credentials for denne brukeren. Programmatic access hukes av i det første steget av brukeropprettelsesprosessen, mens AdministratorAccess kan legges til i _permissions_-steget under _Attach existing policies directly_-fanen. En bruker med AdministratorAccess er som regel ikke å anbefale siden den ikke følger prinsippet [granting of least privilege](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege), men for denne guiden er det OK. 
+* Åpne konsollet til sandboxen din i AWS og gå inn på **IAM** -> **Users** og trykk på **Add users**. 
+* Gi brukeren navnet `dev-deploy-bot` og huk av for *Access key - Programmatic access*. Trykk på **Next**.
+* Trykk på *Attach existing policies directly*, og huk av *AdministratorAccess*.
+* Trykk **Next** og **Create user** til du er ferdig, og lagre *Access key ID* og *Secret access key*
+* Konfigurer AWS-kommandolinjeverktøyet til å bruke credentials som du fikk i steget over.
+
+En bruker med AdministratorAccess er som regel ikke å anbefale siden den ikke følger prinsippet [granting of least privilege](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html#grant-least-privilege), men for denne guiden er det OK. 
 
 Har du ikke opprettet en bruker før i IAM kan du lese om dette [her](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console), og du kan finne ut hvordan du konfigurerer kommandolinjeverktøyet [her](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html#cli-configure-quickstart-config). Når du konfigurerer kommandolinjeverktøyet er det viktig at du velger `eu-central-1` som `region`. 
 
@@ -47,29 +53,45 @@ Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med 
 
 I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du kjørte i forrige seksjon gå fra status _Pending validation_ til _Issued_. Dette kan du sjekke selv i sandbox-kontoen din i AWS-konsollen under tjenesten _Certificate Manager_. **NB: Sertifikatet opprettes i regionen _us-east-1_, så husk å velge riktig region når du sjekker statusen til sertifikatet**. Når sertifikatet har endret status til _Issued_ kan du gå videre til neste seksjon. 
 
+
+
+
+
+
 # Deploy tjenestene
+
+## Konfigurer bøttenavn
+
 Før du kan deploye tjenestene må du opprette en fil som heter `config.yml` i mappen `services/infrastructure/deploymentBucket`. Innholdet i denne filen skal se slik ut
 ```yaml
 bucketName: globalt-unikt-bøttenavn
 ```
 der du erstatter `globalt-unikt-bøttenavn` med et bøttenavn som ikke finnes i AWS fra før, ettersom [bøttenavn må være globalt unike](https://docs.aws.amazon.com/AmazonS3/latest/userguide/bucketnamingrules.html) (egentlig må bøttenavnet være unikt innenfor en partisjon, men jeg er ikke i det pedantiske hjørnet i dag.)
-Når det er gjort kjører du kommandoen
-```console
-dataplattform deploy
-``` 
-og håper på det beste. Om det ikke går prøver du igjen. 
 
-Når deployment-scriptet omsider er ferdig har du en nesten-fullverdig kopi av Dataplattform i din egen sandbox. Ikke dårlig!
+## Deploy tjenester
 
-Det er i tillegg mulig å deploye spesifikke tjenester ved bruk av `-s`. For å deploye kun `quicksight` og `kms` ville man kjørt
+Kjør kommandoen under. Dette kan ta en stund, så la den stå å kjøre og sjekk innom av og til for å se at den ikke har feilet.
 ```console
-dataplattform deploy -s services/infrastructure/quicksight services/infrastructure/kms
+dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/dora-glue -s serivces/infrastructure services/utils services/api
 ``` 
 
-Hvis man ønsker å ignorere noen services kan man gjøre det ved bruk av `-i`. For å deploye alle services unntatt `quicksight` og `kms` ville man kjørt
+For `dataplattform deploy` kommandoen brukes `-i` argumentet til å oppgi spesifikke tjenester som skal ignoreres. `-s` Kommandoen brukes til å oppgi hvilke tjenestemapper som skal deployes. Du kan lese mer om denne kommandoen i [dataplattform.cli dokumentasjonen](https://github.com/knowit/Dataplattform-issues/wiki/dataplattform.cli)
+ 
+Grunnen til at vi gjør det på denne måten er for å unngå å deploye unødvendig mye til sandbox. Alle ingestorene ligger i tjenestemappen `services/ingestion`, så vi har valgt å la denne utebli siden det som oftest ikke er nødvendig å deploye alle ingestorer til en sandbox. Det er heller ikke nødvendig å deploye tjenestene Quicksight og Dora til sandbox, så vi har valgt å ignorere disse.
+
+## Deploy en ingestor
+
+Dersom du skal videreutvikle en ingestor, f. eks. cv-partner ingestoren, så må denne deployes etter at kommandoen over har kjørt ferdig. I tillegg må du se i [Dataplattform: Parametre i AWS](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Parametre-i-AWS) om ingestoren krever at du setter inn parametre manuelt før ingestoren deployes.
+
+Når alt er klart kjører du følgende kommando
+
 ```console
-dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/kms
-``` 
+dataplattform deploy -s services/ingestion/{INGESTOR}
+```
+
+
+
+
 
 ## Database og testdata
 For å legge inn tabeller i databasen må du manuelt registrere de i sandboxen din. Her er et eksempel for _ubw_customer_per_resource_:
