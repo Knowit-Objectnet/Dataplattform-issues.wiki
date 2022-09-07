@@ -40,6 +40,21 @@ dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform
 der du erstatter `mittbrukernavn` med ditt brukernavn. I bakgrunnen setter kommandoen opp en _Hosted Zone_, et SSL-sertifikat og noen parametre i _Parameter Store_. I tillegg opprettes en tekstfil, `my_name_servers.txt`, som skal benyttes i neste seksjon. 
 Dette scriptet oppretter noen AWS-ressurser i bakgrunnen som deploy-scriptet avhenger av. 
 
+
+## Dersom prepare-sandbox feiler
+
+Dersom kommandoen over ikke virker, så kan stegene også utføres manuelt:
+
+1. Velg et domenenavn på formatet {BRUKERNAVN}.new-dev.dataplattform.knowit.no
+2. Åpne AWS konsollet og gå inn på Certificate Manager. Velg **Request certificate**, trykk **Next**, og fyll inn domenenavnet fra steg 1. Trykk **Request**.
+3. Åpne Route 53 i AWS og gå inn på *Hosted zones*. Opprett en ny public hosted zone med domenenavnet fra steg 1.
+4. Opprett en fil i rotmappa til Dataplattform prosjektet med navn `my_name_servers.txt`
+5. Åpne detaljene for hosted zone som du opprettet i steg 3. Trykk **Hosted zone details**, kopier linjene under *Name servers* og lim de inn i `my_name_servers.txt`
+6. Åpne Systems Manager og gå inn på *Parameter Store*.
+7. Opprett en parameter med navn `/dev/routes/domain_name` og verdi lik domenenavnet fra steg 1.
+8. Opprett en parameter med navn `/dev/USEA1/sslIdentifier` og verdi lik ARN til sertifikatet du opprettet i steg 2.
+
+
 # Konfigurere DNS-peker til sandbox
 Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med å logge inn i dev-kontoen gjennom SSO. Inne i AWS-konsollen gjør du følgende:
 1. Gå inn i _Route53_.
