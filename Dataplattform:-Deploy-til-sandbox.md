@@ -52,7 +52,7 @@ Dersom kommandoen over ikke virker, så kan stegene også utføres manuelt:
 5. Åpne detaljene for hosted zone som du opprettet i steg 3. Trykk **Hosted zone details**, kopier linjene under *Name servers* og lim de inn i `my_name_servers.txt`
 6. Åpne Systems Manager og gå inn på *Parameter Store*.
 7. Opprett en parameter med navn `/dev/routes/domain_name` og verdi lik domenenavnet fra steg 1.
-8. Opprett en parameter med navn `/dev/USEA1/sslIdentifier` og verdi lik ARN til sertifikatet du opprettet i steg 2.
+8. Opprett en parameter med navn `/dev/USEA1/sslIdentifier` og verdi lik ARN til sertifikatet du opprettet i steg 2. Denne parameteren må settes i både eu-central-1 og us-east-1 regionen.
 
 
 # Konfigurere DNS-peker til sandbox
@@ -87,7 +87,7 @@ der du erstatter `globalt-unikt-bøttenavn` med et bøttenavn som ikke finnes i 
 
 Kjør kommandoen under. Dette kan ta en stund, så la den stå å kjøre og sjekk innom av og til for å se at den ikke har feilet.
 ```console
-dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/dora-glue -s serivces/infrastructure services/utils services/api
+dataplattform deploy -i services/infrastructure/quicksight services/infrastructure/dora-glue -s services/infrastructure services/utils services/api
 ``` 
 
 For `dataplattform deploy` kommandoen brukes `-i` argumentet til å oppgi spesifikke tjenester som skal ignoreres. `-s` Kommandoen brukes til å oppgi hvilke tjenestemapper som skal deployes. Du kan lese mer om denne kommandoen i [dataplattform.cli dokumentasjonen](https://github.com/knowit/Dataplattform-issues/wiki/dataplattform.cli)
