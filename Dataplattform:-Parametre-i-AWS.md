@@ -9,6 +9,11 @@ Parametere kan konfigureres manuelt i AWS Systems Manager konsollen, eller så k
 
 ## Parametere
 
+### KMS
+
+#### `/{STAGE}/kms/key-id`
+Id til KMS-nøkkelen som brukes til kryptering. Denne må opprettes manuelt.
+
 ### API
 
 #### `/{STAGE}/routes/domainname`
