@@ -74,7 +74,10 @@ I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du k
 
 Flere av tjenestene bruker en KMS-nøkkel for kryptering av data. Av sikkerhetsmessige årsaker må denne nøkkelen opprettes manuelt.
 
-1. Kjør kommandoen `dataplattform generate-key-policy -r Level4GlueRole dev-athena-Athena-Setup-role dev-dora-ingest-role`. Dette vil opprette en fil kalt `my_key_policy.json`
+1. Kjør kommandoen under. Dette vil opprette en fil kalt `my_key_policy.json` 
+```console
+dataplattform generate-key-policy -r Level4GlueRole dev-athena-Athena-Setup-role dev-dora-ingest-role
+```
 2. I AWS konsollet går du inn på **Key Management Service** og trykker **Create key**
 3. Nøkkelen skal være symmetrisk, av type KMS, og single-region. Trykk **Next**
 4. Alias skal være _KMSBucketKey_. Trykk **Next**
