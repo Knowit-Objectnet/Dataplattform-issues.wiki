@@ -51,7 +51,7 @@ Dersom kommandoen over ikke virker, så kan stegene også utføres manuelt:
 4. Opprett en fil i rotmappa til Dataplattform prosjektet med navn `my_name_servers.txt`
 5. Åpne detaljene for hosted zone som du opprettet i steg 3. Trykk **Hosted zone details**, kopier linjene under *Name servers* og lim de inn i `my_name_servers.txt`
 6. Åpne Systems Manager og gå inn på *Parameter Store*.
-7. Opprett en parameter med navn `/dev/routes/domain_name` og verdi lik domenenavnet fra steg 1.
+7. Opprett en parameter med navn `/dev/routes/domain_name` og verdi lik domenenavnet fra steg 1. Husk at denne parameteren må settes i eu-central-1 regionen.
 8. Opprett en parameter med navn `/dev/USEA1/sslIdentifier` og verdi lik ARN til sertifikatet du opprettet i steg 2. Denne parameteren må settes i både eu-central-1 og us-east-1 regionen.
 
 
