@@ -64,7 +64,8 @@ Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med 
 5. I _Record_ name-feltet skriver du `mittbrukernavn` som definert tidligere.
 6. Velg _NS_ som _Record type_.
 7. I _Value_-feltet limer du inn verdiene fra `my_name_servers.txt`.
-8. Trykk på `Create records`. 
+8. Trykk på `Create records`.
+9. Gå inn i 'Certificate Manager' under din sandbox. Pass på at region us-east-1 er valgt. Klikk på hamburger menyen til venstre og velg List Certificates. og klikk på ditt sertifikat. Trykk 'Create records in Route 53'.
 
 I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du kjørte i forrige seksjon gå fra status _Pending validation_ til _Issued_. Dette kan du sjekke selv i sandbox-kontoen din i AWS-konsollen under tjenesten _Certificate Manager_. **NB: Sertifikatet opprettes i regionen _us-east-1_, så husk å velge riktig region når du sjekker statusen til sertifikatet**. Når sertifikatet har endret status til _Issued_ kan du gå videre til neste seksjon. 
 
