@@ -6,7 +6,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 - En fungerende terminal.
     - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
     - Husk at alle verktøyene som du installerer under må installeres i din valgte WSL-distro.
-    - Under Windows, så er det mulig at du må installere lzma manuelt før du prøver å bruke pyenv. Det gjøres fra et WSL shell med: `sudo apt-get install liblzma-dev` før du begynner å installere `pyenv`.
+    - Under Windows, så er det mulig at du må installere lzma manuelt før du prøver å bruke pyenv. Det gjøres fra et WSL shell med: `sudo apt-get install liblzma-dev` og `sudo apt-get install lzma` før du begynner å installere `pyenv`.
 
 
 - [pyenv](https://github.com/pyenv/pyenv#installation)
