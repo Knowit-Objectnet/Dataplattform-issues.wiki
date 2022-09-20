@@ -41,10 +41,15 @@ For å få en best mulig opplevelse som utvikler på dataplattform, er det vikti
 
 5. Oppgrader `pip`: `pip install --upgrade pip`.
 
-6. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
+6a. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
 ```console
 pip install -e packages/api packages/cli packages/common packages/query packages/testing
 ```
+6b. Dersom denne installasjonen feiler må du sannsynligvis installere cargo ved å kjøre 
+```console
+curl https://sh.rustup.rs -sSf | sh
+```
+Når denne er ferdig kan du gjøre steg 6a på nytt.
 
 7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
 
