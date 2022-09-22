@@ -18,10 +18,10 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 - [nvm](https://github.com/nvm-sh/nvm)
     - Du kommer til å trenge `node` og `npm`. Den enkleste måten å håndtere `node`- og `npm`-installasjoner er gjennom `nvm`. 
     - Når du har installert `nvm` kan du installere en vilkårlig `node`-versjon `X` ved å kjøre `nvm install X`, og du kan bruke versjonen med kommandoen `nvm use X`. 
-    - Du skal installere versjon 12. Kjør kommandoen `nvm install 12 && nvm use 12`. 
+    - Du skal installere versjon 12. Kjør kommandoen `nvm install 16 && nvm use 16`. 
 
 - [serverless](https://serverless.com/framework/docs/getting-started#install-via-npm)
-    - Installeres ved å kjøre kommandoen `npm install -g serverless@2.49.0`.
+    - Installeres ved å kjøre kommandoen `npm install -g serverless@3.22.0`.
 - [aws-cli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
     - AWS sitt CLI må være installert for at Serverless skal kunne deploye til AWS.
 
