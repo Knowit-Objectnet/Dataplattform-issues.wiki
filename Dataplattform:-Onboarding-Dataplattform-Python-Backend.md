@@ -21,7 +21,7 @@ Det er ønskelig at vi forsøker å ha dedikerte sandbox-miljøer for alle utvik
 [Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox). 
 Når man slutter i dataplattform og går over i andre prosjekter blir sandboxen din slettet etter 30 dager passivitet. Meld til drift om det er behov for å beholde den lenger.
 * SSO AWS: 
-Det ønskelig at utviklerne har SSO-tilgang til develop-miljøet (knowit-dataplattform-dev).
+Det er ønskelig at utviklerne har SSO-tilgang til develop-miljøet (knowit-dataplattform-dev).
 SSO tilganger til prod-miljøet kan gis ved behov (knowit-dataplattform-produksjon).
 
  ### Ting man kan fikse selv
