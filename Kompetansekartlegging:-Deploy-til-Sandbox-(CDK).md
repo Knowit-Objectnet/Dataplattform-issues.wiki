@@ -36,7 +36,7 @@ Dersom man ikke har lyst til å kjøre scriptet, må man kjøre `npm install` i 
 AZURE er metadatalenken til AzureAD for føderert innlogging. \
     ii. EXCEL parameteret skrur på excel-apiet, som krever at man har Docker installert og kjørende på PC-en
 
-ENV er navnet på sandboksmiljøet. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi.
+ENV er navnet på sandboksmiljøet. Vi støtter kun små bokstaver, tall og bindestrek. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi.
 Tom cdk.context.json fil:
 
 For sandbox:
