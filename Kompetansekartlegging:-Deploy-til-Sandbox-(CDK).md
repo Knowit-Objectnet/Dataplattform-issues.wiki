@@ -31,8 +31,8 @@ Dersom man ikke har lyst til å kjøre scriptet, må man kjøre `npm install` i 
 1. Gjør `export AWS_PROFILE={profilnavn}` for å velge korrekt AWS konto
 1. Kjør `cd cdk` for å bytte til Backend-mappen
 1. Kjør `cdk bootstrap` første gangen man deployer, for å installere CDK Toolkit på AWS kontoen.
-1. Lag en fil kalt cdk.context.json, og legg til et felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. Legg også til ENV \
-GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google. \
+1. Lag en fil kalt cdk.context.json, og legg til et felt ENV \
+    a. Dersom man skal deploye til PROD eller DEV så må man legge til felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. Legg også til GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google. \
 AZURE er metadatalenken til AzureAD for føderert innlogging. \
 ENV er navnet på sandboksmiljøet. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi.
 Tom cdk.context.json fil:
