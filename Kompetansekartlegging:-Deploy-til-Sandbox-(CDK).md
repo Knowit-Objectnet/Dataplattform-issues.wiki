@@ -38,6 +38,7 @@ AZURE er metadatalenken til AzureAD for føderert innlogging. \
 
 ENV er navnet på sandboksmiljøet. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi.
 Tom cdk.context.json fil:
+
 For sandbox:
 ```
 {
