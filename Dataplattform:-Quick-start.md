@@ -12,7 +12,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 - [pyenv](https://github.com/pyenv/pyenv#installation)
     - `pyenv` lar deg håndtere flere Python-versjoner på samme system på en svært enkel måte. 
     - Når `pyenv` er installert riktig skal kommandoen ```pyenv --version``` gi en output som `pyenv 2.2.0-5-g54889eb8` eller lignende. 
-    - Installer `Python 3.7.12` ved å kjøre kommandoen `pyenv install 3.7.12`. 
+    - Installer `Python 3.9.12` ved å kjøre kommandoen `pyenv install 3.9.12`. 
 
 
 - [nvm](https://github.com/nvm-sh/nvm)
