@@ -34,7 +34,7 @@ Dev er på en AWS-account, mens Prod er på en account der ikke alle utviklerne 
 * [Dataplattform](https://github.com/knowit/Dataplattform)
 * [Dataplattform-GSuite-Addon](https://github.com/knowit/Dataplattform-GSuite-Addon)
 * [Knowit Folk](https://github.com/knowit/folk-webapp)
-* [Kompetansekartlegging](https://github.com/knowit/kompetansekartlegging)
+* [Kompetansekartlegging Google Sheet](https://github.com/knowit/kompetansekartlegging)
 * [Kompetansekartlegging App](https://github.com/knowit/kompetansekartlegging-app)
 * [Teknologiradar](https://github.com/knowit/teknologiradar)
 
