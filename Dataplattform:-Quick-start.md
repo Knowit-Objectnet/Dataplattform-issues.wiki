@@ -43,11 +43,11 @@ For å få en best mulig opplevelse som utvikler på dataplattform, er det vikti
 
 5. Oppgrader `pip`: `pip install --upgrade pip`.
 
-6a. Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
+6. (a) Installer de felles pakkene som Dataplattform benytter seg av ved å kjøre 
 ```console
 pip install -e packages/api packages/cli packages/common packages/query packages/testing
 ```
-6b. Dersom denne installasjonen feiler må du sannsynligvis installere cargo ved å kjøre 
+6. (b) Dersom denne installasjonen feiler må du sannsynligvis installere cargo ved å kjøre 
 ```console
 curl https://sh.rustup.rs -sSf | sh
 ```
