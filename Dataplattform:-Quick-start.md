@@ -5,6 +5,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 
 - En fungerende terminal.
     - Bruker du Windows må du installere [WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
+    - Bruker du Mac OS må du installere Xcode (fra App Store).
     - Husk at alle verktøyene som du installerer under må installeres i din valgte WSL-distro.
     - Under Windows, så er det mulig at du må installere lzma manuelt før du prøver å bruke pyenv. Det gjøres fra et WSL shell med: `sudo apt-get install liblzma-dev` og `sudo apt-get install lzma` før du begynner å installere `pyenv`.
 
@@ -33,9 +34,9 @@ For å få en best mulig opplevelse som utvikler på dataplattform, er det vikti
 
 1. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. 
 
-2. I rotmappa kjører du kommandoen `pyenv local 3.7.12` for å be `pyenv` bruke `Python 3.7.12` i prosjektet. 
+2. I rotmappa kjører du kommandoen `pyenv local 3.9.12` for å be `pyenv` bruke `Python 3.9.12` i prosjektet. 
 
-3. Opprett et virtuelt miljø i rotmappa i prosjektet med `venv`: `python -m venv env`. 
+3. Opprett et virtuelt miljø i rotmappa i prosjektet med `venv`: `python -m venv env`. (På Mac kan det være nødvendig å kjøre `$(pyenv which python) -m venv env` i stedet, for å få riktig python-versjon.)
 
 4. Aktiver det virtuelle miljøet: `source env/bin/activate`. Når det virtuelle miljøet er aktivt vil du se `(env)` til venstre i terminalen din. Du kan også konfigurere IDEen eller editoren din til å bruke dette virtuelle miljøet for å få kodefullføring og lignende. 
 
@@ -53,9 +54,11 @@ Når denne er ferdig kan du gjøre steg 6a på nytt.
 
 7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
 
-8. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. Dersom du under utvikling har lagt til flere pakker i requirement.txt så må du kjøre `tox -r` for å gjenskape det virtuelle testmiljøet med de nye pakkene.
+8. Konfigurer aws console om du ikke har gjort det, se nedenfor.
 
-9. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
+9. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. Dersom du under utvikling har lagt til flere pakker i requirement.txt så må du kjøre `tox -r` for å gjenskape det virtuelle testmiljøet med de nye pakkene.
+
+10. **(Optional)** Når en pull request åpnes, lintes koden som er endret. Dersom du bruker VSCode kan du konfigurere editoren din til å bruke den samme lintingen. For å gjøre dette må du ha følgende innstillinger satt, enten på bruker- eller workspace-nivå:
 ```json
 {
     "python.linting.enabled": true,
