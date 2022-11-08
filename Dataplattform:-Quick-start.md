@@ -55,7 +55,7 @@ Når denne er ferdig kan du gjøre steg 6a på nytt.
 
 7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
 
-8. Konfigurer aws console om du ikke har gjort det, se nedenfor.
+8. Konfigurer aws cli om du ikke har gjort det, se nedenfor.
 
 9. Kjør kommandoen `dataplattform test` i rotmappa til prosjektet for å verifisere at alt har blitt satt opp riktig. Ta deg en kopp kaffe eller te (eller noe annet du har lyst på!) og kom tilbake om 15 minutter. Dersom testene kjørte fint er alt satt opp riktig. Om du ønsker å teste enkelttjenester kan du kjøre `tox` inni en mappe der det ligger en `tox.ini`-fil. Dersom du under utvikling har lagt til flere pakker i requirement.txt så må du kjøre `tox -r` for å gjenskape det virtuelle testmiljøet med de nye pakkene.
 
