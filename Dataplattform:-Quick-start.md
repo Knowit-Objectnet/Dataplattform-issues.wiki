@@ -33,7 +33,7 @@ Det første du må gjøre er å sørge for at du har korrekt programvare lastet 
 ## Konfigurer utviklingsmiljø
 For å få en best mulig opplevelse som utvikler på dataplattform, er det viktig at utviklingsmiljøet er satt opp korrekt. Disse stegene vil sørge for at du følger best practices og at du har alt du trenger for å teste koden din. 
 
-1. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. 
+1. Klon repoet ved å kjøre kommandoen `git clone git@github.com:knowit/Dataplattform.git`. Om det ikke fungerer kan det hende at du mangler en SSH-nøkkel for GitHub-brukeren din. Her må du passe på å bruke main-branchen fremover, ettersom develop er utdatert. 
 
 2. I rotmappa kjører du kommandoen `pyenv local 3.9.12` for å be `pyenv` bruke `Python 3.9.12` i prosjektet. 
 
