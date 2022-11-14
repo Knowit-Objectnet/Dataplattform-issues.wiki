@@ -78,6 +78,7 @@ aws configure
 der du velger `eu-central-1` som region og `json` som output. 
 
 ## Deploy din første lambda
+(Dette kan du ikke gjøre før du har satt opp sandbox-en, ser det ut som; neste avsnitt)
 1. Fra rotmappa til prosjektet navigerer du deg til `templates/lambda` i terminalen. 
 2. Kjør kommandoen `npm install`. Denne kommandoen installerer bl.a. plugins til Serverless. 
 3. Kjør kommandoen `sls deploy`.
