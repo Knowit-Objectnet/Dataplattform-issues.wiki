@@ -12,6 +12,7 @@ Før du begynner trenger du å ha installert `Docker` og ha dette kjørende i ba
 ```console
 brew install --cask docker
 ```
+(Ovenstående er ikke nok på Mac.  Jeg tror denne installerer Docker i /Applications evt i en eller annen startup folder slik at du må logge ut eller logge inn.  Jeg endte opp med å laste ned en .dmg fra docker.com og kjøre denne.  Du må få en Docker bruker fra #drift også.)
 
 I tillegg trenger du å installere `Yarn`. Eksempel på installering i macOS:
 ```console
