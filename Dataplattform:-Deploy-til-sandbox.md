@@ -82,7 +82,7 @@ dataplattform generate-key-policy -r Level4GlueRole dev-athena-Athena-Setup-role
 2. I AWS konsollet går du inn på **Key Management Service** og trykker **Create key**
 3. Nøkkelen skal være symmetrisk, av type KMS, og single-region. Trykk **Next**
 4. Alias skal være _KMSBucketKey_. Trykk **Next**
-5. Trykk **Next** helt til du kommer til Preview-steget.
+5. Trykk **Next** helt til du kommer til Review-steget.
 6. I feltet _Key policy_ fyller du inn innholdet i filen `my_key_policy.json`. Trykk **Finish**.
 7. Kopiér nøkkel ID til nøkkelen du nettopp lagde.
 8. Gå inn på **Systems Manager**, og deretter trykk på **Parameter Store**.
