@@ -48,7 +48,7 @@ Dersom kommandoen over ikke virker, så kan stegene også utføres manuelt:
 
 1. Velg et domenenavn på formatet {BRUKERNAVN}.new-dev.dataplattform.knowit.no
 2. Åpne AWS konsollet og gå inn på Certificate Manager. Sett region til å være `us-east-1`. Velg **Request certificate**, trykk **Next**, og fyll inn domenenavnet fra steg 1. Trykk **Request**.  Ta vare på IDen til det nye sertifikatet.
-3. Åpne Route 53 i AWS og gå inn på *Hosted zones*. Opprett en ny public hosted zone med navnet `new-dev.dataplattform.knowit.no` (altså uten brukernavnet) (DISPUTED!).
+3. Åpne Route 53 i AWS og gå inn på *Hosted zones*. Opprett en ny public hosted zone med navnet `new-dev.dataplattform.knowit.no` (altså uten brukernavnet) (UENIGHET OM DETTE!).
 4. Opprett en fil i rotmappa til Dataplattform prosjektet med navn `my_name_servers.txt`
 5. Åpne detaljene for hosted zone som du opprettet i steg 3. Trykk **Hosted zone details**, kopier linjene under *Name servers* og lim de inn i `my_name_servers.txt`
 6. Åpne Systems Manager og gå inn på *Parameter Store*.
