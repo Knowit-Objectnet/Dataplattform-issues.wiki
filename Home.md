@@ -10,6 +10,8 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
   * En AWS implementasjon av [Four Keys Metrics](https://github.com/GoogleCloudPlatform/fourkeys) for at team kan måle seg selv
 - Teknologitradar app
   * En visualisering av av teknologi trender og Objectnet.fagledelses vurdering av disse verktøy, metoder ol. [Teknologiradar](https://teknologiradar-objectnet.knowit.no/index.html)
+- OKR-tracker
+  * Et GCP implementert prosjekt med master hos Oslo Kommune hvor vi har lastet ned en kopi. [okr.knowit.no]
 
 
 ## Onboarding rekkefølge for Dataplattform Python Backend
