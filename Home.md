@@ -20,7 +20,7 @@ I forbindelse med onboarding bør man velge ut en av enten dataplattform eller e
 * [[Dataplattform: Quick start]]
 * [[Dataplattform: Tjenester og sammenhenger]]
 * [[Dataplattform: Arkitektur]]
-* [Folk.knowit.no:(https://github.com/knowit/Dataplattform-issues/wiki/Folk-webapp:-Authorization-to-Dev-Environment)]
+* [Folk.knowit.no](https://github.com/knowit/Dataplattform-issues/wiki/Folk-webapp:-Authorization-to-Dev-Environment)
 * [Worklog](https://github.com/knowit/Dataplattform-issues/projects/5)
 * [Backlog](https://github.com/knowit/Dataplattform-issues/projects/6)
 
