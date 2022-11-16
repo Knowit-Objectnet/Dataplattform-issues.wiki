@@ -15,6 +15,7 @@ Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-
 
 
 ## Onboarding rekkefølge for Dataplattform Python Backend
+I forbindelse med onboarding bør man velge ut en av enten dataplattform eller en av appene som start for onboarding. Man trenger ikke både dataplattform og en eller flere apper for å kjøre i sandboks.
 * [[Dataplattform: Onboarding Dataplattform Python Backend]]
 * [[Dataplattform: Quick start]]
 * [[Dataplattform: Tjenester og sammenhenger]]
