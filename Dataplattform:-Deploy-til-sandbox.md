@@ -6,7 +6,7 @@ Følger du denne guiden vil det være mulig å sette opp en SNS-topic som sender
 
 
 # Forutsetninger
-Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt(Begge deler kan du be om ved å posten en melding #drift på slack.), samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Quick-start). I tillegg har du din egen kopi av `develop`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet.  HER ER DET EN FEIL.  DU MÅ VÆRE PÅ MAIN.
+Forutsetningene for å følge denne guiden er at du har fått tilgang til din egen AWS-sandbox og dev-miljøet vårt(Begge deler kan du be om ved å posten en melding #drift på slack.), samt at du har satt opp utviklingsverktøyene som beskrevet i [quick starten](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Quick-start). I tillegg har du din egen kopi av `main`-branchen lokalt. Alle kommandoene som er nevnt her kjøres fra rotmappa i prosjektet.
 
 Før du begynner trenger du å ha installert `Docker` og ha dette kjørende i bakgrunnen. Eksempel på installering i macOS:
 ```console
