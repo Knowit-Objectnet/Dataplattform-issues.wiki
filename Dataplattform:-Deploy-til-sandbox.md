@@ -57,7 +57,7 @@ Dersom kommandoen over ikke virker, så kan stegene også utføres manuelt:
 
 
 # Konfigurere DNS-peker til sandbox
-Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med å logge ut av sandboxen din og inn på `knowit-dataplattform-dev`. Inne i AWS-konsollen gjør du følgende:
+Du må nå konfigurere en DNS-peker fra dev-miljøet til din sandbox. Start med å gå inn på AWS-kontoen `knowit-dataplattform-dev` inne på kion.awsapps.com/start#/. Inne i AWS-konsollen gjør du følgende:
 1. Gå inn i _Route53_.
 2. Gå inn i _Hosted zones_.
 3. Trykk deg inn på _Hosted zone_ som har domenenavn `new-dev.dataplattform.knowit.no`.
