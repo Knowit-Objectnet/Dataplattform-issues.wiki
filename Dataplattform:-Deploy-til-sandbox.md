@@ -117,6 +117,7 @@ Grunnen til at vi gjør det på denne måten er for å unngå å deploye unødve
 
 Dersom `dataplattform deploy` kommandoen feiler uten å gi deg en fornuftig feilmelding, et tips er å gå inn på **CloudFormation** konsollet i AWS. Finn stacken som er forsøkt deployet, ofte ligger den under *Failed* eller *Deleted*. Når du finner den, trykk deg inn på den og åpne *Events* fanen. Ofte finner man bedre forklaringer på problemet her.
 
+Windows: Hvis deploy ikke returnerer noenting (bare " og deployment complete) så kan det være at den ikke liker linjeskift, kan hjelpe å fjerne "\n" fra commands i get_deployment_commands funkjsonen i deploy.py.
 
 ## Deploy en ingestor
 
