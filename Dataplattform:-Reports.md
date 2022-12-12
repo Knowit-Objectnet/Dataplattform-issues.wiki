@@ -28,7 +28,7 @@ Request structure:
 
 ## Example | How can I create my own report
 
-Define the report name and query string.
+Define the report name and query string. The query string **MUST NOT** include database names and **MUST** be written as one-line.
 To find the relevant data for your report see the `Catalogue` requests available in the Swagger UI.
 You can find the available databases and tables there.
 
