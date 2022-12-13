@@ -39,7 +39,7 @@ Din versjon av Dataplattform vil kjøre på et subdomene basert på `new-dev.dat
 dataplattform prepare-sandbox --domain-name mittbrukernavn.new-dev.dataplattform.knowit.no
 ```
 der du erstatter `mittbrukernavn` med ditt brukernavn. I bakgrunnen setter kommandoen opp en _Hosted Zone_, et SSL-sertifikat og noen parametre i _Parameter Store_. I tillegg opprettes en tekstfil, `my_name_servers.txt`, som skal benyttes i neste seksjon. 
-Dette scriptet oppretter noen AWS-ressurser i bakgrunnen som deploy-scriptet avhenger av. 
+Dette scriptet oppretter noen AWS-ressurser i bakgrunnen som deploy-scriptet avhenger av. Hvis kommandoen skulle feile med noe ala `KeyError: 'ResourceRecord'`, kan det være at det virker å kjøre den en gang til.
 
 
 ## Dersom prepare-sandbox feiler
