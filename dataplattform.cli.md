@@ -12,6 +12,14 @@ En pakke for samling av alle kommandolinjeverktøy
 - `config-file`: En .yaml fil hvor konfigurasjon for Dataplattform defineres. Se [Konfigurasjonsfil for Dataplattform](https://github.com/knowit/Dataplattform-issues/wiki/Konfigurasjonsfil-for-Dataplattform)
 - `stage`: Hvilket stage som skal konfigureres
 
+### Kjøre tester lokalt
+
+`dataplattform test --services {LIST_OF_DIRECTORIES}`
+
+#### Argumenter
+
+- `s, services(optional)`: en liste av services man vil kjøre tester på. Default kjøres alle tester.
+
 ### Deployment av Dataplattform
 
 `dataplattform deploy --services {LIST_OF_DIRECTORIES} --stage {STAGE} --config-file {CONFIG_FILE}`
