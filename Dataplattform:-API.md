@@ -1,5 +1,10 @@
 
 ## (Under construction) API for dataplattform
+
+### Teknologi
+
+Apiet er implementert i Python med webrammeverket [Flask](https://flask.palletsprojects.com/en/1.1.x/) og [Flask RestX](https://flask-restx.readthedocs.io/en/0.5.1/). Feilhåndtering mtp api-respons gjøres i Flask RestX-laget og ligger i [error_handlers.py](https://github.com/knowit/Dataplattform/blob/main/services/api/dataApi/apis/error_handler.py). Disse registreres på apiet med `api.error_handlers[EXCEPTION_NAME]={METHOD_NAME}` i [app.py](https://github.com/knowit/Dataplattform/blob/main/services/api/dataApi/app.py#L42). Plugin [serverless_wsgi](https://www.serverless.com/plugins/serverless-wsgi) står for oversettelsen fra Flask's responser til [formatet brukt i ApiGateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/handle-errors-in-lambda-integration.html).
+
 Det er utviklet 3 apier for dataplattform,
 ### DATA API
 ### Catalogue API
