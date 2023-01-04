@@ -53,7 +53,7 @@ curl https://sh.rustup.rs -sSf | sh
 ```
 Når denne er ferdig kan du gjøre steg 6a på nytt.
 
-7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox`.
+7. Installer `tox` som er et testrammeverk vi benytter: `pip install tox==3.28.0`.
 
 8. Konfigurer aws cli om du ikke har gjort det, se nedenfor.
 
