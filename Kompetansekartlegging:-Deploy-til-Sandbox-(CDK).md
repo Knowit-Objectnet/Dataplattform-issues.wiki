@@ -42,7 +42,7 @@ Tom cdk.context.json fil:
 For sandbox:
 ```
 {
-   "ENV": "",
+   "ENV": ""
 }
 ```
 
