@@ -19,6 +19,17 @@ I tillegg trenger du å installere `Yarn`. Eksempel på installering i macOS:
 brew install yarn
 ```
 
+Eksempel på installering / oppdatering av `Yarn` i Windows med WSL:
+```console
+curl --compressed -o- -L https://yarnpkg.com/install.sh | bash
+```
+
+Sjekk at versjon 1.22.19 (eller nyere) ble installert ved å kjøre følgende:
+```console
+yarn --version
+```
+
+
 # Lage IAM-bruker
 
 **NB**: Bruker skal opprettes i din egen sandbox!
