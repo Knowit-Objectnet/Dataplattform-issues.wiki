@@ -1,5 +1,5 @@
 Velkommen til Dataplattform wiki!
-Dette er en wiki som inneholder informasjon om 4 prosjekter under Dataplattform-prosjekt paraplyen. 
+Dette er en wiki som inneholder informasjon om flere forskjellige prosjekter under Dataplattform-prosjekt paraplyen. 
 - Dataplattform 
   * En dataplattform skrevet i python ved bruk av Serverless-framework og AWS komponenter
 - Folk webapp 
