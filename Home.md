@@ -43,6 +43,7 @@ Dev er på en AWS-account, mens Prod er på en account der ikke alle utviklerne 
 * [Kompetansekartlegging App](https://github.com/knowit/kompetansekartlegging-app)
 * [OKR-Tracer](https://github.com/knowit/okr-tracker)
 * [Teknologiradar](https://github.com/knowit/teknologiradar)
+* [SnappySence](https://github.com/knowit/snappysense)
 
 
 ### Nyttige linker og AWS ressurser
