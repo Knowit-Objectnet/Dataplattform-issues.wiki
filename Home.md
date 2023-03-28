@@ -12,6 +12,8 @@ Dette er en wiki som inneholder informasjon om flere forskjellige prosjekter und
   * En visualisering av av teknologi trender og Objectnet.fagledelses vurdering av disse verktøy, metoder ol. [Teknologiradar](https://teknologiradar-objectnet.knowit.no/index.html)
 - OKR-tracker
   * Et GCP implementert prosjekt med master hos Oslo Kommune hvor vi har lastet ned en kopi. [okr.knowit.no]
+- SneppySence
+  * En Iot-dings som vi setter sammen og som kan utplasseres som flere enheter for å måle noen parametre som lys, lyd, luftkvalitet, temeratur,mm. og kan levere dataene til AWS-skyen.
 
 
 ## Onboarding rekkefølge for Dataplattform Python Backend
