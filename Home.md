@@ -13,7 +13,7 @@ Dette er en wiki som inneholder informasjon om flere forskjellige prosjekter und
 - OKR-tracker
   * Et GCP implementert prosjekt med master hos Oslo Kommune hvor vi har lastet ned en kopi. [okr.knowit.no]
 - SneppySence
-  * En Iot-dings som vi setter sammen og som kan utplasseres som flere enheter for å måle noen parametre som lys, lyd, luftkvalitet, temeratur,mm. og kan levere dataene til AWS-skyen.
+  * En Iot-dings som vi setter sammen og som kan utplasseres som flere enheter for å måle noen parametre som lys, lyd, luftkvalitet, temeratur, mm. Leverer dataene til AWS-skyen, for mulig videre behandling.
 
 
 ## Onboarding rekkefølge for Dataplattform Python Backend
