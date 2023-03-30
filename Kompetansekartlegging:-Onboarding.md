@@ -35,8 +35,12 @@ Følg guiden her: [Deploy til sandbox](https://github.com/knowit/Dataplattform-i
 * #kompetansekartlegging-developers
 * #kompetansekartlegging-deployments
 
+## Nyttige lenker
+* Arkitektur: https://miro.com/app/board/o9J_lulC7Es=/?invite_link_id=939064822548
+* Project board: https://github.com/orgs/knowit/projects/11/views/1
+
 ## TODO/Hjelp!
 Dataplatform vs Kompetansekartlegging:
 
-* Man trenger Docker for å deploye hele applikasjonen til AWS. Installerings-info ligger i [Dataplatform guide].(https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox)
+* Man trenger Docker for å deploye hele applikasjonen til AWS. Installerings-info ligger i [Dataplatform guide](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox).
 * For å slippe å oppdatere AWS miljøvariabler hver gang session token utgår, kan man opprette en IAM user med (f.eks.) Administrator Access i AWS-konsollen, og lage access key. NB: Ikke gjør dette i prod-miljøer!
