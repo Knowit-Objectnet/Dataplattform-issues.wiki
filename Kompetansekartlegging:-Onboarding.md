@@ -19,7 +19,7 @@ Sandbox og dev-miljø dukker opp på https://kion.awsapps.com/start#/ når tilga
 
 Sandbox-en slettes etter 30 dager passivitet, meld fra til drift om det er behov for å beholde den lenger.
 
-Da kan man følge [Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox).
+Da kan man følge [Deploy til sandbox guiden](https://github.com/knowit/Dataplattform-issues/wiki/Kompetansekartlegging:-Deploy-til-Sandbox-(CDK)).
 
 AWS-ressurser det kan være nyttig å bli kjent med etter deploy er:
 * AWS Cognito
@@ -31,6 +31,11 @@ AWS-ressurser det kan være nyttig å bli kjent med etter deploy er:
 ## Deploy
 Følg guiden her: [Deploy til sandbox](https://github.com/knowit/Dataplattform-issues/wiki/Kompetansekartlegging:-Deploy-til-Sandbox-(CDK))
 
+### Tips
+
+* Man trenger Docker for å deploye hele applikasjonen til AWS.
+* For å slippe å oppdatere AWS miljøvariabler hver gang session token utgår, kan man opprette en IAM user med (f.eks.) Administrator Access i AWS-konsollen, og lage access key. NB: Ikke gjør dette i prod-miljøer!
+
 ## Slack-kanaler
 * #kompetansekartlegging-developers
 * #kompetansekartlegging-deployments
@@ -38,9 +43,3 @@ Følg guiden her: [Deploy til sandbox](https://github.com/knowit/Dataplattform-i
 ## Nyttige lenker
 * Arkitektur: https://miro.com/app/board/o9J_lulC7Es=/?invite_link_id=939064822548
 * Project board: https://github.com/orgs/knowit/projects/11/views/1
-
-## TODO/Hjelp!
-Dataplatform vs Kompetansekartlegging:
-
-* Man trenger Docker for å deploye hele applikasjonen til AWS. Installerings-info ligger i [Dataplatform guide](https://github.com/knowit/Dataplattform-issues/wiki/Dataplattform:-Deploy-til-sandbox).
-* For å slippe å oppdatere AWS miljøvariabler hver gang session token utgår, kan man opprette en IAM user med (f.eks.) Administrator Access i AWS-konsollen, og lage access key. NB: Ikke gjør dette i prod-miljøer!
