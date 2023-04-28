@@ -6,7 +6,7 @@ For å gi tilgang til en ny organisasjon må en konto med superadmin-rettigheter
 * **Navn**-attributten er det navnet som blir synlig på nettsiden (F.eks. i topp-baren)
 * **ID**-attributten blir DynamoDB-indeksen til organisasjonen, og gir utgangspunkt for navn på Cognito-grupper.
 * **Identifier Attribute** er attributten som kommer med når brukeren logger inn første gang. Denne blir brukt av PreSignUp trigger for å koble nye kontoer opp mot organisasjonen. Attributten kan enten være navnet på en provider i Cognito (Eksempel: "Google") eller en navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
-* **Admin E-post** brukes til å opprette en ny Cognito-bruker med administrator-rettigheter. Dersom feltet ikke fylles inn, vil organisasjonen opprettes uten administrator (en super-admin kan utnevne administrator på et senere tidspunkt, så lenge den aktuelle brukeren har logget seg inn først).
+* **Admin E-post** brukes til å opprette en ny Cognito-bruker med administrator-rettigheter. Dersom feltet ikke fylles inn, vil organisasjonen opprettes uten administrator (en super-admin kan utnevne administrator på et senere tidspunkt på siden "Rediger administratorer", så lenge den aktuelle brukeren har logget seg inn først). Eksempel: "ola.nordmann@knowit<span>.</span>no" dersom det er e-posten til brukeren som skal bli administrator for organisasjonen.
 
 Når man trykker på "Legg til"-knappen opprettes organisasjonen i DynamoDB, samt grupper og evt. admin-bruker i Cognito. Den nye organisasjonen får i tillegg en katalog-mal med navnet "Default catalog". Det skal nå være mulig for medlemmer av den nye organisasjonen å ta i bruk Kompetansekartlegging.
 
