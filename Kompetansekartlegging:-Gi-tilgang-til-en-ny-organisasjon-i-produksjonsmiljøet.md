@@ -1,15 +1,18 @@
 ## Legge til en ny organisasjon i Produksjonsmiljøet.
 
-Man trenger at en konto med superadmin rettigheter (en cognito bruker som tilhører "admin" gruppen) går til "Rediger Organisasjoner" siden.
-Her trykker han "Legg til organisasjon" knappen.
+For å gi tilgang til en ny organisasjon må en konto med superadmin-rettigheter (en cognito-bruker som tilhører "admin"-gruppen) gå til "Rediger organisasjoner"-siden og trykke på "Legg til organisasjon"-knappen.
+
 ### Attributtene til organisasjoner
-* Navn-attributten er det navnet som blir synlig på nettsiden (F.eks. i topp-baren)
-* ID-attributten er DynamoDB indeksen til organisasjonen. I neste steg må man lage cognito grupper basert på denne ID-en.
-* Identifier Attribute er attributten som kommer med når brukeren logger inn første gang. Denne blir brukt av PreSignUp trigger for å koble nye kontoer opp mot organisasjonen.
+* **Navn**-attributten er det navnet som blir synlig på nettsiden (F.eks. i topp-baren)
+* **ID**-attributten blir DynamoDB-indeksen til organisasjonen, og gir utgangspunkt for navn på Cognito-grupper.
+* **Identifier Attribute** er attributten som kommer med når brukeren logger inn første gang. Denne blir brukt av PreSignUp trigger for å koble nye kontoer opp mot organisasjonen. Attributten kan enten være navnet på en provider i Cognito (Eksempel: "Google") eller en navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
+* **Admin E-post** brukes til å opprette en ny Cognito-bruker med administrator-rettigheter. Dersom feltet ikke fylles inn, vil organisasjonen opprettes uten administrator (en super-admin kan utnevne administrator på et senere tidspunkt, så lenge den aktuelle brukeren har logget seg inn først).
 
-Identifier Attribute kan enten være navnet på en provider i Cognito (Eksempel: "Google" for Knowit objectnet) eller et navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
+Når man trykker på "Legg til"-knappen opprettes organisasjonen i DynamoDB, samt grupper og evt. admin-bruker i Cognito. Den nye organisasjonen får i tillegg en katalog-mal med navnet "Default catalog". Det skal nå være mulig for medlemmer av den nye organisasjonen å ta i bruk Kompetansekartlegging.
 
-## Manuell Cognito steg
+Det er ikke lengre nødvendig å utføre manuelle steg, disse har blitt automatisert. 2 av de 3 manuelle stegene vises likevel nedenfor da de potensielt kan være nyttige, og det siste steget (opprettelse av Cognito-grupper) er kommentert ut i koden på denne siden.
+
+<!---### Manuell Cognito steg
 Etter at en super-admin har lagt til organisasjonen på "Rediger organisasjon" siden, er man nødt til å gå til Cognito i AWS konsollet. \
 I User-poolet legger man så til 3 grupper.
 1. {id-attributten}
@@ -20,14 +23,14 @@ Måten applikasjonen skiller på forskjellige organisasjoner, er ved å hente ut
 
 Når organisasjonen er blitt lagt til via "Rediger organisasjoner" siden, og gruppene er blitt laget i Cognito, er det mulig for medlemmer av organisasjonen å ta i bruk Kompetansekartlegging
 
-### Python script
+#### Python script
 1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id" \
 Hvor "destination_iam_user" er AWS CLI-profilen til miljøet \
 Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx")
 2. Kjør kommandoen `python add_cognito_groups.py {orgid}` i scripts-mappen
+-->
 
-
-## Lage admin brukere manuelt for organisasjon
+### Lage admin brukere manuelt for organisasjon
 For å lage en admin bruker for en organisasjon har man to alternativer.
 Det første alternativet er at personen som skal bli admin logger inn på nettsiden, slik at PreSignUpTrigger lager en ny bruker for dem og legger dem til i organisasjonen. En superadmin logger så inn i AWS Konsollet og legger personen til i {orgid}0admin gruppen.
 
@@ -46,7 +49,7 @@ Stegene for dette er:
 10. Dersom brukeren har attributten kalt "custom:OrganizationID", pass på at det organisasjons-iden står der. Dersom den ikke har attributten, trykk "Add attribute" knappen og velg "custom:OrganizationID". Sett verdien av "custom:OrganizationID" til å være organiasjons-id. (Dette er det samme som {orgid} gruppenavnet)
 11. Når man lager en bruker i AWS Konsollet, blir statusen satt til "Force change password". Denne må bli endret til "Confirmed". For å gjøre dette, må man kjøre scriptet "confirm_user.py". Scriptet trenger en parameters.json fil med "destination_iam_user" og "destination_userpool_id" definert. Gå inn i scriptet og endre linje 18 fra `users = []` til `users = ["{brukerNavn}"]`. Kjør så scriptet med kommandoen `python create_user.py` 
 
-### Python script
+#### Python script
 1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id" \
 Hvor "destination_iam_user" er AWS CLI-profilen til miljøet \
 Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx")
@@ -54,7 +57,7 @@ Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx
 
 Da skal organisasjonen ha en Admin bruker.
 
-## Legge til Mal Katalog i ny organisasjon
+### Legge til Mal Katalog i ny organisasjon
 1. Ha en parameters.json fil som inneholder "destination_iam_user", "destination_graphql_api_id", "destination_env" og "api_key". \
 destination_iam_user er AWS CLI profilen til miljøet kategorien skal legges til i. \
 destination_graphql_api_id er "KompetanseStack", og "destination_env" er det samme som "ENV" context variablen. \
