@@ -85,7 +85,7 @@ I løpet av 5-10 minutter skal sertifikatet som ble opprettet av kommandoen du k
 
 # Lage KMS nøkkel
 
-Flere av tjenestene bruker en KMS-nøkkel for kryptering av data. Av sikkerhetsmessige årsaker må denne nøkkelen opprettes manuelt. Her må du være på region eu-central-1.
+Flere av tjenestene bruker en KMS-nøkkel for kryptering av data. Av sikkerhetsmessige årsaker må denne nøkkelen opprettes manuelt. Her må du være på region eu-central-1 og din egen sandbox.
 
 1. Kjør kommandoen under. Dette vil opprette en fil kalt `my_key_policy.json` 
 ```console
