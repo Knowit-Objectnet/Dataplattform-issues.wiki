@@ -1,3 +1,5 @@
+OBSOLETE: this seems to be Google-specific and doesn't seem to be required any more.
+
 To begin with, your account does not have sufficient authorization. For instance, on the *Folk* app, no data will appear on the page, and you may see `internal server error` or `unauthorized` errors in the console. 
 
 **To achieve sufficient authorization, do the following:**
